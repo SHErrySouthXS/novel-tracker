@@ -1,0 +1,574 @@
+{
+  "update_time": "2026-12-01 04:07:00",
+  "update_date": "2026-12-01",
+  "update_month": "2026-12",
+  "total_count": 30,
+  "source": "番茄小说·巅峰榜",
+  "source_url": "https://fanqienovel.com/?enter_from=menu",
+  "platform": "fanqie",
+  "platform_name": "番茄小说",
+  "rank_type": "peak",
+  "tag_stats": {
+    "悬疑脑洞": 3,
+    "传统玄幻": 3,
+    "都市高武": 6,
+    "玄幻脑洞": 2,
+    "游戏体育": 2,
+    "都市脑洞": 1,
+    "悬疑灵异": 1,
+    "历史古代": 2,
+    "青春甜宠": 1,
+    "豪门总裁": 2,
+    "玄幻言情": 2,
+    "快穿": 1,
+    "古风世情": 1,
+    "古言脑洞": 1,
+    "现言脑洞": 2
+  },
+  "gender_stats": {
+    "男频": 18,
+    "女频": 12
+  },
+  "books": [
+    {
+      "rank": 1,
+      "book_id": "7617740782291651646",
+      "book_name": "骇夜：我在恐怖游戏里暴富",
+      "author": "阿一不是阿二",
+      "gender": "男频",
+      "primary_tag": "悬疑脑洞",
+      "secondary_tags": [],
+      "all_tags": [
+        "悬疑脑洞"
+      ],
+      "abstract": "暂无简介",
+      "status": "连载中",
+      "rank_score": "",
+      "thumb_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o135c18d299e3ccd6a99b2d0ab54f036c~tplv-snk2bdmkp8-superreso-double-rz:1200:0.image?lk3s=ae45642e&x-expires=1801253221&x-signature=Ax%2BFTolBed3VqhexThnHtpxHyGE%3D",
+      "book_url": "https://fanqienovel.com/page/7617740782291651646",
+      "rank_change": 4
+    },
+    {
+      "rank": 2,
+      "book_id": "7665193065501445145",
+      "book_name": "神通者",
+      "author": "天蚕土豆",
+      "gender": "男频",
+      "primary_tag": "传统玄幻",
+      "secondary_tags": [],
+      "all_tags": [
+        "传统玄幻"
+      ],
+      "abstract": "暂无简介",
+      "status": "连载中",
+      "rank_score": "",
+      "thumb_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6f70f2cb2f4ff3adff8ccc52e8a38d46~tplv-snk2bdmkp8-superreso-double-rz:1200:0.image?lk3s=ae45642e&x-expires=1801253221&x-signature=lKRpZIuDyyF0Di0Cyi2TMPd3CR8%3D",
+      "book_url": "https://fanqienovel.com/page/7665193065501445145",
+      "rank_change": 1
+    },
+    {
+      "rank": 3,
+      "book_id": "7143038691944959011",
+      "book_name": "十日终焉",
+      "author": "杀虫队队员",
+      "gender": "男频",
+      "primary_tag": "悬疑脑洞",
+      "secondary_tags": [],
+      "all_tags": [
+        "悬疑脑洞"
+      ],
+      "abstract": "暂无简介",
+      "status": "完结",
+      "rank_score": "",
+      "thumb_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4900f950c7af7f82fdc14cf528e0e288~tplv-snk2bdmkp8-superreso-double-rz:1200:0.image?lk3s=ae45642e&x-expires=1801253221&x-signature=2Tmln8b4zvNk0v0Now0WJISc5UQ%3D",
+      "book_url": "https://fanqienovel.com/page/7143038691944959011",
+      "rank_change": -1
+    },
+    {
+      "rank": 4,
+      "book_id": "7276384138653862966",
+      "book_name": "我不是戏神",
+      "author": "三九音域",
+      "gender": "男频",
+      "primary_tag": "都市高武",
+      "secondary_tags": [],
+      "all_tags": [
+        "都市高武"
+      ],
+      "abstract": "暂无简介",
+      "status": "完结",
+      "rank_score": "",
+      "thumb_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o99ffbfd13492eb9953715959db26ed9b~tplv-snk2bdmkp8-superreso-double-rz:1200:0.image?lk3s=ae45642e&x-expires=1801253221&x-signature=wfWu6BfjYH3k%2BkFWV5XtHPhJFxQ%3D",
+      "book_url": "https://fanqienovel.com/page/7276384138653862966",
+      "rank_change": -3
+    },
+    {
+      "rank": 5,
+      "book_id": "7590221243043826712",
+      "book_name": "这个游戏不对劲，我挖矿成神！",
+      "author": "道不易",
+      "gender": "男频",
+      "primary_tag": "玄幻脑洞",
+      "secondary_tags": [],
+      "all_tags": [
+        "玄幻脑洞"
+      ],
+      "abstract": "暂无简介",
+      "status": "连载中",
+      "rank_score": "",
+      "thumb_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe517b47077b6004f7a08345823dac7ed~tplv-snk2bdmkp8-superreso-double-rz:1200:0.image?lk3s=ae45642e&x-expires=1801253221&x-signature=sdAg5TmC4uz7Hf%2BoqYXrTqY0xlc%3D",
+      "book_url": "https://fanqienovel.com/page/7590221243043826712",
+      "rank_change": 1
+    },
+    {
+      "rank": 6,
+      "book_id": "7361653460183288894",
+      "book_name": "游戏入侵：抢男女主机缘会上瘾诶",
+      "author": "猫不秃",
+      "gender": "女频",
+      "primary_tag": "游戏体育",
+      "secondary_tags": [],
+      "all_tags": [
+        "游戏体育"
+      ],
+      "abstract": "暂无简介",
+      "status": "完结",
+      "rank_score": "",
+      "thumb_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7508a4ba13021b13b06776b2c864ec06~tplv-snk2bdmkp8-superreso-double-rz:1200:0.image?lk3s=ae45642e&x-expires=1801253221&x-signature=pqtD1wxalLWbudUNCo7FgI9C2l0%3D",
+      "book_url": "https://fanqienovel.com/page/7361653460183288894",
+      "rank_change": -2
+    },
+    {
+      "rank": 7,
+      "book_id": "7623686597409508376",
+      "book_name": "全球死考：刚下刑场你让我去考试",
+      "author": "我爱吃猫片哇",
+      "gender": "男频",
+      "primary_tag": "悬疑脑洞",
+      "secondary_tags": [],
+      "all_tags": [
+        "悬疑脑洞"
+      ],
+      "abstract": "暂无简介",
+      "status": "连载中",
+      "rank_score": "",
+      "thumb_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc1cad58a1611faa3ce1bff953296036f~tplv-snk2bdmkp8-superreso-double-rz:1200:0.image?lk3s=ae45642e&x-expires=1801253221&x-signature=Gr2Fsu8NUlnr2APPr3c%2FsGOAmt4%3D",
+      "book_url": "https://fanqienovel.com/page/7623686597409508376",
+      "rank_change": 22
+    },
+    {
+      "rank": 8,
+      "book_id": "6982529841564224526",
+      "book_name": "我在精神病院学斩神",
+      "author": "三九音域",
+      "gender": "男频",
+      "primary_tag": "都市高武",
+      "secondary_tags": [],
+      "all_tags": [
+        "都市高武"
+      ],
+      "abstract": "暂无简介",
+      "status": "完结",
+      "rank_score": "",
+      "thumb_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/c5397e4a514736bb1c6754663dbee3db~tplv-snk2bdmkp8-superreso-double-rz:1200:0.image?lk3s=ae45642e&x-expires=1801253221&x-signature=uiQ9mPuTPmjwN0x8%2BB8DjvnQUAw%3D",
+      "book_url": "https://fanqienovel.com/page/6982529841564224526",
+      "rank_change": -1
+    },
+    {
+      "rank": 9,
+      "book_id": "7650499837250522137",
+      "book_name": "系统想害我，我选择上交国家",
+      "author": "超级吹宝泡泡糖",
+      "gender": "男频",
+      "primary_tag": "都市脑洞",
+      "secondary_tags": [],
+      "all_tags": [
+        "都市脑洞"
+      ],
+      "abstract": "暂无简介",
+      "status": "连载中",
+      "rank_score": "",
+      "thumb_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4d282abdaf4117792b83f7f4c851c914~tplv-snk2bdmkp8-superreso-double-rz:1200:0.image?lk3s=ae45642e&x-expires=1801253221&x-signature=alAkY7vBM4Lw0h5VQtpQxDqahAI%3D",
+      "book_url": "https://fanqienovel.com/page/7650499837250522137",
+      "rank_change": 9
+    },
+    {
+      "rank": 10,
+      "book_id": "6985246250434038815",
+      "book_name": "北派盗墓笔记",
+      "author": "云峰",
+      "gender": "男频",
+      "primary_tag": "悬疑灵异",
+      "secondary_tags": [],
+      "all_tags": [
+        "悬疑灵异"
+      ],
+      "abstract": "暂无简介",
+      "status": "连载中",
+      "rank_score": "",
+      "thumb_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/c947e7567fa8646dace2755ec6f436b1~tplv-snk2bdmkp8-superreso-double-rz:1200:0.image?lk3s=ae45642e&x-expires=1801253221&x-signature=p8p4gRKatuX9CZj9dgzwWzctoS4%3D",
+      "book_url": "https://fanqienovel.com/page/6985246250434038815",
+      "rank_change": 3
+    },
+    {
+      "rank": 11,
+      "book_id": "7414011485757639704",
+      "book_name": "冒姓琅琊",
+      "author": "东周公子南",
+      "gender": "男频",
+      "primary_tag": "历史古代",
+      "secondary_tags": [],
+      "all_tags": [
+        "历史古代"
+      ],
+      "abstract": "暂无简介",
+      "status": "连载中",
+      "rank_score": "",
+      "thumb_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ai/p2o40b8a1c9ad4c18298349ef8fe897eaa6~tplv-snk2bdmkp8-superreso-double-rz:1200:0.image?lk3s=ae45642e&x-expires=1801253221&x-signature=PDcCdMUtUIjgW0ogzI6tgWIfWNE%3D",
+      "book_url": "https://fanqienovel.com/page/7414011485757639704",
+      "rank_change": 3
+    },
+    {
+      "rank": 12,
+      "book_id": "6883748331202284558",
+      "book_name": "惊鸿",
+      "author": "一夕烟雨",
+      "gender": "男频",
+      "primary_tag": "传统玄幻",
+      "secondary_tags": [],
+      "all_tags": [
+        "传统玄幻"
+      ],
+      "abstract": "暂无简介",
+      "status": "连载中",
+      "rank_score": "",
+      "thumb_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe5408c5e3eb3887717a54f09e24ad33f~tplv-snk2bdmkp8-superreso-double-rz:1200:0.image?lk3s=ae45642e&x-expires=1801253221&x-signature=OQloTFuDBasGrb16UTDZ6LWphQE%3D",
+      "book_url": "https://fanqienovel.com/page/6883748331202284558",
+      "rank_change": -4
+    },
+    {
+      "rank": 13,
+      "book_id": "7636702239288986649",
+      "book_name": "文字武侠：开局破庙夜会帮主夫人",
+      "author": "我想下海",
+      "gender": "男频",
+      "primary_tag": "玄幻脑洞",
+      "secondary_tags": [],
+      "all_tags": [
+        "玄幻脑洞"
+      ],
+      "abstract": "暂无简介",
+      "status": "连载中",
+      "rank_score": "",
+      "thumb_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o48044b67580cce64e26df7c28cad7234~tplv-snk2bdmkp8-superreso-double-rz:1200:0.image?lk3s=ae45642e&x-expires=1801253221&x-signature=8971AYaq2pZkDp4xU6CvTsso%2BJ0%3D",
+      "book_url": "https://fanqienovel.com/page/7636702239288986649",
+      "rank_change": -3
+    },
+    {
+      "rank": 14,
+      "book_id": "7574398565431135256",
+      "book_name": "认路人甲当爹后我喜提反派全家桶",
+      "author": "明月望",
+      "gender": "女频",
+      "primary_tag": "青春甜宠",
+      "secondary_tags": [],
+      "all_tags": [
+        "青春甜宠"
+      ],
+      "abstract": "暂无简介",
+      "status": "完结",
+      "rank_score": "",
+      "thumb_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/2cf40b679b00c75688b83612509caea7~tplv-snk2bdmkp8-superreso-double-rz:1200:0.image?lk3s=ae45642e&x-expires=1801253221&x-signature=I3saAijF2pdlCUNx3Uqw29lfX8M%3D",
+      "book_url": "https://fanqienovel.com/page/7574398565431135256",
+      "rank_change": 13
+    },
+    {
+      "rank": 15,
+      "book_id": "7448581895861849112",
+      "book_name": "公路求生榜一说她要走到公路尽头",
+      "author": "张泡泡",
+      "gender": "女频",
+      "primary_tag": "游戏体育",
+      "secondary_tags": [],
+      "all_tags": [
+        "游戏体育"
+      ],
+      "abstract": "暂无简介",
+      "status": "连载中",
+      "rank_score": "",
+      "thumb_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o769adcf361267bcb98e3e275a30e3f96~tplv-snk2bdmkp8-superreso-double-rz:1200:0.image?lk3s=ae45642e&x-expires=1801253221&x-signature=3VDQZpes46EWrOY%2BIyW7uGulseA%3D",
+      "book_url": "https://fanqienovel.com/page/7448581895861849112",
+      "rank_change": 8
+    },
+    {
+      "rank": 16,
+      "book_id": "7592279900040465433",
+      "book_name": "我操作的少女正在成为旧日之主",
+      "author": "陷阵营营长",
+      "gender": "男频",
+      "primary_tag": "都市高武",
+      "secondary_tags": [],
+      "all_tags": [
+        "都市高武"
+      ],
+      "abstract": "暂无简介",
+      "status": "连载中",
+      "rank_score": "",
+      "thumb_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o46c2283e139d920988ff6fc3a1db1e26~tplv-snk2bdmkp8-superreso-double-rz:1200:0.image?lk3s=ae45642e&x-expires=1801253221&x-signature=jN8rwmVIlnZSeMOIRXLnUECl7kI%3D",
+      "book_url": "https://fanqienovel.com/page/7592279900040465433",
+      "rank_change": -5
+    },
+    {
+      "rank": 17,
+      "book_id": "7675413202804411416",
+      "book_name": "跑路失败，被偏执大佬夜夜诱哄",
+      "author": "雀鸣灯",
+      "gender": "女频",
+      "primary_tag": "豪门总裁",
+      "secondary_tags": [],
+      "all_tags": [
+        "豪门总裁"
+      ],
+      "abstract": "暂无简介",
+      "status": "完结",
+      "rank_score": "",
+      "thumb_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1c09de59e220be15f5315b36f76ba035~tplv-snk2bdmkp8-superreso-double-rz:1200:0.image?lk3s=ae45642e&x-expires=1801253221&x-signature=3qytDE8gglhdIfaXfMJeoeX4Dw4%3D",
+      "book_url": "https://fanqienovel.com/page/7675413202804411416",
+      "rank_change": "new"
+    },
+    {
+      "rank": 18,
+      "book_id": "7251115758850149436",
+      "book_name": "我法师加奶妈，用七把剑不过分吧",
+      "author": "暮回春",
+      "gender": "女频",
+      "primary_tag": "玄幻言情",
+      "secondary_tags": [],
+      "all_tags": [
+        "玄幻言情"
+      ],
+      "abstract": "暂无简介",
+      "status": "连载中",
+      "rank_score": "",
+      "thumb_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4840f062712e2fb80f5f2327913593aa~tplv-snk2bdmkp8-superreso-double-rz:1200:0.image?lk3s=ae45642e&x-expires=1801253221&x-signature=Lp6u02ObMXb3XhdQscbeVC7PWS0%3D",
+      "book_url": "https://fanqienovel.com/page/7251115758850149436",
+      "rank_change": "new"
+    },
+    {
+      "rank": 19,
+      "book_id": "7421167583522458648",
+      "book_name": "大一实习，你跑去749收容怪物",
+      "author": "我爱罗的沙",
+      "gender": "男频",
+      "primary_tag": "都市高武",
+      "secondary_tags": [],
+      "all_tags": [
+        "都市高武"
+      ],
+      "abstract": "暂无简介",
+      "status": "连载中",
+      "rank_score": "",
+      "thumb_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o368422f6d81aefa1e4c42491681bf9d1~tplv-snk2bdmkp8-superreso-double-rz:1200:0.image?lk3s=ae45642e&x-expires=1801253221&x-signature=AV4SfiMJlpaCKT9gNHO%2F0tCnFWU%3D",
+      "book_url": "https://fanqienovel.com/page/7421167583522458648",
+      "rank_change": -4
+    },
+    {
+      "rank": 20,
+      "book_id": "7138249318909086727",
+      "book_name": "天渊",
+      "author": "沐潇三生",
+      "gender": "男频",
+      "primary_tag": "传统玄幻",
+      "secondary_tags": [],
+      "all_tags": [
+        "传统玄幻"
+      ],
+      "abstract": "暂无简介",
+      "status": "连载中",
+      "rank_score": "",
+      "thumb_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/3dbc7be59148237e1cea0ff8afa65cc0~tplv-snk2bdmkp8-superreso-double-rz:1200:0.image?lk3s=ae45642e&x-expires=1801253221&x-signature=2tCyZ3IvX8UseP6yWGhJJ4h6%2B8Q%3D",
+      "book_url": "https://fanqienovel.com/page/7138249318909086727",
+      "rank_change": -4
+    },
+    {
+      "rank": 21,
+      "book_id": "7346057588347259929",
+      "book_name": "序列：吃神者",
+      "author": "不要大脑要小脑",
+      "gender": "男频",
+      "primary_tag": "都市高武",
+      "secondary_tags": [],
+      "all_tags": [
+        "都市高武"
+      ],
+      "abstract": "暂无简介",
+      "status": "连载中",
+      "rank_score": "",
+      "thumb_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o43da4425bd3b338cef72fa545aaff9c1~tplv-snk2bdmkp8-superreso-double-rz:1200:0.image?lk3s=ae45642e&x-expires=1801253221&x-signature=bO3WXbt1vBFFGVq9bQIH9%2B%2FHZ7E%3D",
+      "book_url": "https://fanqienovel.com/page/7346057588347259929",
+      "rank_change": -4
+    },
+    {
+      "rank": 22,
+      "book_id": "7605208856997678142",
+      "book_name": "职业当嫂子后，我实现财富自由",
+      "author": "萧执月",
+      "gender": "女频",
+      "primary_tag": "快穿",
+      "secondary_tags": [],
+      "all_tags": [
+        "快穿"
+      ],
+      "abstract": "暂无简介",
+      "status": "连载中",
+      "rank_score": "",
+      "thumb_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc1b658003e249a9d1ccb291cef7d71b3~tplv-snk2bdmkp8-superreso-double-rz:1200:0.image?lk3s=ae45642e&x-expires=1801253221&x-signature=1ap5tbDLy%2BRPBEPjnslg2qrH42A%3D",
+      "book_url": "https://fanqienovel.com/page/7605208856997678142",
+      "rank_change": "new"
+    },
+    {
+      "rank": 23,
+      "book_id": "7504849932138859545",
+      "book_name": "时停起手，邪神也得给我跪下！",
+      "author": "六个葫芦",
+      "gender": "男频",
+      "primary_tag": "都市高武",
+      "secondary_tags": [],
+      "all_tags": [
+        "都市高武"
+      ],
+      "abstract": "暂无简介",
+      "status": "连载中",
+      "rank_score": "",
+      "thumb_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oadaa82ad57ef8091a7a5bd32af452d4a~tplv-snk2bdmkp8-superreso-double-rz:1200:0.image?lk3s=ae45642e&x-expires=1801253221&x-signature=pRRyLoqEIsVvYKy6JAxckWRzSdU%3D",
+      "book_url": "https://fanqienovel.com/page/7504849932138859545",
+      "rank_change": -11
+    },
+    {
+      "rank": 24,
+      "book_id": "7423691438321323070",
+      "book_name": "穿乱世，疯癫公主她靠抢劫建国了",
+      "author": "点墨成墨",
+      "gender": "女频",
+      "primary_tag": "古风世情",
+      "secondary_tags": [],
+      "all_tags": [
+        "古风世情"
+      ],
+      "abstract": "暂无简介",
+      "status": "完结",
+      "rank_score": "",
+      "thumb_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o374d324c6c9a0170d688aaeb9a4a9f60~tplv-snk2bdmkp8-superreso-double-rz:1200:0.image?lk3s=ae45642e&x-expires=1801253221&x-signature=xKYepMal8t3Dytpnpx4A4Hwdtik%3D",
+      "book_url": "https://fanqienovel.com/page/7423691438321323070",
+      "rank_change": "new"
+    },
+    {
+      "rank": 25,
+      "book_id": "7644779347743624216",
+      "book_name": "救命！我每穿一次，他就更疯一点",
+      "author": "超爱小螃蟹",
+      "gender": "女频",
+      "primary_tag": "古言脑洞",
+      "secondary_tags": [],
+      "all_tags": [
+        "古言脑洞"
+      ],
+      "abstract": "暂无简介",
+      "status": "完结",
+      "rank_score": "",
+      "thumb_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe981802398e2360a3bbb42a0989b6977~tplv-snk2bdmkp8-superreso-double-rz:1200:0.image?lk3s=ae45642e&x-expires=1801253221&x-signature=gVjFI0OadYvORYZUhoQL%2BTxgO14%3D",
+      "book_url": "https://fanqienovel.com/page/7644779347743624216",
+      "rank_change": "new"
+    },
+    {
+      "rank": 26,
+      "book_id": "7660590811435781182",
+      "book_name": "老实员工和魅魔总裁一夜过后",
+      "author": "椒江梁七",
+      "gender": "女频",
+      "primary_tag": "豪门总裁",
+      "secondary_tags": [],
+      "all_tags": [
+        "豪门总裁"
+      ],
+      "abstract": "暂无简介",
+      "status": "连载中",
+      "rank_score": "",
+      "thumb_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/e07613de4104c4bc2c712203edc0ef35~tplv-snk2bdmkp8-superreso-double-rz:1200:0.image?lk3s=ae45642e&x-expires=1801253221&x-signature=Cey7zzb0%2BGnHUMaeRc%2BLQHixO7o%3D",
+      "book_url": "https://fanqienovel.com/page/7660590811435781182",
+      "rank_change": "new"
+    },
+    {
+      "rank": 27,
+      "book_id": "7367259250789190681",
+      "book_name": "我不过作作妖，怎么就成了白月光",
+      "author": "叁生三三",
+      "gender": "女频",
+      "primary_tag": "现言脑洞",
+      "secondary_tags": [],
+      "all_tags": [
+        "现言脑洞"
+      ],
+      "abstract": "暂无简介",
+      "status": "完结",
+      "rank_score": "",
+      "thumb_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa5a5d1cc86ec81abb6d01380dbcf8457~tplv-snk2bdmkp8-superreso-double-rz:1200:0.image?lk3s=ae45642e&x-expires=1801253221&x-signature=PGcHsQBpbNb9rhwDQm%2BtYn1S3h4%3D",
+      "book_url": "https://fanqienovel.com/page/7367259250789190681",
+      "rank_change": "new"
+    },
+    {
+      "rank": 28,
+      "book_id": "7313853144142728254",
+      "book_name": "假冒贵族后我成神了",
+      "author": "书生本色",
+      "gender": "女频",
+      "primary_tag": "玄幻言情",
+      "secondary_tags": [],
+      "all_tags": [
+        "玄幻言情"
+      ],
+      "abstract": "暂无简介",
+      "status": "连载中",
+      "rank_score": "",
+      "thumb_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o938478704ee93b79b7e59f30c2b18ab8~tplv-snk2bdmkp8-superreso-double-rz:1200:0.image?lk3s=ae45642e&x-expires=1801253221&x-signature=sKkaOGQi5hX5XZD8eVnPRmx0Gu0%3D",
+      "book_url": "https://fanqienovel.com/page/7313853144142728254",
+      "rank_change": "new"
+    },
+    {
+      "rank": 29,
+      "book_id": "7388389162069543961",
+      "book_name": "魔法学校小学妹，沙雕搞事啥都会",
+      "author": "无鬼论者",
+      "gender": "女频",
+      "primary_tag": "现言脑洞",
+      "secondary_tags": [],
+      "all_tags": [
+        "现言脑洞"
+      ],
+      "abstract": "暂无简介",
+      "status": "连载中",
+      "rank_score": "",
+      "thumb_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc2a622399fc6adce3fe3e929dbfe7d56~tplv-snk2bdmkp8-superreso-double-rz:1200:0.image?lk3s=ae45642e&x-expires=1801253221&x-signature=UiDPD5Ek9Yu0gRgnDIlnsGpxFlk%3D",
+      "book_url": "https://fanqienovel.com/page/7388389162069543961",
+      "rank_change": "new"
+    },
+    {
+      "rank": 30,
+      "book_id": "7477576232578599998",
+      "book_name": "哈哈哈，大明",
+      "author": "微微的薇",
+      "gender": "男频",
+      "primary_tag": "历史古代",
+      "secondary_tags": [],
+      "all_tags": [
+        "历史古代"
+      ],
+      "abstract": "暂无简介",
+      "status": "完结",
+      "rank_score": "",
+      "thumb_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/e7c3b94a0b4c31ed65bd3d1b3a9cc850~tplv-snk2bdmkp8-superreso-double-rz:1200:0.image?lk3s=ae45642e&x-expires=1801253221&x-signature=PUd8M%2FJoKOVddppmap%2F1XbFydHA%3D",
+      "book_url": "https://fanqienovel.com/page/7477576232578599998",
+      "rank_change": -11
+    }
+  ]
+}
