@@ -1,24 +1,22 @@
 {
-  "update_time": "2026-12-05 11:09:03",
-  "update_date": "2026-12-05",
+  "update_time": "2026-12-06 03:56:22",
+  "update_date": "2026-12-06",
   "total_count": 200,
   "source": "晋江文学城·积分月榜",
   "source_url": "https://www.jjwxc.net/topten.php?orderstr=5&t=2",
   "platform": "jjwxc",
   "platform_name": "晋江文学城",
   "tag_stats": {
-    "言情": 96,
+    "言情": 99,
     "纯爱": 73,
-    "百合": 23,
-    "无CP": 7,
-    "多元": 1
+    "百合": 21,
+    "无CP": 7
   },
   "gender_stats": {
-    "言情": 96,
+    "言情": 99,
     "纯爱": 73,
-    "百合": 23,
-    "无CP": 7,
-    "多元": 1
+    "百合": 21,
+    "无CP": 7
   },
   "books": [
     {
@@ -62,10 +60,49 @@
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=7864399",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1648450",
       "rank_change": 0,
-      "history_days": 28
+      "history_days": 29
     },
     {
       "rank": 2,
+      "book_id": "10821200",
+      "book_name": "明月独照我",
+      "author": "春风榴火",
+      "channel": "言情",
+      "nature": "原创",
+      "genre": "言情",
+      "era": "近代现代",
+      "theme": "爱情",
+      "primary_tag": "言情",
+      "secondary_tags": [
+        "近代现代",
+        "爱情",
+        "天之骄子",
+        "甜文",
+        "HE"
+      ],
+      "all_tags": [
+        "原创",
+        "言情",
+        "近代现代",
+        "爱情",
+        "天之骄子",
+        "甜文",
+        "HE"
+      ],
+      "score": 1261688320,
+      "score_display": "1.3G",
+      "abstract": "薄林是个混蛋，温吟一直都知道。 可她控制不住自己，就是喜欢他。 他是渝大最传奇的校草，老天偏爱，给了他最顶级智商的同时，还给了他一张令无数女生倾倒的桀骜面孔，及无尽显赫的家世。 可是，薄林亲口说过，他有个求而不得的心上人。 温吟知道那女孩是谁，高中三年，她像个卑微的小丑，偷看他和苏若在一起的点点滴滴。 大学之后，苏若出国了 温吟终于等到了她的机会 甘愿失去自我，成为他召之即来的“短择”女友，和他在出租屋里抵死缠绵。 喜欢他吻着她的背，一遍遍喊她小名，三三。 她不在乎被别人指指点点嘲笑，只要能跟他在一起。 直到，他白月光苏若回国的消息，传遍整个校园。 温吟痛定思痛，哭着给薄林发去了分手的短信。 ",
+      "status": "连载中",
+      "word_count": "0",
+      "update_time": "2026-11-25 11:21:00",
+      "thumb_url": "https://i9-static.jjwxc.net/tmp/backend/authorspace/s1/19/18735/1873457/20261129142703_300_420.jpeg",
+      "book_url": "https://www.jjwxc.net/onebook.php?novelid=10821200",
+      "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1873457",
+      "rank_change": "new",
+      "history_days": 1
+    },
+    {
+      "rank": 3,
       "book_id": "4622389",
       "book_name": "总有人阻止我权倾朝野",
       "author": "望三山",
@@ -106,11 +143,11 @@
       "thumb_url": "https://i2-static.jjwxc.net/authorimagespace.php?path=Mjg0Nzg0MA==&imageName=20261123133528.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=4622389",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2847840",
-      "rank_change": 0,
-      "history_days": 3
+      "rank_change": -1,
+      "history_days": 4
     },
     {
-      "rank": 3,
+      "rank": 4,
       "book_id": "9282268",
       "book_name": "云海小镇的冬天",
       "author": "梦筱二",
@@ -151,11 +188,11 @@
       "thumb_url": "https://i4-static.jjwxc.net/tmp/backend/authorspace/s1/18/17195/1719473/20241108110004_300_420.png",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9282268",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1719473",
-      "rank_change": 0,
-      "history_days": 15
+      "rank_change": -1,
+      "history_days": 16
     },
     {
-      "rank": 4,
+      "rank": 5,
       "book_id": "9665722",
       "book_name": "大龄贵妃",
       "author": "三日成晶",
@@ -196,11 +233,11 @@
       "thumb_url": "https://i9-static.jjwxc.net/tmp/backend/authorspace/s1/21/20789/2078814/20260110094937_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9665722",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2078814",
-      "rank_change": 0,
-      "history_days": 29
+      "rank_change": -1,
+      "history_days": 30
     },
     {
-      "rank": 5,
+      "rank": 6,
       "book_id": "10815293",
       "book_name": "耳语",
       "author": "殊娓",
@@ -226,8 +263,8 @@
         "甜文",
         "轻松"
       ],
-      "score": 767266176,
-      "score_display": "767.3M",
+      "score": 768164928,
+      "score_display": "768.2M",
       "abstract": "【21点，日更。】 褚灵亮着一双眼睛凑过来和江序扬耳语：“开始吧，我感觉自己正在熊熊燃烧！” 江序扬用手背碰了碰褚灵的额头，叹气：“你这是发烧。” - 一个无误解、无分离、轻松日常向的青梅竹马小故事。 -",
       "status": "连载中",
       "word_count": "3138",
@@ -235,11 +272,11 @@
       "thumb_url": "https://i1-static.jjwxc.net/authorimagespace.php?path=MjUwMjIwNw==&imageName=20260613110636.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10815293",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2502207",
-      "rank_change": 0,
-      "history_days": 15
+      "rank_change": -1,
+      "history_days": 16
     },
     {
-      "rank": 6,
+      "rank": 7,
       "book_id": "9930680",
       "book_name": "沉迷关系",
       "author": "六盲星",
@@ -278,11 +315,11 @@
       "thumb_url": "https://i8-static.jjwxc.net/authorimagespace.php?path=MTc2OTkwMA==&imageName=20250805171504.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9930680",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1769900",
-      "rank_change": 0,
-      "history_days": 22
+      "rank_change": -1,
+      "history_days": 23
     },
     {
-      "rank": 7,
+      "rank": 8,
       "book_id": "10463513",
       "book_name": "小说正文完结后",
       "author": "山有青木",
@@ -319,11 +356,11 @@
       "thumb_url": "https://i5-static.jjwxc.net/tmp/backend/authorspace/s1/23/22167/2216633/20261028220146_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10463513",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2216633",
-      "rank_change": 0,
-      "history_days": 29
+      "rank_change": -1,
+      "history_days": 30
     },
     {
-      "rank": 8,
+      "rank": 9,
       "book_id": "8496676",
       "book_name": "年代穿书文的原配不想被穿",
       "author": "女王不在家",
@@ -364,11 +401,52 @@
       "thumb_url": "https://i1-static.jjwxc.net/authorimagespace.php?path=NjQyODY5&imageName=20261119135242.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8496676",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=642869",
-      "rank_change": 0,
-      "history_days": 4
+      "rank_change": -1,
+      "history_days": 5
     },
     {
-      "rank": 9,
+      "rank": 10,
+      "book_id": "3942362",
+      "book_name": "小妻子似乎有事隐瞒",
+      "author": "墨西柯",
+      "channel": "纯爱",
+      "nature": "原创",
+      "genre": "纯爱",
+      "era": "近代现代",
+      "theme": "爱情",
+      "primary_tag": "纯爱",
+      "secondary_tags": [
+        "近代现代",
+        "爱情",
+        "民国",
+        "成长",
+        "HE",
+        "救赎"
+      ],
+      "all_tags": [
+        "原创",
+        "纯爱",
+        "近代现代",
+        "爱情",
+        "民国",
+        "成长",
+        "HE",
+        "救赎"
+      ],
+      "score": 550421504,
+      "score_display": "550.4M",
+      "abstract": "【架空民国】 余疏和年幼时便与季景澄订下了婚约，两个人也称得上是竹马情谊。 在季景澄留洋期间，其父亲病重，余疏和身为未婚妻，自然前去照料。 到达季家半月后，季景澄意外归来，还带来了他在国外的几位同学。 余疏和虽迟钝了些，却也能感觉到季景澄的疏离之意。 他暗自沮丧。 随行的那位身材高大，金发碧眼，眼眸深邃得仿佛可以蛊惑人心的男人却待他极好。 里德是标准的绅士，他待人温柔，笑容尤其灿烂。 里德会真挚地欣赏余疏和，还会耐心地教他英语，夸赞他具有语言天赋。 一方面是未婚夫的嫌弃与打压，一方面是里德的照顾， 这让他产生了不该有的心思，他竟然开始梦到里德。 这让他惶恐又甜蜜。 既然现实里不能在一起，那么梦",
+      "status": "连载中",
+      "word_count": "0",
+      "update_time": "2026-11-25 18:18:18",
+      "thumb_url": "https://i5-static.jjwxc.net/tmp/backend/authorspace/s1/17/16812/1681158/20261027154409_300_420.jpeg",
+      "book_url": "https://www.jjwxc.net/onebook.php?novelid=3942362",
+      "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1681158",
+      "rank_change": "new",
+      "history_days": 1
+    },
+    {
+      "rank": 11,
       "book_id": "11175482",
       "book_name": "网恋对象不是人",
       "author": "林绵绵",
@@ -401,11 +479,11 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=11175482&coverid=224&ver=4e4b98a08be532cb15f2d1e1c4fb9c1a",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11175482",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=872622",
-      "rank_change": 0,
-      "history_days": 15
+      "rank_change": -2,
+      "history_days": 16
     },
     {
-      "rank": 10,
+      "rank": 12,
       "book_id": "3441207",
       "book_name": "我在异世开学院",
       "author": "春溪笛晓",
@@ -444,11 +522,11 @@
       "thumb_url": "https://i5-static.jjwxc.net/authorimagespace.php?path=MzQ3Nzc3&imageName=20261118210806.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=3441207",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=347777",
-      "rank_change": 0,
-      "history_days": 6
+      "rank_change": -2,
+      "history_days": 7
     },
     {
-      "rank": 11,
+      "rank": 13,
       "book_id": "9696179",
       "book_name": "铃医",
       "author": "怀愫",
@@ -485,11 +563,11 @@
       "thumb_url": "https://i7-static.jjwxc.net/tmp/backend/authorspace/s1/1/920/91997/20261122185830_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9696179",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=91997",
-      "rank_change": 0,
-      "history_days": 23
+      "rank_change": -2,
+      "history_days": 24
     },
     {
-      "rank": 12,
+      "rank": 14,
       "book_id": "5539708",
       "book_name": "内娱来了个卖腐天才",
       "author": "林知落",
@@ -530,11 +608,11 @@
       "thumb_url": "https://i7-static.jjwxc.net/authorimagespace.php?path=NDk0MTI3&imageName=20261203103358.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=5539708",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=494127",
-      "rank_change": 0,
-      "history_days": 6
+      "rank_change": -2,
+      "history_days": 7
     },
     {
-      "rank": 13,
+      "rank": 15,
       "book_id": "8265097",
       "book_name": "老实人做了金丝雀后",
       "author": "西方经济学",
@@ -571,11 +649,11 @@
       "thumb_url": "https://image.58sb.cn/file/img/MzmTEuvh.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8265097",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=831306",
-      "rank_change": 0,
-      "history_days": 18
+      "rank_change": -2,
+      "history_days": 19
     },
     {
-      "rank": 14,
+      "rank": 16,
       "book_id": "10677745",
       "book_name": "暖床哥儿跑掉了",
       "author": "寒菽",
@@ -614,11 +692,11 @@
       "thumb_url": "https://i3-static.jjwxc.net/tmp/backend/authorspace/s1/8/7788/778711/20260429001808_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10677745",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=778711",
-      "rank_change": 0,
-      "history_days": 18
+      "rank_change": -2,
+      "history_days": 19
     },
     {
-      "rank": 15,
+      "rank": 17,
       "book_id": "5816660",
       "book_name": "穿到古代给暴君当猫",
       "author": "廿乱",
@@ -659,11 +737,11 @@
       "thumb_url": "https://i7-static.jjwxc.net/authorimagespace.php?path=MzM4MTY2&imageName=20261021151816.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=5816660",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=338166",
-      "rank_change": 0,
-      "history_days": 21
+      "rank_change": -2,
+      "history_days": 22
     },
     {
-      "rank": 16,
+      "rank": 18,
       "book_id": "6019787",
       "book_name": "高门夫妇养娃日常",
       "author": "小舟遥遥",
@@ -702,11 +780,11 @@
       "thumb_url": "https://i8-static.jjwxc.net/authorimagespace.php?path=MjYzMjIxNw==&imageName=20261130220030.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=6019787",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2632217",
-      "rank_change": 0,
-      "history_days": 13
+      "rank_change": -2,
+      "history_days": 14
     },
     {
-      "rank": 17,
+      "rank": 19,
       "book_id": "10805833",
       "book_name": "换婚",
       "author": "狂上加狂",
@@ -747,11 +825,11 @@
       "thumb_url": "https://i3-static.jjwxc.net/tmp/backend/authorspace/s1/2/1036/103563/20261118135527_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10805833",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=103563",
-      "rank_change": 0,
-      "history_days": 10
+      "rank_change": -2,
+      "history_days": 11
     },
     {
-      "rank": 18,
+      "rank": 20,
       "book_id": "11160763",
       "book_name": "京北往事",
       "author": "令栖",
@@ -786,11 +864,11 @@
       "thumb_url": "https://i3-static.jjwxc.net/tmp/backend/authorspace/s1/23/22592/2259188/20261106214026_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11160763",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2259188",
-      "rank_change": 0,
-      "history_days": 24
+      "rank_change": -2,
+      "history_days": 25
     },
     {
-      "rank": 19,
+      "rank": 21,
       "book_id": "4748091",
       "book_name": "资深读者",
       "author": "芝芝猫猫",
@@ -831,11 +909,11 @@
       "thumb_url": "https://i1-static.jjwxc.net/tmp/backend/authorspace/s1/27/26765/2676482/20220119185138_300_420.JPG",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=4748091",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2676482",
-      "rank_change": 0,
-      "history_days": 17
+      "rank_change": -2,
+      "history_days": 18
     },
     {
-      "rank": 20,
+      "rank": 22,
       "book_id": "9614560",
       "book_name": "殿下命不久矣",
       "author": "青端",
@@ -865,8 +943,8 @@
         "HE",
         "救赎"
       ],
-      "score": 307762848,
-      "score_display": "307.8M",
+      "score": 308484064,
+      "score_display": "308.5M",
       "abstract": "小皇子姜清荼娇生惯养十八年，成日不学好，被丢去剿匪，遭人暗算，流落到一个村落，被一个高大木讷的男人捡了回去。 男人沉默寡言，倒是出乎意料的英俊，因常年下地干活，挺拔壮实，肤色比姜清荼深几个度，手指粗粝，擦过姜清荼细嫩的胳膊时，被姜清荼狠狠踹了脚：不准碰我！ 姜清荼自小养尊处优，这也嫌弃那也嫌弃，浑身的皮肉娇嫩，像是柔腻的雪做的，稍微碰一下就要红，男人从没见过这么好看的人，小心翼翼照顾着受伤不便的姜清荼，偷摸把人当媳妇儿。 姜清荼性子娇纵高傲，看出男人眼底深晦的暗流，暗骂几句，目光扫过对方精壮的手臂和浑身野兽般的气质，却还是被吸引了。 一来二去，滚上了床单。 直到下属觅来，姜清荼陡然清醒，留下百",
       "status": "连载中",
       "word_count": "3818",
@@ -874,11 +952,11 @@
       "thumb_url": "https://i8-static.jjwxc.net/authorimagespace.php?path=MTI3NjI0MQ==&imageName=20261128104135.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9614560",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1276241",
-      "rank_change": 0,
-      "history_days": 11
+      "rank_change": -2,
+      "history_days": 12
     },
     {
-      "rank": 21,
+      "rank": 23,
       "book_id": "10258056",
       "book_name": "闻君识青山",
       "author": "巫山有段云",
@@ -919,11 +997,11 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=10258056&coverid=198&ver=ceb3f7a48e962311047fad7fc1f0737b",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10258056",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4131012",
-      "rank_change": 0,
-      "history_days": 26
+      "rank_change": -2,
+      "history_days": 27
     },
     {
-      "rank": 22,
+      "rank": 24,
       "book_id": "11001471",
       "book_name": "请得到我",
       "author": "一枚纽扣",
@@ -964,11 +1042,11 @@
       "thumb_url": "https://i9-static.jjwxc.net/tmp/backend/authorspace/s1/27/26849/2684830/20261111132700_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11001471",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2684830",
-      "rank_change": 0,
-      "history_days": 16
+      "rank_change": -2,
+      "history_days": 17
     },
     {
-      "rank": 23,
+      "rank": 25,
       "book_id": "9346968",
       "book_name": "老婆老婆你在哪",
       "author": "夭甜怡",
@@ -1003,11 +1081,11 @@
       "thumb_url": "https://i5-static.jjwxc.net/tmp/backend/authorspace/s1/65/64536/6453524/20261203155717_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9346968",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=6453524",
-      "rank_change": 0,
-      "history_days": 2
+      "rank_change": -2,
+      "history_days": 3
     },
     {
-      "rank": 24,
+      "rank": 26,
       "book_id": "10569551",
       "book_name": "我老公超有钱的！",
       "author": "摇摇兔",
@@ -1048,11 +1126,11 @@
       "thumb_url": "https://pic1.imgdb.cn/i/033uDAoOyRY3Kekddw57dJ.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10569551",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=796570",
-      "rank_change": 0,
-      "history_days": 18
+      "rank_change": -2,
+      "history_days": 19
     },
     {
-      "rank": 25,
+      "rank": 27,
       "book_id": "9509085",
       "book_name": "末日锚点",
       "author": "秃子小贰",
@@ -1093,11 +1171,11 @@
       "thumb_url": "https://i5-static.jjwxc.net/authorimagespace.php?path=MjY2NTc0OA==&imageName=20260510093814.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9509085",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2665748",
-      "rank_change": 0,
-      "history_days": 9
+      "rank_change": -2,
+      "history_days": 10
     },
     {
-      "rank": 26,
+      "rank": 28,
       "book_id": "10303680",
       "book_name": "和年代文女主换亲后",
       "author": "糖瓜子",
@@ -1136,11 +1214,11 @@
       "thumb_url": "https://i2-static.jjwxc.net/tmp/backend/authorspace/s1/51/50242/5024197/20261026175011_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10303680",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=5024197",
-      "rank_change": 0,
-      "history_days": 28
+      "rank_change": -2,
+      "history_days": 29
     },
     {
-      "rank": 27,
+      "rank": 29,
       "book_id": "10948435",
       "book_name": "涟漪",
       "author": "北途川",
@@ -1177,11 +1255,11 @@
       "thumb_url": "https://i0-static.jjwxc.net/tmp/backend/authorspace/s1/18/17943/1794251/20260806165621_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10948435",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1794251",
-      "rank_change": 0,
-      "history_days": 28
+      "rank_change": -2,
+      "history_days": 29
     },
     {
-      "rank": 28,
+      "rank": 30,
       "book_id": "9833189",
       "book_name": "开局任意门，我靠摆摊暴富了！",
       "author": "江湖不见",
@@ -1222,11 +1300,11 @@
       "thumb_url": "https://i8-static.jjwxc.net/authorimagespace.php?path=MTAyNjU4Ng==&imageName=20250707173928.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9833189",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1026586",
-      "rank_change": 0,
-      "history_days": 21
+      "rank_change": -2,
+      "history_days": 22
     },
     {
-      "rank": 29,
+      "rank": 31,
       "book_id": "11056001",
       "book_name": "二公子他什么都知道",
       "author": "别枝海棠",
@@ -1267,54 +1345,11 @@
       "thumb_url": "https://i3-static.jjwxc.net/tmp/backend/authorspace/s1/65/64014/6401386/20261031220501_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11056001",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=6401386",
-      "rank_change": 0,
-      "history_days": 22
+      "rank_change": -2,
+      "history_days": 23
     },
     {
-      "rank": 30,
-      "book_id": "9281234",
-      "book_name": "道侣是限制文恶劣反派",
-      "author": "岁宴君",
-      "channel": "言情",
-      "nature": "原创",
-      "genre": "言情",
-      "era": "架空历史",
-      "theme": "仙侠",
-      "primary_tag": "言情",
-      "secondary_tags": [
-        "架空历史",
-        "仙侠",
-        "天作之合",
-        "穿书",
-        "东方玄幻",
-        "美强惨",
-        "救赎"
-      ],
-      "all_tags": [
-        "原创",
-        "言情",
-        "架空历史",
-        "仙侠",
-        "天作之合",
-        "穿书",
-        "东方玄幻",
-        "美强惨",
-        "救赎"
-      ],
-      "score": 195664544,
-      "score_display": "195.7M",
-      "abstract": "【早上七点日更】 ●老实惜命小怂包x貌美恶劣坏心眼 常愉穿进了限制文。 为了早日自由，她听从系统安排，勤勤恳恳扮演痴情炮灰。 包括但不限于为男主越溪春挡剑、疗伤、送温暖，以此促进男女主情感升温。 做任务时，她小心避开原文里的疯子反派薛拂水。 此人表面温良，是个内里芯子坏透的大反派。 不久后，整个宗门都将覆灭在他手里。 * 薛拂水觉得新入门的小师妹很有趣。 明明怕的要命，眼泪都快掉下来了，仍不自量力护在越溪春面前。 可不知为何，总是躲着他。 于是随意动了些手脚，让越溪春身陷妖窟，再扣下常愉，饶有趣味看她哭着相求。 常愉快急疯了。 耳边系统催促几声后，忽然失了声息。 失去系统的掩盖，她周身魔气暴露",
-      "status": "连载中",
-      "word_count": "4937",
-      "update_time": "2026-10-26 17:55:00",
-      "thumb_url": "https://i4-static.jjwxc.net/tmp/backend/authorspace/s1/21/20813/2081298/20260928195252_300_420.jpg",
-      "book_url": "https://www.jjwxc.net/onebook.php?novelid=9281234",
-      "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2081298",
-      "rank_change": 0,
-      "history_days": 30
-    },
-    {
-      "rank": 31,
+      "rank": 32,
       "book_id": "8169007",
       "book_name": "从选秀开始的初代顶流",
       "author": "九紫",
@@ -1355,11 +1390,11 @@
       "thumb_url": "https://i2-static.jjwxc.net/tmp/backend/authorspace/s1/3/2471/247034/20261008003915_300_420.JPG",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8169007",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=247034",
-      "rank_change": 0,
-      "history_days": 21
+      "rank_change": -1,
+      "history_days": 22
     },
     {
-      "rank": 32,
+      "rank": 33,
       "book_id": "10099315",
       "book_name": "给禁欲系大反派当老婆后",
       "author": "月见茶",
@@ -1400,11 +1435,11 @@
       "thumb_url": "https://i5-static.jjwxc.net/tmp/backend/authorspace/s1/38/37137/3713646/20261108204012_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10099315",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3713646",
-      "rank_change": 0,
-      "history_days": 6
+      "rank_change": -1,
+      "history_days": 7
     },
     {
-      "rank": 33,
+      "rank": 34,
       "book_id": "10482338",
       "book_name": "大佬遗孀他又双叒上线",
       "author": "静舟小妖",
@@ -1445,11 +1480,11 @@
       "thumb_url": "https://i6-static.jjwxc.net/tmp/backend/authorspace/s1/5/4261/426062/20261117163131_300_420.JPG",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10482338",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=426062",
-      "rank_change": 0,
-      "history_days": 13
+      "rank_change": -1,
+      "history_days": 14
     },
     {
-      "rank": 34,
+      "rank": 35,
       "book_id": "9632859",
       "book_name": "Beta和Alpha也能谈恋爱吗",
       "author": "热到昏厥",
@@ -1488,11 +1523,52 @@
       "thumb_url": "https://i9-static.jjwxc.net/tmp/backend/authorspace/s1/26/25210/2520966/20261203212841_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9632859",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2520966",
-      "rank_change": 0,
-      "history_days": 22
+      "rank_change": -1,
+      "history_days": 23
     },
     {
-      "rank": 35,
+      "rank": 36,
+      "book_id": "9319950",
+      "book_name": "错把长公主当侍妾后",
+      "author": "澜也",
+      "channel": "百合",
+      "nature": "原创",
+      "genre": "百合",
+      "era": "架空历史",
+      "theme": "爱情",
+      "primary_tag": "百合",
+      "secondary_tags": [
+        "架空历史",
+        "爱情",
+        "宫廷侯爵",
+        "甜文",
+        "朝堂",
+        "成长"
+      ],
+      "all_tags": [
+        "原创",
+        "百合",
+        "架空历史",
+        "爱情",
+        "宫廷侯爵",
+        "甜文",
+        "朝堂",
+        "成长"
+      ],
+      "score": 171517856,
+      "score_display": "171.5M",
+      "abstract": "苏衿雪刚回京，就被霸占王府的叔伯用一杯药酒，送进了长公主的府邸。传闻这位长公主萧明妤不良于行，嗜杀成性，入府侍妾有去无回。 入府当夜，苏衿雪攥紧簪尖打算与人同归于尽，却被另一位后院女子所救——那人素衣墨发，像从月里走下来的谪仙，唯独锁骨上那点痣红得晃眼。 苏衿雪不禁看入了神，从借书到借宿，从蹭饭到蹭床，后来更是逐渐大胆，甚至敢仗着长公主病重不良于行，夜夜潜进女子屋子…… 只是翌日醒来，总有些心虚：她们这样，算不算对长公主不敬？ 女子却懒懒将她往怀里按，指尖挑开衣领，故意压低声音：“嘘……小点声，殿下在门外听着呢。” 苏衿雪羞得满脸通红，半晌才低声许诺：等高中那日，定为她们向长公主赎身。 * 可",
+      "status": "连载中",
+      "word_count": "3369",
+      "update_time": "2026-11-07 00:00:00",
+      "thumb_url": "https://i4-static.jjwxc.net/tmp/backend/authorspace/s1/36/35600/3559982/20261204182756_300_420.jpeg",
+      "book_url": "https://www.jjwxc.net/onebook.php?novelid=9319950",
+      "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3559982",
+      "rank_change": 1,
+      "history_days": 19
+    },
+    {
+      "rank": 37,
       "book_id": "9597081",
       "book_name": "深山采药女",
       "author": "绿豆红汤",
@@ -1533,11 +1609,11 @@
       "thumb_url": "https://i7-static.jjwxc.net/tmp/backend/authorspace/s1/28/27703/2770242/20261114142026_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9597081",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2770242",
-      "rank_change": 0,
-      "history_days": 13
+      "rank_change": -2,
+      "history_days": 14
     },
     {
-      "rank": 36,
+      "rank": 38,
       "book_id": "11171516",
       "book_name": "驯野",
       "author": "北途川",
@@ -1576,52 +1652,11 @@
       "thumb_url": "https://i0-static.jjwxc.net/tmp/backend/authorspace/s1/18/17943/1794251/20261107031312_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11171516",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1794251",
-      "rank_change": 0,
-      "history_days": 2
+      "rank_change": -2,
+      "history_days": 3
     },
     {
-      "rank": 37,
-      "book_id": "9319950",
-      "book_name": "错把长公主当侍妾后",
-      "author": "澜也",
-      "channel": "百合",
-      "nature": "原创",
-      "genre": "百合",
-      "era": "架空历史",
-      "theme": "爱情",
-      "primary_tag": "百合",
-      "secondary_tags": [
-        "架空历史",
-        "爱情",
-        "宫廷侯爵",
-        "甜文",
-        "朝堂",
-        "成长"
-      ],
-      "all_tags": [
-        "原创",
-        "百合",
-        "架空历史",
-        "爱情",
-        "宫廷侯爵",
-        "甜文",
-        "朝堂",
-        "成长"
-      ],
-      "score": 170367024,
-      "score_display": "170.4M",
-      "abstract": "苏衿雪刚回京，就被霸占王府的叔伯用一杯药酒，送进了长公主的府邸。传闻这位长公主萧明妤不良于行，嗜杀成性，入府侍妾有去无回。 入府当夜，苏衿雪攥紧簪尖打算与人同归于尽，却被另一位后院女子所救——那人素衣墨发，像从月里走下来的谪仙，唯独锁骨上那点痣红得晃眼。 苏衿雪不禁看入了神，从借书到借宿，从蹭饭到蹭床，后来更是逐渐大胆，甚至敢仗着长公主病重不良于行，夜夜潜进女子屋子…… 只是翌日醒来，总有些心虚：她们这样，算不算对长公主不敬？ 女子却懒懒将她往怀里按，指尖挑开衣领，故意压低声音：“嘘……小点声，殿下在门外听着呢。” 苏衿雪羞得满脸通红，半晌才低声许诺：等高中那日，定为她们向长公主赎身。 * 可",
-      "status": "连载中",
-      "word_count": "3369",
-      "update_time": "2026-11-07 00:00:00",
-      "thumb_url": "https://i4-static.jjwxc.net/tmp/backend/authorspace/s1/36/35600/3559982/20261204182756_300_420.jpeg",
-      "book_url": "https://www.jjwxc.net/onebook.php?novelid=9319950",
-      "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3559982",
-      "rank_change": 0,
-      "history_days": 18
-    },
-    {
-      "rank": 38,
+      "rank": 39,
       "book_id": "4827763",
       "book_name": "我们女配是这样的",
       "author": "子琼",
@@ -1662,11 +1697,11 @@
       "thumb_url": "https://i5-static.jjwxc.net/authorimagespace.php?path=MjYzOTgxNg==&imageName=20261129152614.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=4827763",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2639816",
-      "rank_change": 0,
-      "history_days": 29
+      "rank_change": -1,
+      "history_days": 30
     },
     {
-      "rank": 39,
+      "rank": 40,
       "book_id": "10847599",
       "book_name": "我是暴君亲自生的",
       "author": "煎盐叠雪",
@@ -1703,53 +1738,8 @@
       "thumb_url": "https://img12.360buyimg.com/ddimg/jfs/t1/556868/40/8432/65827/6ae9ef54F42cebe03/0015280355738f3d.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10847599",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=5525910",
-      "rank_change": 0,
-      "history_days": 21
-    },
-    {
-      "rank": 40,
-      "book_id": "10677835",
-      "book_name": "成了太子的良娣",
-      "author": "草灯大人",
-      "channel": "言情",
-      "nature": "原创",
-      "genre": "言情",
-      "era": "架空历史",
-      "theme": "爱情",
-      "primary_tag": "言情",
-      "secondary_tags": [
-        "架空历史",
-        "爱情",
-        "破镜重圆",
-        "天之骄子",
-        "打脸",
-        "高岭之花",
-        "先婚后爱",
-        "追爱火葬场"
-      ],
-      "all_tags": [
-        "原创",
-        "言情",
-        "架空历史",
-        "爱情",
-        "破镜重圆",
-        "天之骄子",
-        "打脸",
-        "高岭之花",
-        "先婚后爱",
-        "追爱火葬场"
-      ],
-      "score": 166774448,
-      "score_display": "166.8M",
-      "abstract": "【12月请假断更，原因在第45章作话，我们12月23日开始日更，会有红包补偿～】 田小满不过是个乡下泥腿子，却因一桩父辈旧恩，指给了当朝太子谢宴檀做良娣。 初来京城，田小满心中忐忑不安，生怕自己大字不识一个，会被太子看低。 好在谢宴檀持重温善，待她也算可亲，没有半分苛待之处。 东宫的生活简单，田小满平时大门不出二门不迈，陪着太子看书吃茶，倒也有几分意趣。 唯有一点不好…… 谢宴檀太重敦伦之礼，每逢月中，总要与她行房几日。 而谢宴檀身子虚弱，分明吹风都能咳嗽，却在房事上有几分悍勇。 ……每每都能掐得她红痕深切，半天下不来榻。 - 太子谢宴檀，克己复礼，厚德流光。 如此端方储君，满朝无不赞誉。 若",
-      "status": "连载中",
-      "word_count": "0",
-      "update_time": "2026-10-26 05:25:54",
-      "thumb_url": "https://i9-static.jjwxc.net/authorimagespace.php?path=MTM1ODQ4MQ==&imageName=20260409080857.jpg",
-      "book_url": "https://www.jjwxc.net/onebook.php?novelid=10677835",
-      "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1358481",
-      "rank_change": 0,
-      "history_days": 30
+      "rank_change": -1,
+      "history_days": 22
     },
     {
       "rank": 41,
@@ -1790,7 +1780,7 @@
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10868980",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2097513",
       "rank_change": 0,
-      "history_days": 21
+      "history_days": 22
     },
     {
       "rank": 42,
@@ -1835,7 +1825,7 @@
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8518924",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1013643",
       "rank_change": 0,
-      "history_days": 14
+      "history_days": 15
     },
     {
       "rank": 43,
@@ -1878,7 +1868,7 @@
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10657938",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2022205",
       "rank_change": 0,
-      "history_days": 28
+      "history_days": 29
     },
     {
       "rank": 44,
@@ -1923,7 +1913,7 @@
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9986171",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3965442",
       "rank_change": 0,
-      "history_days": 22
+      "history_days": 23
     },
     {
       "rank": 45,
@@ -1966,7 +1956,7 @@
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9715766",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2023022",
       "rank_change": 0,
-      "history_days": 29
+      "history_days": 30
     },
     {
       "rank": 46,
@@ -2007,7 +1997,7 @@
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11164189",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=7669305",
       "rank_change": 0,
-      "history_days": 11
+      "history_days": 12
     },
     {
       "rank": 47,
@@ -2050,10 +2040,55 @@
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9178477",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1535709",
       "rank_change": 0,
-      "history_days": 29
+      "history_days": 30
     },
     {
       "rank": 48,
+      "book_id": "10840963",
+      "book_name": "我和我的皇帝竹马",
+      "author": "仰玩玄度",
+      "channel": "纯爱",
+      "nature": "原创",
+      "genre": "纯爱",
+      "era": "架空历史",
+      "theme": "爱情",
+      "primary_tag": "纯爱",
+      "secondary_tags": [
+        "架空历史",
+        "爱情",
+        "宫廷侯爵",
+        "天作之合",
+        "穿越时空",
+        "青梅竹马",
+        "甜文",
+        "团宠"
+      ],
+      "all_tags": [
+        "原创",
+        "纯爱",
+        "架空历史",
+        "爱情",
+        "宫廷侯爵",
+        "天作之合",
+        "穿越时空",
+        "青梅竹马",
+        "甜文",
+        "团宠"
+      ],
+      "score": 135481184,
+      "score_display": "135.5M",
+      "abstract": "【娇纵肆意|钓而不知|天不怕地不怕就稍微有点怕老公的“小魔王”美人受&铁血强硬|禁欲克制实则恨不得每晚都在心肝儿床头站岗|每天都在强制边缘徘徊的年上阴暗帝王攻】 激娃受害者奚游在高考前猝死，胎穿成了南雍荣国公府的小公子，天生金贵命，万千宠爱身。 于是他“躺平”了。 今日飞鹰走犬，明日会酒观花，走马章台一掷千金，流连金殿睥睨豪权。 少年不识愁滋味，春风得意十七年，直到天子崩殂，他那皇家竹马——从小给他当哥作爹的三皇子薛执成功上位，奚小公子突然有点愁了。 新帝俊美无俦、丰姿标萃，旁人本不配与之争，但俗话说又怕兄弟苦又怕兄弟开路虎，君臣有别、君威难测，朝野风声鹤唳，奚游觉得他也得猥琐发育了！ 于私，",
+      "status": "连载中",
+      "word_count": "5608",
+      "update_time": "2026-11-07 18:00:01",
+      "thumb_url": "https://i5-static.jjwxc.net/tmp/backend/authorspace/s1/34/33497/3349691/20261112221057_300_420.jpg",
+      "book_url": "https://www.jjwxc.net/onebook.php?novelid=10840963",
+      "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3349691",
+      "rank_change": 32,
+      "history_days": 14
+    },
+    {
+      "rank": 49,
       "book_id": "7497035",
       "book_name": "缱绻未眠",
       "author": "慕拉",
@@ -2090,11 +2125,11 @@
       "thumb_url": "https://i3-static.jjwxc.net/tmp/backend/authorspace/s1/17/16832/1683167/20251225115110_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=7497035",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1683167",
-      "rank_change": 0,
-      "history_days": 27
+      "rank_change": -1,
+      "history_days": 28
     },
     {
-      "rank": 49,
+      "rank": 50,
       "book_id": "9201710",
       "book_name": "无人失约",
       "author": "艾鱼",
@@ -2131,11 +2166,11 @@
       "thumb_url": "https://i7-static.jjwxc.net/tmp/backend/authorspace/s1/19/18496/1849534/20240925212336_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9201710",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1849534",
-      "rank_change": 0,
-      "history_days": 24
+      "rank_change": -1,
+      "history_days": 25
     },
     {
-      "rank": 50,
+      "rank": 51,
       "book_id": "11056758",
       "book_name": "踏雪穿林",
       "author": "夏诺多吉",
@@ -2170,11 +2205,11 @@
       "thumb_url": "https://i3-static.jjwxc.net/tmp/backend/authorspace/s1/19/18863/1886223/20261013125621_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11056758",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1886223",
-      "rank_change": 0,
-      "history_days": 24
+      "rank_change": -1,
+      "history_days": 25
     },
     {
-      "rank": 51,
+      "rank": 52,
       "book_id": "8491011",
       "book_name": "少东家他，为我弯了？",
       "author": "晒豆酱",
@@ -2211,11 +2246,11 @@
       "thumb_url": "https://wx2.sinaimg.cn/mw690/005ROWVdly1ij1vvhmvnmj32jv3lxkjs.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8491011",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2032568",
-      "rank_change": 0,
-      "history_days": 10
+      "rank_change": -1,
+      "history_days": 11
     },
     {
-      "rank": 52,
+      "rank": 53,
       "book_id": "10878640",
       "book_name": "被攻略的娇弱校花［双系统］",
       "author": "酒青",
@@ -2252,11 +2287,11 @@
       "thumb_url": "https://bbs-static.jjwxc.net/upload/202609/09/09-5b3f45b.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10878640",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2156296",
-      "rank_change": 0,
-      "history_days": 15
+      "rank_change": -1,
+      "history_days": 16
     },
     {
-      "rank": 53,
+      "rank": 54,
       "book_id": "4163844",
       "book_name": "成名，从干掉领导开始！",
       "author": "苏词里",
@@ -2297,11 +2332,11 @@
       "thumb_url": "https://i3-static.jjwxc.net/tmp/backend/authorspace/s1/25/24670/2466982/20260920192454_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=4163844",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2466982",
-      "rank_change": 0,
-      "history_days": 26
+      "rank_change": -1,
+      "history_days": 27
     },
     {
-      "rank": 54,
+      "rank": 55,
       "book_id": "10222595",
       "book_name": "普通的我获得特殊情香后",
       "author": "妖妃兮",
@@ -2342,11 +2377,11 @@
       "thumb_url": "https://i1-static.jjwxc.net/tmp/backend/authorspace/s1/44/43750/4374964/20261126221149_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10222595",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4374964",
-      "rank_change": 0,
-      "history_days": 10
+      "rank_change": -1,
+      "history_days": 11
     },
     {
-      "rank": 55,
+      "rank": 56,
       "book_id": "11019805",
       "book_name": "系统错绑了隔壁权谋文的权臣",
       "author": "thaty",
@@ -2387,11 +2422,11 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=11019805&coverid=116&ver=5fd21f42095483c744de11debb05483d",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11019805",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=66969",
-      "rank_change": 0,
-      "history_days": 7
+      "rank_change": -1,
+      "history_days": 8
     },
     {
-      "rank": 56,
+      "rank": 57,
       "book_id": "9263923",
       "book_name": "雪茶君山",
       "author": "榶酥",
@@ -2426,11 +2461,11 @@
       "thumb_url": "https://i8-static.jjwxc.net/authorimagespace.php?path=MjM4NjU5NA==&imageName=20261119194439.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9263923",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2386594",
-      "rank_change": 0,
-      "history_days": 27
+      "rank_change": -1,
+      "history_days": 28
     },
     {
-      "rank": 57,
+      "rank": 58,
       "book_id": "6717179",
       "book_name": "满级圣父抽到恶毒内鬼卡以后[无限]",
       "author": "温九吞",
@@ -2471,11 +2506,11 @@
       "thumb_url": "https://i4-static.jjwxc.net/tmp/backend/authorspace/s1/34/33574/3357359/20260819005435_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=6717179",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3357359",
-      "rank_change": 0,
-      "history_days": 20
+      "rank_change": -1,
+      "history_days": 21
     },
     {
-      "rank": 58,
+      "rank": 59,
       "book_id": "10738638",
       "book_name": "黎姑娘的生存日常",
       "author": "言徵",
@@ -2516,11 +2551,11 @@
       "thumb_url": "https://i4-static.jjwxc.net/authorimagespace.php?path=MjUwODI4MA==&imageName=20261117162751.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10738638",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2508280",
-      "rank_change": 0,
-      "history_days": 22
+      "rank_change": -1,
+      "history_days": 23
     },
     {
-      "rank": 59,
+      "rank": 60,
       "book_id": "10638219",
       "book_name": "欢迎，常来饭馆",
       "author": "腊七小雪",
@@ -2557,11 +2592,11 @@
       "thumb_url": "https://i7-static.jjwxc.net/tmp/backend/authorspace/s1/19/18371/1837099/20261002171807_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10638219",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1837099",
-      "rank_change": 0,
-      "history_days": 16
+      "rank_change": -1,
+      "history_days": 17
     },
     {
-      "rank": 60,
+      "rank": 61,
       "book_id": "10762389",
       "book_name": "穿进番外，炮灰A如何逆袭？",
       "author": "方便面君",
@@ -2602,11 +2637,56 @@
       "thumb_url": "https://i5-static.jjwxc.net/authorimagespace.php?path=OTk0OTAz&imageName=20261105194148.png",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10762389",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=994903",
-      "rank_change": 0,
-      "history_days": 23
+      "rank_change": -1,
+      "history_days": 24
     },
     {
-      "rank": 61,
+      "rank": 62,
+      "book_id": "9347120",
+      "book_name": "一觉醒来娶了男友他舅",
+      "author": "宫槐知玉",
+      "channel": "纯爱",
+      "nature": "原创",
+      "genre": "纯爱",
+      "era": "近代现代",
+      "theme": "爱情",
+      "primary_tag": "纯爱",
+      "secondary_tags": [
+        "近代现代",
+        "爱情",
+        "生子",
+        "狗血",
+        "暗恋",
+        "先婚后爱",
+        "追爱火葬场",
+        "救赎"
+      ],
+      "all_tags": [
+        "原创",
+        "纯爱",
+        "近代现代",
+        "爱情",
+        "生子",
+        "狗血",
+        "暗恋",
+        "先婚后爱",
+        "追爱火葬场",
+        "救赎"
+      ],
+      "score": 100417336,
+      "score_display": "100.4M",
+      "abstract": "［预收《人间避难所：古板老板变老婆》超好吃.jpg］ 古家是放眼全国都数一数二的企业家，作为古家这一代唯一子嗣，古北山就是名正言顺的太子爷，要风得风要雨得雨。 古北山有个小男友，他特别满意，已经在暗地里筹划起一场千万级婚礼。 然而他就摔个跟头，再醒来已经是三年后。 小男友成了别人的，他还结了婚，古家也易了主。 而且好巧不巧，这个主就是他现在的结婚对象，小男友他舅——陈唯寒。 看着那张和小男友有三分相似漂亮得惊人却明显阴鸷不善的脸，古北山只觉一口血差点吐出来。 古家那边暂且不提。 这婚绝对得离。 然而哪怕古北山都作到陈唯寒脑袋上，陈唯寒也始终不愿放人。 古北山只能发了疯地闹。 陈唯寒让他往东，他",
+      "status": "连载中",
+      "word_count": "0",
+      "update_time": "2026-11-25 00:07:21",
+      "thumb_url": "https://i8-static.jjwxc.net/authorimagespace.php?path=Mzk1MDM5&imageName=20261126182816.jpg",
+      "book_url": "https://www.jjwxc.net/onebook.php?novelid=9347120",
+      "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=395039",
+      "rank_change": "new",
+      "history_days": 1
+    },
+    {
+      "rank": 63,
       "book_id": "11160232",
       "book_name": "老房子着火文里的前妻",
       "author": "岁既晏兮",
@@ -2641,11 +2721,11 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=11160232&coverid=224&ver=64dab844737fa7d2f346993b0c99d19e",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11160232",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1750690",
-      "rank_change": 0,
-      "history_days": 23
+      "rank_change": -2,
+      "history_days": 24
     },
     {
-      "rank": 62,
+      "rank": 64,
       "book_id": "9001909",
       "book_name": "乙游大佬在虫族世界当万人迷",
       "author": "启夫玮安",
@@ -2682,11 +2762,11 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=9001909&coverid=175&ver=338a02a1724ebc5041cba5f91e1690f6",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9001909",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1653479",
-      "rank_change": 0,
-      "history_days": 13
+      "rank_change": -2,
+      "history_days": 14
     },
     {
-      "rank": 63,
+      "rank": 65,
       "book_id": "8598295",
       "book_name": "你们天龙人对老婆好坏啊",
       "author": "瑾恒",
@@ -2727,11 +2807,11 @@
       "thumb_url": "https://i4-static.jjwxc.net/tmp/backend/authorspace/s1/60/59308/5930795/20261117143544_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8598295",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=5930795",
-      "rank_change": 0,
-      "history_days": 27
+      "rank_change": -2,
+      "history_days": 28
     },
     {
-      "rank": 64,
+      "rank": 66,
       "book_id": "9566891",
       "book_name": "穿为科举文恶毒女配后",
       "author": "洛小湃",
@@ -2772,11 +2852,11 @@
       "thumb_url": "https://i7-static.jjwxc.net/authorimagespace.php?path=MTI3Mjg0MA==&imageName=20250501212418.png",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9566891",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1272840",
-      "rank_change": 0,
-      "history_days": 9
+      "rank_change": -2,
+      "history_days": 10
     },
     {
-      "rank": 65,
+      "rank": 67,
       "book_id": "8945809",
       "book_name": "和杀神一体双魂",
       "author": "云九宿",
@@ -2815,11 +2895,11 @@
       "thumb_url": "https://i3-static.jjwxc.net/tmp/backend/authorspace/s1/36/35778/3577713/20261031004342_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8945809",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3577713",
-      "rank_change": 0,
-      "history_days": 20
+      "rank_change": -2,
+      "history_days": 21
     },
     {
-      "rank": 66,
+      "rank": 68,
       "book_id": "9893158",
       "book_name": "香江回归后不准飞升！",
       "author": "月离争",
@@ -2856,11 +2936,11 @@
       "thumb_url": "https://i3-static.jjwxc.net/authorimagespace.php?path=MTI0OTUxOQ==&imageName=20261203161635.png",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9893158",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1249519",
-      "rank_change": 0,
-      "history_days": 9
+      "rank_change": -2,
+      "history_days": 10
     },
     {
-      "rank": 67,
+      "rank": 69,
       "book_id": "7268666",
       "book_name": "绿鹅绒[穿书]",
       "author": "西梨贝贝",
@@ -2895,11 +2975,11 @@
       "thumb_url": "https://img12.360buyimg.com/ddimg/jfs/t1/171898/5/46989/154866/672de617Fb6f73f8d/5eeefeeb7de25f8b.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=7268666",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2198240",
-      "rank_change": 0,
-      "history_days": 23
+      "rank_change": -2,
+      "history_days": 24
     },
     {
-      "rank": 68,
+      "rank": 70,
       "book_id": "7987334",
       "book_name": "兔兔我啊，继承灵田啦",
       "author": "杯影藏身",
@@ -2915,9 +2995,9 @@
         "种田文",
         "甜文",
         "萌宠",
-        "轻松",
         "日常",
-        "团宠"
+        "团宠",
+        "萌娃"
       ],
       "all_tags": [
         "原创",
@@ -2927,9 +3007,9 @@
         "种田文",
         "甜文",
         "萌宠",
-        "轻松",
         "日常",
-        "团宠"
+        "团宠",
+        "萌娃"
       ],
       "score": 91325552,
       "score_display": "91.3M",
@@ -2940,11 +3020,11 @@
       "thumb_url": "https://i4-static.jjwxc.net/authorimagespace.php?path=MjM4Mzg5NQ==&imageName=20261101223610.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=7987334",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2383895",
-      "rank_change": 0,
-      "history_days": 26
+      "rank_change": -2,
+      "history_days": 27
     },
     {
-      "rank": 69,
+      "rank": 71,
       "book_id": "6417732",
       "book_name": "逾期热恋",
       "author": "容无笺",
@@ -2983,11 +3063,11 @@
       "thumb_url": "https://i5-static.jjwxc.net/authorimagespace.php?path=MjAyMDk4NA==&imageName=20260828215535.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=6417732",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2020984",
-      "rank_change": 0,
-      "history_days": 21
+      "rank_change": -2,
+      "history_days": 22
     },
     {
-      "rank": 70,
+      "rank": 72,
       "book_id": "9184833",
       "book_name": "虫族渣攻，但老实人",
       "author": "昨夜小雨",
@@ -3028,11 +3108,11 @@
       "thumb_url": "https://i2-static.jjwxc.net/authorimagespace.php?path=MjI5OTM0Ng==&imageName=20260907190249.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9184833",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2299346",
-      "rank_change": 0,
-      "history_days": 14
+      "rank_change": -2,
+      "history_days": 15
     },
     {
-      "rank": 71,
+      "rank": 73,
       "book_id": "7299885",
       "book_name": "古板教授的秘密情人",
       "author": "今轲",
@@ -3071,11 +3151,11 @@
       "thumb_url": "https://i2-static.jjwxc.net/tmp/backend/authorspace/s1/19/18636/1863524/20261005205153_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=7299885",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1863524",
-      "rank_change": 0,
-      "history_days": 15
+      "rank_change": -2,
+      "history_days": 16
     },
     {
-      "rank": 72,
+      "rank": 74,
       "book_id": "3612548",
       "book_name": "落入圈套的灰姑娘",
       "author": "栗优",
@@ -3107,16 +3187,16 @@
       "score_display": "85.7M",
       "abstract": "*古早，俗套，狗血，阴间的强取豪夺故事，女主是个纯正的娇妻，从头到尾都是娇妻性格 *出场男角色几乎都是手段卑劣，不择手段，极其恶劣的天龙人 前期全员辱追女主，对女主很恶劣又控制不住凝她，阴暗爬行爱而不得 第一人称，xp文，解压之作 【文案】 人人都羡慕雪莉。 无父无母，也没有什么本事，除了一张漂亮的脸，什么都没有。 漂亮的女人在贺长钰身边一抓一大把，偏偏贺长钰最爱她，连他身旁的发小们，也都把她当掌中宝捧在怀里，生怕摔坏了。 雪莉觉得自己并不喜欢贺长钰，也讨厌这群人，但人人都说她爱惨了他，为了追他，混入他的圈子不择手段。 尽管他很绅士，温柔，完美符合雪莉对男人的想象…… 她隐约感觉到自己似乎失去",
       "status": "连载中",
-      "word_count": "0",
+      "word_count": "1.8万",
       "update_time": "2026-11-15 12:00:00",
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=3612548&coverid=213&ver=4657a62756107ff307260c54ed7038a5",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=3612548",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1982543",
-      "rank_change": 0,
-      "history_days": 10
+      "rank_change": -2,
+      "history_days": 11
     },
     {
-      "rank": 73,
+      "rank": 75,
       "book_id": "10415926",
       "book_name": "是姐姐先说爱我的",
       "author": "蛋挞鲨",
@@ -3157,11 +3237,11 @@
       "thumb_url": "https://i4-static.jjwxc.net/authorimagespace.php?path=MTY1NjI4MA==&imageName=20261111221029.JPG",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10415926",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1656280",
-      "rank_change": 0,
-      "history_days": 8
+      "rank_change": -2,
+      "history_days": 9
     },
     {
-      "rank": 74,
+      "rank": 76,
       "book_id": "10716968",
       "book_name": "欢迎来到恋爱游戏",
       "author": "君子生",
@@ -3200,11 +3280,11 @@
       "thumb_url": "https://i7-static.jjwxc.net/tmp/backend/authorspace/s1/55/54428/5442786/20261114103959_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10716968",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=5442786",
-      "rank_change": 0,
-      "history_days": 24
+      "rank_change": -2,
+      "history_days": 25
     },
     {
-      "rank": 75,
+      "rank": 77,
       "book_id": "5122083",
       "book_name": "我的怨种老板",
       "author": "998",
@@ -3243,11 +3323,11 @@
       "thumb_url": "https://i0-static.jjwxc.net/tmp/backend/authorspace/s1/13/12916/1291522/20230424160748_300_420.JPG",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=5122083",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1291522",
-      "rank_change": 0,
-      "history_days": 24
+      "rank_change": -2,
+      "history_days": 25
     },
     {
-      "rank": 76,
+      "rank": 78,
       "book_id": "6709272",
       "book_name": "所以和男配he了（gb）",
       "author": "又逢年",
@@ -3288,56 +3368,11 @@
       "thumb_url": "https://i0-static.jjwxc.net/tmp/backend/authorspace/s1/44/43106/4310563/20261203104919_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=6709272",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4310563",
-      "rank_change": 0,
-      "history_days": 13
+      "rank_change": -2,
+      "history_days": 14
     },
     {
-      "rank": 77,
-      "book_id": "9473117",
-      "book_name": "炮灰男妻[快穿]",
-      "author": "公子如兰",
-      "channel": "纯爱",
-      "nature": "原创",
-      "genre": "纯爱",
-      "era": "近代现代",
-      "theme": "爱情",
-      "primary_tag": "纯爱",
-      "secondary_tags": [
-        "近代现代",
-        "爱情",
-        "系统",
-        "甜文",
-        "快穿",
-        "轻松",
-        "炮灰",
-        "先婚后爱"
-      ],
-      "all_tags": [
-        "原创",
-        "纯爱",
-        "近代现代",
-        "爱情",
-        "系统",
-        "甜文",
-        "快穿",
-        "轻松",
-        "炮灰",
-        "先婚后爱"
-      ],
-      "score": 80538176,
-      "score_display": "80.5M",
-      "abstract": "【年底有点忙，今天写不完，明天更。12.4留】 乐俞死后，意外绑定了【炮灰男妻】系统，成为冲喜文里那个爱慕虚荣、红杏出墙的炮灰男妻。 【给车祸的植物人老公冲喜(已完成)】 （冲喜前） 沈晏：哪来的封建余孽？搞这种迷信活动。 （冲喜后） 沈晏：你今天怎么不亲我？ 【给修为尽废的宗门少主冲喜。】 （冲喜前） 男主：我不过是一个废人，离我远点。 （冲喜后） 男主：可以双修吗？ 【给双腿残疾的民国少爷冲喜。】 （冲喜前） 男主：大清都亡了，应当提倡婚恋自由。 （冲喜后） 男主：婚姻大事，自是父母之命。 【给病入膏肓的秀才相公冲喜】 （冲喜前） 男主：我死后你就改嫁吧。 （冲喜后） 男主：扶我起来，我还",
-      "status": "连载中",
-      "word_count": "3343",
-      "update_time": "2026-10-26 20:00:00",
-      "thumb_url": "https://i4-static.jjwxc.net/authorimagespace.php?path=ODM1NTU2&imageName=20261025103909.jpg",
-      "book_url": "https://www.jjwxc.net/onebook.php?novelid=9473117",
-      "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=835556",
-      "rank_change": 0,
-      "history_days": 30
-    },
-    {
-      "rank": 78,
+      "rank": 79,
       "book_id": "8555817",
       "book_name": "权臣的寡夫郎",
       "author": "端瑜",
@@ -3376,11 +3411,11 @@
       "thumb_url": "https://i7-static.jjwxc.net/tmp/backend/authorspace/s1/39/38784/3878315/20261024102430_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8555817",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3878315",
-      "rank_change": 0,
-      "history_days": 12
+      "rank_change": -1,
+      "history_days": 13
     },
     {
-      "rank": 79,
+      "rank": 80,
       "book_id": "10492930",
       "book_name": "猫在动物园当管理那些年",
       "author": "暮安浅",
@@ -3419,53 +3454,8 @@
       "thumb_url": "https://i0-static.jjwxc.net/tmp/backend/authorspace/s1/21/20321/2032087/20261012182927_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10492930",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2032087",
-      "rank_change": 0,
-      "history_days": 20
-    },
-    {
-      "rank": 80,
-      "book_id": "10840963",
-      "book_name": "我和我的皇帝竹马",
-      "author": "仰玩玄度",
-      "channel": "纯爱",
-      "nature": "原创",
-      "genre": "纯爱",
-      "era": "架空历史",
-      "theme": "爱情",
-      "primary_tag": "纯爱",
-      "secondary_tags": [
-        "架空历史",
-        "爱情",
-        "宫廷侯爵",
-        "天作之合",
-        "穿越时空",
-        "青梅竹马",
-        "甜文",
-        "团宠"
-      ],
-      "all_tags": [
-        "原创",
-        "纯爱",
-        "架空历史",
-        "爱情",
-        "宫廷侯爵",
-        "天作之合",
-        "穿越时空",
-        "青梅竹马",
-        "甜文",
-        "团宠"
-      ],
-      "score": 79270384,
-      "score_display": "79.3M",
-      "abstract": "【娇纵肆意|钓而不知|天不怕地不怕就稍微有点怕老公的“小魔王”美人受&铁血强硬|禁欲克制实则恨不得每晚都在心肝儿床头站岗|每天都在强制边缘徘徊的年上阴暗帝王攻】 激娃受害者奚游在高考前猝死，胎穿成了南雍荣国公府的小公子，天生金贵命，万千宠爱身。 于是他“躺平”了。 今日飞鹰走犬，明日会酒观花，走马章台一掷千金，流连金殿睥睨豪权。 少年不识愁滋味，春风得意十七年，直到天子崩殂，他那皇家竹马——从小给他当哥作爹的三皇子薛执成功上位，奚小公子突然有点愁了。 新帝俊美无俦、丰姿标萃，旁人本不配与之争，但俗话说又怕兄弟苦又怕兄弟开路虎，君臣有别、君威难测，朝野风声鹤唳，奚游觉得他也得猥琐发育了！ 于私，",
-      "status": "连载中",
-      "word_count": "5608",
-      "update_time": "2026-11-07 18:00:01",
-      "thumb_url": "https://i5-static.jjwxc.net/tmp/backend/authorspace/s1/34/33497/3349691/20261112221057_300_420.jpg",
-      "book_url": "https://www.jjwxc.net/onebook.php?novelid=10840963",
-      "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3349691",
-      "rank_change": 0,
-      "history_days": 13
+      "rank_change": -1,
+      "history_days": 21
     },
     {
       "rank": 81,
@@ -3506,7 +3496,7 @@
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=7675636",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3451710",
       "rank_change": 0,
-      "history_days": 27
+      "history_days": 28
     },
     {
       "rank": 82,
@@ -3551,7 +3541,7 @@
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8057888",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3909401",
       "rank_change": 0,
-      "history_days": 20
+      "history_days": 21
     },
     {
       "rank": 83,
@@ -3596,7 +3586,7 @@
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10508313",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1219269",
       "rank_change": 0,
-      "history_days": 2
+      "history_days": 3
     },
     {
       "rank": 84,
@@ -3637,7 +3627,7 @@
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10813149",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=707401",
       "rank_change": 0,
-      "history_days": 19
+      "history_days": 20
     },
     {
       "rank": 85,
@@ -3682,7 +3672,7 @@
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=3995588",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1815514",
       "rank_change": 0,
-      "history_days": 18
+      "history_days": 19
     },
     {
       "rank": 86,
@@ -3727,7 +3717,7 @@
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10535955",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=6879010",
       "rank_change": 0,
-      "history_days": 13
+      "history_days": 14
     },
     {
       "rank": 87,
@@ -3772,7 +3762,7 @@
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9326712",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=658483",
       "rank_change": 0,
-      "history_days": 28
+      "history_days": 29
     },
     {
       "rank": 88,
@@ -3817,7 +3807,7 @@
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=6587415",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2980571",
       "rank_change": 0,
-      "history_days": 17
+      "history_days": 18
     },
     {
       "rank": 89,
@@ -3862,55 +3852,10 @@
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9526269",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=5553380",
       "rank_change": 0,
-      "history_days": 29
-    },
-    {
-      "rank": 90,
-      "book_id": "8953641",
-      "book_name": "是春日序[先婚后爱]",
-      "author": "州府小十三",
-      "channel": "言情",
-      "nature": "原创",
-      "genre": "言情",
-      "era": "近代现代",
-      "theme": "爱情",
-      "primary_tag": "言情",
-      "secondary_tags": [
-        "近代现代",
-        "爱情",
-        "都市",
-        "豪门世家",
-        "业界精英",
-        "励志",
-        "甜文",
-        "先婚后爱"
-      ],
-      "all_tags": [
-        "原创",
-        "言情",
-        "近代现代",
-        "爱情",
-        "都市",
-        "豪门世家",
-        "业界精英",
-        "励志",
-        "甜文",
-        "先婚后爱"
-      ],
-      "score": 69599224,
-      "score_display": "69.6M",
-      "abstract": "*段评已开/晚10点左右日更，延后会说 *下本写《她是弟弟的妻子》[刺激拉扯/香香文] ———————— [从陌生到新婚/女暗恋/酸涩童话/甜文] 敏感温婉x冷情大佬/年上8 闻柠会和段启呈扯上关系，是因为她是他大学某一位老师的外甥女。 段家是沪城权贵圈子的顶层，段启呈本人也是商界的大佬，众人追捧的对象。 段家催婚，段启呈来找老师，见过她两次。 他既不想和圈子里的人联姻，又需要一位家里看的过去的人结婚。 婚后半年，他和他婚前说的一样，冷漠且不谈任何感情。 - 好友皆知段启呈为了应付家里，和老师的外甥女领了证，也知道这位外甥女毕业之后进了他的总助室，成为他的秘书之一。 但两人几乎形同陌路，段启呈",
-      "status": "连载中",
-      "word_count": "3382",
-      "update_time": "2026-10-26 21:30:00",
-      "thumb_url": "https://i1-static.jjwxc.net/tmp/backend/authorspace/s1/52/51679/5167867/20251119234158_300_420.png",
-      "book_url": "https://www.jjwxc.net/onebook.php?novelid=8953641",
-      "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=5167867",
-      "rank_change": 0,
       "history_days": 30
     },
     {
-      "rank": 91,
+      "rank": 90,
       "book_id": "10755122",
       "book_name": "点绛唇",
       "author": "榶酥",
@@ -3943,8 +3888,51 @@
       "thumb_url": "https://i8-static.jjwxc.net/authorimagespace.php?path=MjM4NjU5NA==&imageName=20261119181625.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10755122",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2386594",
-      "rank_change": 0,
-      "history_days": 6
+      "rank_change": 1,
+      "history_days": 7
+    },
+    {
+      "rank": 91,
+      "book_id": "10011864",
+      "book_name": "十一年冬又至",
+      "author": "折卷",
+      "channel": "言情",
+      "nature": "原创",
+      "genre": "言情",
+      "era": "近代现代",
+      "theme": "爱情",
+      "primary_tag": "言情",
+      "secondary_tags": [
+        "近代现代",
+        "爱情",
+        "穿越时空",
+        "重生",
+        "悬疑推理",
+        "校园",
+        "救赎"
+      ],
+      "all_tags": [
+        "原创",
+        "言情",
+        "近代现代",
+        "爱情",
+        "穿越时空",
+        "重生",
+        "悬疑推理",
+        "校园",
+        "救赎"
+      ],
+      "score": 68860232,
+      "score_display": "68.9M",
+      "abstract": "「文案」 高中毕业十年后，应冬远白手起家，登顶岚城富豪榜。 谁也没想到，他会在人生巅峰时期，突然陨落身亡。 他自己也没想到，死后竟然穿越回十一年前，见到了活生生的她。 学校附近的老街，春漪经过台球厅门口，和刚从里头出来的少年对上视线。 他昨天打过架，脸上挂彩，眉眼帅气又凶狠，像只染血的野兽。 春漪赶紧低头，从他跟前快步走过。 没想到会被拦住。 少年死死盯着她，薄唇紧抿，手臂青筋暴起，似乎下一秒就要打人。 春漪吓得闭上眼睛，然而预料中的疼痛没有降临。 他突然弯腰抱住她，还把脸埋进她的颈窝。 天上明明没下雨，春漪的肩膀却莫名其妙湿透了。 - 新学期开始不久，全班同学都发现应冬远变得非常奇怪。 从前",
+      "status": "连载中",
+      "word_count": "0",
+      "update_time": "2026-11-25 18:08:00",
+      "thumb_url": "https://i5-static.jjwxc.net/authorimagespace.php?path=NTg5NDUwNw==&imageName=20260316171506.jpg",
+      "book_url": "https://www.jjwxc.net/onebook.php?novelid=10011864",
+      "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=5894507",
+      "rank_change": "new",
+      "history_days": 1
     },
     {
       "rank": 92,
@@ -3985,7 +3973,7 @@
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8434509",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=5347524",
       "rank_change": 0,
-      "history_days": 20
+      "history_days": 21
     },
     {
       "rank": 93,
@@ -4026,7 +4014,7 @@
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11070972",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=692524",
       "rank_change": 0,
-      "history_days": 24
+      "history_days": 25
     },
     {
       "rank": 94,
@@ -4069,7 +4057,7 @@
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=5074494",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2502091",
       "rank_change": 0,
-      "history_days": 17
+      "history_days": 18
     },
     {
       "rank": 95,
@@ -4106,7 +4094,7 @@
       ],
       "score": 66728460,
       "score_display": "66.7M",
-      "abstract": "景夏穿成了一本狗血虐恋仙侠文的恶毒女配。 该女配出身高贵，性情骄纵，为一己私欲作天作地半本书，终是闯下滔天大祸，受罚前往魔界和亲，惨死在了反派大魔头的手中。 景夏熟读原文，有信心做个好人，抱紧主角大腿，稳稳苟到结局！ 岂料她穿越的时间节点，刚好全书过半，女配已经作完大死，被送到了反派的床上…… 睁眼那刻，只见洞房花烛，满目红绸。 一只纤纤玉手，正轻抚着她的颈侧。 眼前的女子一袭红衣，美得动人心魄，指尖却是刺骨寒凉。 系统在耳边说着什么，她甚至都来不及听完，已是眼前一黑，光速去世。 景夏：“我请问呢！这有半点儿操作空间吗？！” 【逝世乃穿书常事，宿主请重新来过！】 【存档】【读档】 景夏：我去！",
+      "abstract": "【下本想开《恶毒女配自救指南》，求预收。】 【努力调整作息中，V后日更不断！】 景夏穿成了一本狗血虐恋仙侠文的恶毒女配。 该女配出身高贵，性情骄纵，为一己私欲作天作地半本书，终是闯下滔天大祸，受罚前往魔界和亲，惨死在了反派大魔头的手中。 景夏熟读原文，有信心做个好人，抱紧主角大腿，稳稳苟到结局！ 岂料她穿越的时间节点，刚好全书过半，女配已经作完大死，被送到了反派的床上…… 睁眼那刻，只见洞房花烛，满目红绸。 一只纤纤玉手，正轻抚着她的颈侧。 眼前的女子一袭红衣，美得动人心魄，指尖却是刺骨寒凉。 系统在耳边说着什么，她甚至都来不及听完，已是眼前一黑，光速去世。 景夏：“我请问呢！这有半点儿操作空",
       "status": "连载中",
       "word_count": "0",
       "update_time": "2026-11-18 00:10:00",
@@ -4114,55 +4102,10 @@
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=4225818",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1016149",
       "rank_change": 0,
-      "history_days": 7
+      "history_days": 8
     },
     {
       "rank": 96,
-      "book_id": "4061971",
-      "book_name": "透骨生香",
-      "author": "夙夜笙歌",
-      "channel": "言情",
-      "nature": "原创",
-      "genre": "言情",
-      "era": "架空历史",
-      "theme": "爱情",
-      "primary_tag": "言情",
-      "secondary_tags": [
-        "架空历史",
-        "爱情",
-        "宫廷侯爵",
-        "情有独钟",
-        "穿越时空",
-        "种田文",
-        "系统",
-        "轻松"
-      ],
-      "all_tags": [
-        "原创",
-        "言情",
-        "架空历史",
-        "爱情",
-        "宫廷侯爵",
-        "情有独钟",
-        "穿越时空",
-        "种田文",
-        "系统",
-        "轻松"
-      ],
-      "score": 66546564,
-      "score_display": "66.5M",
-      "abstract": "又名《带着破败农场系统在后宫种田养娃》 身为皇帝最宠爱的妃子，阿梨一直以为太子不太喜欢她，毕竟小说里好像都是这样写的。 不过她跟小说里的宠妃还是有区别的，大多数时候都窝在寝宫里，不会瞎作妖，生的也是女儿，不存在抢皇位这种事。 这么一想，她觉得将来皇帝走了，太子应该不会太过为难她。 后来皇帝死于一场风寒，太子登基称帝。 他的确没有为难她，只是…… - ps：男处女非，十岁年龄差，1v1。",
-      "status": "连载中",
-      "word_count": "0",
-      "update_time": "2026-10-26 12:00:00",
-      "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=4061971&coverid=179&ver=401ab4efb1bf25dbd37b1746970160fc",
-      "book_url": "https://www.jjwxc.net/onebook.php?novelid=4061971",
-      "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=813186",
-      "rank_change": 0,
-      "history_days": 30
-    },
-    {
-      "rank": 97,
       "book_id": "8369101",
       "book_name": "死遁后疯美宿敌怀崽了",
       "author": "真是兔了",
@@ -4201,11 +4144,11 @@
       "thumb_url": "https://i9-static.jjwxc.net/tmp/backend/authorspace/s1/51/50432/5043149/20261126185336_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8369101",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=5043149",
-      "rank_change": 0,
-      "history_days": 24
+      "rank_change": 1,
+      "history_days": 25
     },
     {
-      "rank": 98,
+      "rank": 97,
       "book_id": "10354443",
       "book_name": "女装嫁给暴君龙傲天后",
       "author": "秋月湫日",
@@ -4246,8 +4189,49 @@
       "thumb_url": "https://img14.360buyimg.com/ddimg/jfs/t1/587883/13/4736/36360/6afcb1b0F9646f197/001521b23d99112d.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10354443",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=6634397",
-      "rank_change": 0,
-      "history_days": 16
+      "rank_change": 1,
+      "history_days": 17
+    },
+    {
+      "rank": 98,
+      "book_id": "6635831",
+      "book_name": "非人类商业街经营指南",
+      "author": "依赖糖分",
+      "channel": "言情",
+      "nature": "原创",
+      "genre": "言情",
+      "era": "幻想未来",
+      "theme": "剧情",
+      "primary_tag": "言情",
+      "secondary_tags": [
+        "幻想未来",
+        "剧情",
+        "种田文",
+        "爽文",
+        "经营",
+        "废土"
+      ],
+      "all_tags": [
+        "原创",
+        "言情",
+        "幻想未来",
+        "剧情",
+        "种田文",
+        "爽文",
+        "经营",
+        "废土"
+      ],
+      "score": 63827928,
+      "score_display": "63.8M",
+      "abstract": "大学毕业后，玉霜简回到母亲故居，继承了一条奇特的街道——位置偏僻，破败不堪，没有客源，也没有商户。 玉霜简立下契约，清理道路、修整商铺、开拓客源，企图重建荒寂的商业街。 第一天，来了一只灰头土脸的鲛人，抱着一大袋圆润泛粉的珍珠，求玉霜简帮忙卖掉。 第二天，来了一只卖须养家快秃头的人参精，抱着玉霜简大腿哭求收留。 第三天，山里的狐狸精上门，请玉霜简帮忙找回被人类拐走的儿子。 …… 末法时代，精怪妖鬼被隔绝山林，几近消亡。 某天，一个人类来到山海界，支起故地破落的招牌，号令百妖，经营起非人类商业街。 - 玉霜简：“小妖怪，灵契、使役、诅咒在这个年代已不适用。你们需要和人类建立更紧密的联系。” 小妖",
+      "status": "连载中",
+      "word_count": "0",
+      "update_time": "2026-11-25 19:30:00",
+      "thumb_url": "https://i0-static.jjwxc.net/authorimagespace.php?path=MjAwNzM3NQ==&imageName=20250430131832.jpg",
+      "book_url": "https://www.jjwxc.net/onebook.php?novelid=6635831",
+      "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2007375",
+      "rank_change": "new",
+      "history_days": 1
     },
     {
       "rank": 99,
@@ -4292,10 +4276,55 @@
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10026872",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2991245",
       "rank_change": 0,
-      "history_days": 13
+      "history_days": 14
     },
     {
       "rank": 100,
+      "book_id": "8108439",
+      "book_name": "小侯爷又在装柔弱了",
+      "author": "熬夜注定秃头",
+      "channel": "纯爱",
+      "nature": "原创",
+      "genre": "纯爱",
+      "era": "架空历史",
+      "theme": "爱情",
+      "primary_tag": "纯爱",
+      "secondary_tags": [
+        "架空历史",
+        "爱情",
+        "宫廷侯爵",
+        "天之骄子",
+        "重生",
+        "甜文",
+        "爽文",
+        "HE"
+      ],
+      "all_tags": [
+        "原创",
+        "纯爱",
+        "架空历史",
+        "爱情",
+        "宫廷侯爵",
+        "天之骄子",
+        "重生",
+        "甜文",
+        "爽文",
+        "HE"
+      ],
+      "score": 63099496,
+      "score_display": "63.1M",
+      "abstract": "宋晗昱做了一个很长的梦。 梦里，他成了《长公主死后，我宋家竟落得满门抄斩的下场》这本书里的炮灰男配。 书中的剧情俗套狗血逆天，男主一家忠心耿耿，却被帝王猜忌、下套、诛九族。 看到最后一章时，宋晗昱已经被雷得不行了，终于忍不住骂了句：“草。” 第二天睁眼，他发现自己穿着一身粗麻孝服，跪在灵堂里。 太监总管正站在他面前宣读圣旨—— 镇北侯宋承嗣罪大恶极，已伏国法。念其子宋晗昱尚幼，特许以正妃之礼，三日后入宸王府完婚。 宋晗昱：不是，你来真的？！ 与原著剧情一样，没过多久，他就被贵妃娘娘派来的人灌了杯毒酒，死在了花轿上。 然后，他再次睁开了眼。 这一次，他回到了十七岁，父母双亲还健在的那年。 他决定",
+      "status": "连载中",
+      "word_count": "0",
+      "update_time": "2026-11-25 00:00:00",
+      "thumb_url": "https://i6-static.jjwxc.net/tmp/backend/authorspace/s1/28/27118/2711751/20260827230410_300_420.jpeg",
+      "book_url": "https://www.jjwxc.net/onebook.php?novelid=8108439",
+      "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2711751",
+      "rank_change": "new",
+      "history_days": 1
+    },
+    {
+      "rank": 101,
       "book_id": "8248582",
       "book_name": "笨蛋小猫也要飞升吗",
       "author": "问西来意",
@@ -4336,11 +4365,11 @@
       "thumb_url": "https://i0-static.jjwxc.net/authorimagespace.php?path=MjM0NDc4NA==&imageName=20250208170245.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8248582",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2344784",
-      "rank_change": 0,
-      "history_days": 16
+      "rank_change": -1,
+      "history_days": 17
     },
     {
-      "rank": 101,
+      "rank": 102,
       "book_id": "10810332",
       "book_name": "毛茸茸饲育屋",
       "author": "杏遥未晚",
@@ -4379,11 +4408,11 @@
       "thumb_url": "https://i4-static.jjwxc.net/authorimagespace.php?path=NzQ5NDY4&imageName=20261123155703.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10810332",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=749468",
-      "rank_change": 0,
-      "history_days": 7
+      "rank_change": -1,
+      "history_days": 8
     },
     {
-      "rank": 102,
+      "rank": 103,
       "book_id": "8891302",
       "book_name": "独占",
       "author": "嗞咚",
@@ -4420,11 +4449,54 @@
       "thumb_url": "https://wx3.sinaimg.cn/mw690/742a23c0gy1iifvf556n1j20zk1eg4qr.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8891302",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3117723",
-      "rank_change": 0,
-      "history_days": 22
+      "rank_change": -1,
+      "history_days": 23
     },
     {
-      "rank": 103,
+      "rank": 104,
+      "book_id": "8202787",
+      "book_name": "七零之我在妇联搞事",
+      "author": "月照溪",
+      "channel": "言情",
+      "nature": "原创",
+      "genre": "言情",
+      "era": "近代现代",
+      "theme": "爱情",
+      "primary_tag": "言情",
+      "secondary_tags": [
+        "近代现代",
+        "爱情",
+        "情有独钟",
+        "爽文",
+        "年代文",
+        "玄学",
+        "狗血"
+      ],
+      "all_tags": [
+        "原创",
+        "言情",
+        "近代现代",
+        "爱情",
+        "情有独钟",
+        "爽文",
+        "年代文",
+        "玄学",
+        "狗血"
+      ],
+      "score": 60907884,
+      "score_display": "60.9M",
+      "abstract": "时昭是个神算，既能卜算未来，回溯过去，也能给人编梦织境。 一朝成为七十年代八人之家的五女儿，在家中人为谁下乡而争论不休之时，时昭已经用自己卜算的能力默默给自己谋了一份好工作。 她成为了妇联办公室的一名小小职员。 …… 妇联热闹，这家夫妻不和，那家公婆不慈，还有人动辄就在妇联大打出手。 老员工看时昭面嫩，将那等不好处理的事交给她。 被家暴来妇联哭嚎，却屡屡不愿离婚，甚至还对男方多有维护的家庭妇女？ 好办！ 当晚这位女同志便梦到了自己被男人家暴虐死埋尸的未来，第二日，人就已经哭着喊着来妇联去离婚。 迷上凤凰男，不听父母劝阻，死活要嫁给凤凰男的女同志，当晚却梦到自己嫁给凤凰男后，头上绿绿，还被吃绝户",
+      "status": "连载中",
+      "word_count": "0",
+      "update_time": "2026-11-25 20:20:20",
+      "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=8202787&coverid=224&ver=c79a113fba4227854a25b64708a8c1b7",
+      "book_url": "https://www.jjwxc.net/onebook.php?novelid=8202787",
+      "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=986422",
+      "rank_change": "new",
+      "history_days": 1
+    },
+    {
+      "rank": 105,
       "book_id": "10743339",
       "book_name": "龙傲天豪夺的美人蛇养父",
       "author": "是墨痕子",
@@ -4461,11 +4533,11 @@
       "thumb_url": "https://i0-static.jjwxc.net/tmp/backend/authorspace/s1/26/25131/2513025/20260703124939_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10743339",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2513025",
-      "rank_change": 0,
-      "history_days": 6
+      "rank_change": -2,
+      "history_days": 7
     },
     {
-      "rank": 104,
+      "rank": 106,
       "book_id": "7186330",
       "book_name": "全豪门都以为我们要离婚",
       "author": "西子一笑",
@@ -4504,11 +4576,11 @@
       "thumb_url": "https://i7-static.jjwxc.net/tmp/backend/authorspace/s1/21/20335/2033494/20261121233300_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=7186330",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2033494",
-      "rank_change": 0,
-      "history_days": 20
+      "rank_change": -2,
+      "history_days": 21
     },
     {
-      "rank": 105,
+      "rank": 107,
       "book_id": "6393395",
       "book_name": "重建魔法学园从读档开始",
       "author": "雾入",
@@ -4549,11 +4621,11 @@
       "thumb_url": "https://i6-static.jjwxc.net/authorimagespace.php?path=MzQzMDcwNQ==&imageName=20260903132615.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=6393395",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3430705",
-      "rank_change": 0,
-      "history_days": 7
+      "rank_change": -2,
+      "history_days": 8
     },
     {
-      "rank": 106,
+      "rank": 108,
       "book_id": "8802397",
       "book_name": "哈士奇很不高兴为您打工",
       "author": "清柏",
@@ -4594,11 +4666,11 @@
       "thumb_url": "https://i6-static.jjwxc.net/authorimagespace.php?path=NTg5NDQyOA==&imageName=20261125165859.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8802397",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=5894428",
-      "rank_change": 0,
-      "history_days": 16
+      "rank_change": -2,
+      "history_days": 17
     },
     {
-      "rank": 107,
+      "rank": 109,
       "book_id": "6329579",
       "book_name": "公路求生：开局一个垃圾桶称王",
       "author": "夕朝南歌",
@@ -4632,18 +4704,18 @@
       ],
       "score": 57026192,
       "score_display": "57.0M",
-      "abstract": "【日更，晚上24点之前更新，其余时间都是捉虫修bug~】 叶淮颜大学毕业一年，好不容易找到一份满意的工作，却在上班第一天被拉入了全民求生公路。 前进才有一线生机，后退只有抹杀！ 叶淮颜开局只有一辆三轮车，还附赠了一个绿色垃圾桶。 本以为是地狱开局，却不料叶淮颜成了全服首个开启宝箱的玩家。 获得系统奖励：【不烧心的匕首*1，大运天下技能卡*1，工作台技能卡*1】 匕首：规矩立住了，用起来才能不烧心！ 叶淮颜：？ - 极寒天气降临。 其他求生者载具没有供暖功能，只能裹紧小毯子，在冰天雪地艰难求生。 叶淮颜躺在供暖的载具里，喝着奶茶，吃着火锅，顺手秒杀几个怪收获积分。 极寒天气轻松拿捏。 - S级试",
+      "abstract": "【晚上24点之前更新，当天没有更新就是第二天更，其余时间都是捉虫修bug~】 叶淮颜大学毕业一年，好不容易找到一份满意的工作，却在上班第一天被拉入了全民求生公路。 前进才有一线生机，后退只有抹杀！ 叶淮颜开局只有一辆三轮车，还附赠了一个绿色垃圾桶。 本以为是地狱开局，却不料叶淮颜成了全服首个开启宝箱的玩家。 获得系统奖励：【不烧心的匕首*1，大运天下技能卡*1，工作台技能卡*1】 匕首：规矩立住了，用起来才能不烧心！ 叶淮颜：？ - 极寒天气降临。 其他求生者载具没有供暖功能，只能裹紧小毯子，在冰天雪地艰难求生。 叶淮颜躺在供暖的载具里，喝着奶茶，吃着火锅，顺手秒杀几个怪收获积分。 极寒天气轻",
       "status": "连载中",
       "word_count": "2001",
       "update_time": "2026-11-12 09:00:00",
       "thumb_url": "https://i6-static.jjwxc.net/tmp/backend/authorspace/s1/30/29931/2993001/20261110081351_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=6329579",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2993001",
-      "rank_change": 0,
-      "history_days": 13
+      "rank_change": -2,
+      "history_days": 14
     },
     {
-      "rank": 108,
+      "rank": 110,
       "book_id": "10277112",
       "book_name": "被不可攻略的亲王强取豪夺了",
       "author": "屿上鲸声",
@@ -4682,11 +4754,11 @@
       "thumb_url": "https://i9-static.jjwxc.net/tmp/backend/authorspace/s1/70/69522/6952156/20260719224128_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10277112",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=6952156",
-      "rank_change": 0,
-      "history_days": 16
+      "rank_change": -2,
+      "history_days": 17
     },
     {
-      "rank": 109,
+      "rank": 111,
       "book_id": "6475336",
       "book_name": "攻四只想当卷王，攻一你别恋爱脑啊",
       "author": "果玉奶优",
@@ -4725,11 +4797,11 @@
       "thumb_url": "https://img13.360buyimg.com/ddimg/jfs/t1/568975/27/7616/72970/6af01b08F66908fe4/00153034384dd2d9.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=6475336",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1989628",
-      "rank_change": 0,
-      "history_days": 22
+      "rank_change": -2,
+      "history_days": 23
     },
     {
-      "rank": 110,
+      "rank": 112,
       "book_id": "11119284",
       "book_name": "给猫绝育后成了它道侣",
       "author": "非刀",
@@ -4768,11 +4840,11 @@
       "thumb_url": "https://i3-static.jjwxc.net/authorimagespace.php?path=MTQ5MDA0Ng==&imageName=20261028225448.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11119284",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1490046",
-      "rank_change": 0,
-      "history_days": 16
+      "rank_change": -2,
+      "history_days": 17
     },
     {
-      "rank": 111,
+      "rank": 113,
       "book_id": "10529104",
       "book_name": "小可怜被人外家族团宠了",
       "author": "眠眠海",
@@ -4813,11 +4885,11 @@
       "thumb_url": "https://img11.360buyimg.com/ddimg/jfs/t1/518042/38/12531/115843/6aabc797F40fd99a2/001530343801feb1.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10529104",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4406434",
-      "rank_change": 0,
-      "history_days": 13
+      "rank_change": -2,
+      "history_days": 14
     },
     {
-      "rank": 112,
+      "rank": 114,
       "book_id": "10606388",
       "book_name": "恶毒炮灰也会被强取豪夺吗？",
       "author": "梦里还花呗",
@@ -4858,11 +4930,11 @@
       "thumb_url": "https://img13.360buyimg.com/ddimg/jfs/t1/449954/16/11669/74856/6a59deb6Fc57392c8/0015304438a1f1b2.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10606388",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=6772196",
-      "rank_change": 0,
-      "history_days": 11
+      "rank_change": -2,
+      "history_days": 12
     },
     {
-      "rank": 113,
+      "rank": 115,
       "book_id": "11039754",
       "book_name": "阎王要你三更死？我不同意",
       "author": "月海妖后",
@@ -4903,11 +4975,54 @@
       "thumb_url": "https://i6-static.jjwxc.net/tmp/backend/authorspace/s1/4/3916/391534/20260912031403_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11039754",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=391534",
-      "rank_change": 0,
-      "history_days": 22
+      "rank_change": -2,
+      "history_days": 23
     },
     {
-      "rank": 114,
+      "rank": 116,
+      "book_id": "6654139",
+      "book_name": "晨昏不休",
+      "author": "洝九微",
+      "channel": "言情",
+      "nature": "原创",
+      "genre": "言情",
+      "era": "近代现代",
+      "theme": "爱情",
+      "primary_tag": "言情",
+      "secondary_tags": [
+        "近代现代",
+        "爱情",
+        "豪门世家",
+        "情有独钟",
+        "破镜重圆",
+        "天之骄子",
+        "业界精英"
+      ],
+      "all_tags": [
+        "原创",
+        "言情",
+        "近代现代",
+        "爱情",
+        "豪门世家",
+        "情有独钟",
+        "破镜重圆",
+        "天之骄子",
+        "业界精英"
+      ],
+      "score": 52255652,
+      "score_display": "52.3M",
+      "abstract": "同类型预收文《春夜蝴蝶》，求收藏 美人翻译×京圈大佬│清醒坚韧×位高权重 年上│身份差│上位者低头│破镜重圆│追妻 桑渔和温晏清的相遇是个意外。 那天她被一公子哥纠缠，温晏清恰好经过。在她面前耀武扬威的公子哥，到了温晏清面前，规规矩矩，毕恭毕敬。 她叫他温先生，知道他是这四九城里贵不可攀的人物。温雅自持，绅士守礼。 却也在无人的角落，被他困在身前，一遍遍领教他的恶劣。 / 分手那天，是个下雪的冬夜。 霜色长街，桑渔站在温晏清面前，眸光清亮。 “谢谢温先生之前的照顾。” “那我就先走啦。” 温晏清在伶仃细雪中抬眸：“想清楚了？” “走了，以后我身边就是别人。” 雪粒子沾湿了男人的眼睫，桑渔看不懂",
+      "status": "连载中",
+      "word_count": "0",
+      "update_time": "2026-11-25 17:00:00",
+      "thumb_url": "https://img12.360buyimg.com/ddimg/jfs/t1/591912/17/12586/35053/6b141850F3d99b890/00152f04382363dc.jpg",
+      "book_url": "https://www.jjwxc.net/onebook.php?novelid=6654139",
+      "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2211849",
+      "rank_change": "new",
+      "history_days": 1
+    },
+    {
+      "rank": 117,
       "book_id": "9153107",
       "book_name": "你也爱养棉花娃娃吗？",
       "author": "草莓菠萝蜜",
@@ -4948,11 +5063,11 @@
       "thumb_url": "https://i2-static.jjwxc.net/tmp/backend/authorspace/s1/64/63431/6343059/20261106222816_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9153107",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=6343059",
-      "rank_change": 0,
-      "history_days": 13
+      "rank_change": -3,
+      "history_days": 14
     },
     {
-      "rank": 115,
+      "rank": 118,
       "book_id": "10408427",
       "book_name": "暴君俘虏敌国孕妃后",
       "author": "BRI",
@@ -4993,11 +5108,11 @@
       "thumb_url": "https://i9-static.jjwxc.net/tmp/backend/authorspace/s1/23/22062/2206147/20261108141058_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10408427",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2206147",
-      "rank_change": 0,
-      "history_days": 8
+      "rank_change": -3,
+      "history_days": 9
     },
     {
-      "rank": 116,
+      "rank": 119,
       "book_id": "9208195",
       "book_name": "你管这叫F级？",
       "author": "今却",
@@ -5034,11 +5149,11 @@
       "thumb_url": "https://i7-static.jjwxc.net/tmp/backend/authorspace/s1/45/44458/4445754/20261130173357_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9208195",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4445754",
-      "rank_change": 0,
-      "history_days": 16
+      "rank_change": -3,
+      "history_days": 17
     },
     {
-      "rank": 117,
+      "rank": 120,
       "book_id": "11079623",
       "book_name": "蘅君",
       "author": "一明觉书",
@@ -5075,11 +5190,11 @@
       "thumb_url": "https://i2-static.jjwxc.net/authorimagespace.php?path=MjY2NzYyOQ==&imageName=20261101213001.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11079623",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2667629",
-      "rank_change": 0,
-      "history_days": 23
+      "rank_change": -3,
+      "history_days": 24
     },
     {
-      "rank": 118,
+      "rank": 121,
       "book_id": "4050307",
       "book_name": "冤种夫妻的市井日常（穿书）",
       "author": "荷风送",
@@ -5116,11 +5231,11 @@
       "thumb_url": "https://i9-static.jjwxc.net/authorimagespace.php?path=ODUyMTA1&imageName=20261126145953.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=4050307",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=852105",
-      "rank_change": 0,
-      "history_days": 13
+      "rank_change": -3,
+      "history_days": 14
     },
     {
-      "rank": 119,
+      "rank": 122,
       "book_id": "6795206",
       "book_name": "梦华东京·笼中鸟",
       "author": "于欢",
@@ -5161,11 +5276,11 @@
       "thumb_url": "https://i3-static.jjwxc.net/tmp/backend/authorspace/s1/21/20660/2065955/20260919162343_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=6795206",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2065955",
-      "rank_change": 0,
-      "history_days": 27
+      "rank_change": -3,
+      "history_days": 28
     },
     {
-      "rank": 120,
+      "rank": 123,
       "book_id": "4713930",
       "book_name": "九零神婆抓鬼日常",
       "author": "梦廊雨",
@@ -5202,11 +5317,11 @@
       "thumb_url": "https://i1-static.jjwxc.net/authorimagespace.php?path=ODE5MTE0&imageName=20261124180517.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=4713930",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=819114",
-      "rank_change": 0,
-      "history_days": 13
+      "rank_change": -3,
+      "history_days": 14
     },
     {
-      "rank": 121,
+      "rank": 124,
       "book_id": "10293367",
       "book_name": "摄像头攻的悲剧！",
       "author": "黑夜长明",
@@ -5243,11 +5358,56 @@
       "thumb_url": "https://i8-static.jjwxc.net/authorimagespace.php?path=MjI5NDY0Mw==&imageName=20260112153820.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10293367",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2294643",
-      "rank_change": 0,
-      "history_days": 18
+      "rank_change": -3,
+      "history_days": 19
     },
     {
-      "rank": 122,
+      "rank": 125,
+      "book_id": "8370120",
+      "book_name": "直男沦为动物世界易孕母亲（快穿）",
+      "author": "香酥牛排",
+      "channel": "纯爱",
+      "nature": "原创",
+      "genre": "纯爱",
+      "era": "近代现代",
+      "theme": "爱情",
+      "primary_tag": "纯爱",
+      "secondary_tags": [
+        "近代现代",
+        "爱情",
+        "幻想空间",
+        "情有独钟",
+        "穿越时空",
+        "甜文",
+        "爽文",
+        "万人迷"
+      ],
+      "all_tags": [
+        "原创",
+        "纯爱",
+        "近代现代",
+        "爱情",
+        "幻想空间",
+        "情有独钟",
+        "穿越时空",
+        "甜文",
+        "爽文",
+        "万人迷"
+      ],
+      "score": 46321864,
+      "score_display": "46.3M",
+      "abstract": "我叫季白，穿进了一个近乎变态的动物世界，周围被各种雄性包围，它们都在窥伺我的肚子，哪怕孕期也不能幸免…… 第一次穿成斑鬣狗，在被争夺配偶权时遇到了我心仪的女王，我以为我遇到了真爱，可没想到女王掏出来比我还大。 于是，我怀孕了，我不堪屈辱想逃走，却被那坏家伙拖回去强行孕期play…… 后来，崽崽们叽叽喳喳地围着我叫，我很烦，但我肚子里还有一窝，我成了易孕体质，逢配必中。 第二次穿成星际帝国那个漂亮元帅的精神体黑豹，我以为我终于可以安心。 可没想到一群阴暗的雄性让他怀了孕，而我的肚子也大了起来？ 雄性人类和漂亮元帅配对，而那群饥渴交加的动物精神体和我配对，我已经疯了。 我想脱离漂亮元帅，可我不知道",
+      "status": "连载中",
+      "word_count": "0",
+      "update_time": "2026-11-25 16:41:41",
+      "thumb_url": "https://i7-static.jjwxc.net/tmp/backend/authorspace/s1/41/40083/4008211/20261203121300_300_420.jpg",
+      "book_url": "https://www.jjwxc.net/onebook.php?novelid=8370120",
+      "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4008211",
+      "rank_change": "new",
+      "history_days": 1
+    },
+    {
+      "rank": 126,
       "book_id": "9402797",
       "book_name": "清冷仙尊沦为可怜虫母",
       "author": "钱兔",
@@ -5288,11 +5448,11 @@
       "thumb_url": "https://bbs-static.jjwxc.net/upload/202508/14/14-466fa46.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9402797",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=6346549",
-      "rank_change": 0,
-      "history_days": 5
+      "rank_change": -4,
+      "history_days": 6
     },
     {
-      "rank": 123,
+      "rank": 127,
       "book_id": "10929969",
       "book_name": "恶妻珠珠娇软可欺",
       "author": "公子开",
@@ -5329,56 +5489,11 @@
       "thumb_url": "https://i.hd-r.cn/b3c5be31-9768-4db3-909b-559b002196db.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10929969",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1612888",
-      "rank_change": 0,
-      "history_days": 29
-    },
-    {
-      "rank": 124,
-      "book_id": "7687387",
-      "book_name": "失忆后被豪门前夫宠上天",
-      "author": "水清音",
-      "channel": "纯爱",
-      "nature": "原创",
-      "genre": "纯爱",
-      "era": "近代现代",
-      "theme": "爱情",
-      "primary_tag": "纯爱",
-      "secondary_tags": [
-        "近代现代",
-        "爱情",
-        "幻想空间",
-        "豪门世家",
-        "情有独钟",
-        "甜文",
-        "轻松",
-        "失忆"
-      ],
-      "all_tags": [
-        "原创",
-        "纯爱",
-        "近代现代",
-        "爱情",
-        "幻想空间",
-        "豪门世家",
-        "情有独钟",
-        "甜文",
-        "轻松",
-        "失忆"
-      ],
-      "score": 45030172,
-      "score_display": "45.0M",
-      "abstract": "苏阮吵着要和傅修齐离婚，闹得天下皆知。 谁知拿到离婚协议第二天，苏阮摔坏脑袋，失忆了。 醒来后揣着过期婚戒满大街找他老公。 傅修齐冷漠嗤笑：“我们已经离婚了，你爱找谁找谁。” 苏阮傻乎乎拉着路人帅哥问：“你是我的老公吗？” 傅修齐咬牙切齿，把人抱回了家。 * 人们都知道，傅氏集团太子爷傅修齐狠戾冷情，报复心极强，是极难招惹的顶级Alpha。 谁知道在阴沟里翻了船，被一个小omega骗钱骗色，最后还骗了婚。 众人一致认为傅修齐把苏阮带回家，是为了方便打击报复。 不料看见的画风却和他们的期待背道而驰—— 苏阮低血糖犯了，傅修齐就把他抱护在腿上，一小勺一小勺把糖水喂给他。 苏阮说想要看海，傅修齐就买",
-      "status": "连载中",
-      "word_count": "0",
-      "update_time": "2026-10-26 13:00:00",
-      "thumb_url": "https://i8-static.jjwxc.net/tmp/backend/authorspace/s1/42/41963/4196240/20241022214824_300_420.jpeg",
-      "book_url": "https://www.jjwxc.net/onebook.php?novelid=7687387",
-      "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4196240",
-      "rank_change": 0,
+      "rank_change": -4,
       "history_days": 30
     },
     {
-      "rank": 125,
+      "rank": 128,
       "book_id": "10020246",
       "book_name": "寡嫂",
       "author": "春棠许许",
@@ -5415,11 +5530,11 @@
       "thumb_url": "https://i6-static.jjwxc.net/tmp/backend/authorspace/s1/28/27466/2746538/20260910084324_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10020246",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2746538",
-      "rank_change": 0,
-      "history_days": 12
+      "rank_change": -3,
+      "history_days": 13
     },
     {
-      "rank": 126,
+      "rank": 129,
       "book_id": "7548151",
       "book_name": "穿成限制文女配后和暴君中了情蛊",
       "author": "个包子哒",
@@ -5456,11 +5571,11 @@
       "thumb_url": "https://img12.360buyimg.com/ddimg/jfs/t1/458087/8/4395/111677/6a2f6494Fdb6123d4/0015303438ad2267.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=7548151",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2312353",
-      "rank_change": 0,
-      "history_days": 12
+      "rank_change": -3,
+      "history_days": 13
     },
     {
-      "rank": 127,
+      "rank": 130,
       "book_id": "3104056",
       "book_name": "八零大院她不想努力了",
       "author": "衣青箬",
@@ -5501,11 +5616,11 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=3104056&coverid=159&ver=51802bf44ba547d96dd80da538197dc5",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=3104056",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1103776",
-      "rank_change": 0,
-      "history_days": 28
+      "rank_change": -3,
+      "history_days": 29
     },
     {
-      "rank": 128,
+      "rank": 131,
       "book_id": "10793518",
       "book_name": "老农民误入攻略游戏",
       "author": "三风吟",
@@ -5542,11 +5657,11 @@
       "thumb_url": "https://i0-static.jjwxc.net/tmp/backend/authorspace/s1/66/65422/6542187/20261103231950_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10793518",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=6542187",
-      "rank_change": 0,
-      "history_days": 14
+      "rank_change": -3,
+      "history_days": 15
     },
     {
-      "rank": 129,
+      "rank": 132,
       "book_id": "9958283",
       "book_name": "你怎么和我叔叔成亲了",
       "author": "午时茶",
@@ -5587,11 +5702,11 @@
       "thumb_url": "https://i2-static.jjwxc.net/authorimagespace.php?path=MTE1MzczMg==&imageName=20251106155037.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9958283",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1153732",
-      "rank_change": 0,
-      "history_days": 13
+      "rank_change": -3,
+      "history_days": 14
     },
     {
-      "rank": 130,
+      "rank": 133,
       "book_id": "10010285",
       "book_name": "如果我能早点拥抱你",
       "author": "念轻弦",
@@ -5630,11 +5745,11 @@
       "thumb_url": "https://i4-static.jjwxc.net/tmp/backend/authorspace/s1/69/68927/6892660/20261030205318_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10010285",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=6892660",
-      "rank_change": 0,
-      "history_days": 9
+      "rank_change": -3,
+      "history_days": 10
     },
     {
-      "rank": 131,
+      "rank": 134,
       "book_id": "9547651",
       "book_name": "说好的龙傲天呢？",
       "author": "钝角大师",
@@ -5675,11 +5790,11 @@
       "thumb_url": "https://img10.360buyimg.com/ddimg/jfs/t1/526164/16/14449/126693/6abe620fFb807bdb7/0015303438f8b44b.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9547651",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=6694867",
-      "rank_change": 0,
-      "history_days": 3
+      "rank_change": -3,
+      "history_days": 4
     },
     {
-      "rank": 132,
+      "rank": 135,
       "book_id": "4378686",
       "book_name": "宋家哥儿要个相公",
       "author": "熊春",
@@ -5720,11 +5835,11 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=4378686&coverid=222&ver=12b0c2cc3d9540f4cdf4cc6fd918650f",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=4378686",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2232874",
-      "rank_change": 0,
-      "history_days": 9
+      "rank_change": -3,
+      "history_days": 10
     },
     {
-      "rank": 133,
+      "rank": 136,
       "book_id": "8825818",
       "book_name": "靠抽奖在求生游戏囤货",
       "author": "秋筠",
@@ -5765,11 +5880,11 @@
       "thumb_url": "https://i9-static.jjwxc.net/tmp/backend/authorspace/s1/21/20472/2047197/20261109111623_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8825818",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2047197",
-      "rank_change": 0,
-      "history_days": 10
+      "rank_change": -3,
+      "history_days": 11
     },
     {
-      "rank": 134,
+      "rank": 137,
       "book_id": "10737098",
       "book_name": "临死前被老婆召唤到了古代",
       "author": "谢千钧",
@@ -5810,11 +5925,11 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=10737098&coverid=224&ver=94228534968345dab45b96d6393584b1",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10737098",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2721750",
-      "rank_change": 0,
-      "history_days": 2
+      "rank_change": -3,
+      "history_days": 3
     },
     {
-      "rank": 135,
+      "rank": 138,
       "book_id": "10320483",
       "book_name": "职业前妻，广受好评",
       "author": "噤非",
@@ -5853,11 +5968,11 @@
       "thumb_url": "https://i0-static.jjwxc.net/authorimagespace.php?path=MjM4OTY1MA==&imageName=20251202022313.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10320483",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2389650",
-      "rank_change": 0,
-      "history_days": 6
+      "rank_change": -3,
+      "history_days": 7
     },
     {
-      "rank": 136,
+      "rank": 139,
       "book_id": "7835043",
       "book_name": "兄长与我",
       "author": "泡芙茶",
@@ -5898,11 +6013,11 @@
       "thumb_url": "https://i6-static.jjwxc.net/tmp/backend/authorspace/s1/33/32294/3229359/20260803202605_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=7835043",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3229359",
-      "rank_change": 0,
-      "history_days": 13
+      "rank_change": -3,
+      "history_days": 14
     },
     {
-      "rank": 137,
+      "rank": 140,
       "book_id": "8600221",
       "book_name": "和冷淡前夫重回高中",
       "author": "封诀",
@@ -5943,11 +6058,11 @@
       "thumb_url": "https://i8-static.jjwxc.net/authorimagespace.php?path=MjYzNjc1NQ==&imageName=20261007182840.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8600221",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2636755",
-      "rank_change": 0,
-      "history_days": 8
+      "rank_change": -3,
+      "history_days": 9
     },
     {
-      "rank": 138,
+      "rank": 141,
       "book_id": "10639143",
       "book_name": "昭武司艳闻录",
       "author": "鹿忘",
@@ -5988,11 +6103,11 @@
       "thumb_url": "https://i3-static.jjwxc.net/tmp/backend/authorspace/s1/10/9084/908316/20260529153027_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10639143",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=908316",
-      "rank_change": 0,
-      "history_days": 19
+      "rank_change": -3,
+      "history_days": 20
     },
     {
-      "rank": 139,
+      "rank": 142,
       "book_id": "10001064",
       "book_name": "大杂院的小寡妇，她来自苗疆[六零]",
       "author": "瑟嫣",
@@ -6031,11 +6146,11 @@
       "thumb_url": "https://i5-static.jjwxc.net/authorimagespace.php?path=OTkyNjc3&imageName=20251018183707.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10001064",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=992677",
-      "rank_change": 0,
-      "history_days": 27
+      "rank_change": -3,
+      "history_days": 28
     },
     {
-      "rank": 140,
+      "rank": 143,
       "book_id": "9613853",
       "book_name": "全球游戏：群星璀璨时",
       "author": "叶悠悠",
@@ -6074,11 +6189,11 @@
       "thumb_url": "https://i3-static.jjwxc.net/authorimagespace.php?path=OTUxNTMz&imageName=20261031224737.png",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9613853",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=951533",
-      "rank_change": 0,
-      "history_days": 24
+      "rank_change": -3,
+      "history_days": 25
     },
     {
-      "rank": 141,
+      "rank": 144,
       "book_id": "9805084",
       "book_name": "开棺见妻",
       "author": "羁南",
@@ -6117,11 +6232,11 @@
       "thumb_url": "https://i5-static.jjwxc.net/tmp/backend/authorspace/s1/49/48093/4809231/20261019133004_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9805084",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4809231",
-      "rank_change": 0,
-      "history_days": 15
+      "rank_change": -3,
+      "history_days": 16
     },
     {
-      "rank": 142,
+      "rank": 145,
       "book_id": "6137943",
       "book_name": "流放海南后，古今摆摊养家计",
       "author": "兰双",
@@ -6162,11 +6277,11 @@
       "thumb_url": "https://i7-static.jjwxc.net/tmp/backend/authorspace/s1/13/12190/1218901/20261112184532_300_420.png",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=6137943",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1218901",
-      "rank_change": 0,
-      "history_days": 16
+      "rank_change": -3,
+      "history_days": 17
     },
     {
-      "rank": 143,
+      "rank": 146,
       "book_id": "10660679",
       "book_name": "小塔灵在线飞升",
       "author": "山石土",
@@ -6207,11 +6322,11 @@
       "thumb_url": "https://i2-static.jjwxc.net/authorimagespace.php?path=MzEyNjgyNQ==&imageName=20261030130939.png",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10660679",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3126825",
-      "rank_change": 0,
-      "history_days": 16
+      "rank_change": -3,
+      "history_days": 17
     },
     {
-      "rank": 144,
+      "rank": 147,
       "book_id": "10501607",
       "book_name": "今夜与人外共枕[单元]",
       "author": "李秋琅",
@@ -6243,7 +6358,7 @@
         "HE",
         "单元文"
       ],
-      "score": 40671576,
+      "score": 40697992,
       "score_display": "40.7M",
       "abstract": "每晚九点更，1v1，he，单元文。 1. 【阴湿女鬼章节】（情有独钟|先婚后爱|人鬼情未了） 头七那天，死去的妻子谢清回来了，容颜有改，性情大变，夏梦心开始听不懂她的语言，很难读懂她内心的想法。 但和以往相同的是，谢清依旧有着一头乌黑的秀发。 渐渐地，夏梦心发现她似乎可以操纵那些头发，它和它们的主人一样，喜欢勾她的小指，也喜欢与她纠缠。 夏梦心开始饲喂起这只鬼。 至于食物是…… 2.【我的蟒蛇恋人】（前世今生|再续前缘） 一次深山之旅，江染带回的不止一朵火红的山茶，还有一条金色的小蛇。 她把山茶和小蛇一同饲养起来。 几天后，山茶枯萎了，但那条蛇，却长得越来越大。 再后来，江染开始频繁梦到一个画",
       "status": "连载中",
@@ -6252,11 +6367,11 @@
       "thumb_url": "https://i1-static.jjwxc.net/tmp/backend/authorspace/s1/13/12762/1276159/20260215170039_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10501607",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1276159",
-      "rank_change": 0,
-      "history_days": 2
+      "rank_change": -3,
+      "history_days": 3
     },
     {
-      "rank": 145,
+      "rank": 148,
       "book_id": "8858826",
       "book_name": "重生后成了前夫的继妹",
       "author": "程十七",
@@ -6295,11 +6410,11 @@
       "thumb_url": "https://i3-static.jjwxc.net/tmp/backend/authorspace/s1/12/11631/1163015/20261117072901_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8858826",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1163015",
-      "rank_change": 0,
-      "history_days": 8
+      "rank_change": -3,
+      "history_days": 9
     },
     {
-      "rank": 146,
+      "rank": 149,
       "book_id": "8794738",
       "book_name": "末世回来后被大小姐O独占",
       "author": "浅厘",
@@ -6340,11 +6455,11 @@
       "thumb_url": "https://i9-static.jjwxc.net/tmp/backend/authorspace/s1/62/61919/6191893/20261102123715_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8794738",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=6191893",
-      "rank_change": 0,
-      "history_days": 7
+      "rank_change": -3,
+      "history_days": 8
     },
     {
-      "rank": 147,
+      "rank": 150,
       "book_id": "8606281",
       "book_name": "碎糖",
       "author": "池芒",
@@ -6385,11 +6500,11 @@
       "thumb_url": "https://i5-static.jjwxc.net/tmp/backend/authorspace/s1/25/24024/2402320/20240910162714_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8606281",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2402320",
-      "rank_change": 0,
-      "history_days": 10
+      "rank_change": -3,
+      "history_days": 11
     },
     {
-      "rank": 148,
+      "rank": 151,
       "book_id": "10898273",
       "book_name": "白月光与红玫瑰",
       "author": "羲玥公子",
@@ -6430,50 +6545,11 @@
       "thumb_url": "https://i2-static.jjwxc.net/tmp/backend/authorspace/s1/9/8861/886083/20260722083656_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10898273",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=886083",
-      "rank_change": 0,
-      "history_days": 10
+      "rank_change": -3,
+      "history_days": 11
     },
     {
-      "rank": 149,
-      "book_id": "11098219",
-      "book_name": "强吻暗恋的直女老师后",
-      "author": "一个白羊",
-      "channel": "多元",
-      "nature": "原创",
-      "genre": "多元",
-      "era": "近代现代",
-      "theme": "爱情",
-      "primary_tag": "多元",
-      "secondary_tags": [
-        "近代现代",
-        "爱情",
-        "强强",
-        "边缘恋歌",
-        "轻松"
-      ],
-      "all_tags": [
-        "原创",
-        "多元",
-        "近代现代",
-        "爱情",
-        "强强",
-        "边缘恋歌",
-        "轻松"
-      ],
-      "score": 39337112,
-      "score_display": "39.3M",
-      "abstract": "冷傲高岭之花妹x冷御理性高智姐 深柜x直女 顾妍见过很多穿西装的人，也见过很多穿帆布鞋的人，韩澈是唯一一个让她觉得，这两样东西天生就该搭在一起的人。 十七岁的她这样觉得，二十七岁的她依然这样觉得。 顾妍以为再见至少算得上一场久别重逢，直到电梯擦肩，她才发现她记了十年的人，不认识她了。 韩晟是韩澈的侄女，眉眼与韩澈有三分相似。 韩晟喜欢顾妍。 两人各取所需。 韩澈与男人正大光明交往越是稳定，顾妍与韩晟无名无份纠缠越是酣烈。 某次韩澈去韩晟家里，顾妍也在，韩晟在睡觉，助听器放在卧室床头柜上。 “韩老师。”顾妍开口的声音哑得厉害。 “嗯？” “你的香水很好闻，什么牌子什么味道，方便告诉我吗？” 后来",
-      "status": "连载中",
-      "word_count": "0",
-      "update_time": "2026-10-26 05:22:00",
-      "thumb_url": "https://i3-static.jjwxc.net/tmp/backend/authorspace/s1/44/43748/4374754/20261104074459_300_420.jpeg",
-      "book_url": "https://www.jjwxc.net/onebook.php?novelid=11098219",
-      "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4374754",
-      "rank_change": 0,
-      "history_days": 20
-    },
-    {
-      "rank": 150,
+      "rank": 152,
       "book_id": "11174989",
       "book_name": "唐总，你进错房间了",
       "author": "若诗安轩",
@@ -6510,11 +6586,11 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=11174989&coverid=104&ver=0990c0bf83e6a6cb33bbb92829decfb1",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11174989",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2465550",
-      "rank_change": 0,
-      "history_days": 18
+      "rank_change": -2,
+      "history_days": 19
     },
     {
-      "rank": 151,
+      "rank": 153,
       "book_id": "11206824",
       "book_name": "他把他藏了起来",
       "author": "若诗安轩",
@@ -6551,11 +6627,11 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=11206824&coverid=40&ver=93432304813f3226bf832ec9aad5bf10",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11206824",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2465550",
-      "rank_change": 0,
-      "history_days": 5
+      "rank_change": -2,
+      "history_days": 6
     },
     {
-      "rank": 152,
+      "rank": 154,
       "book_id": "11095721",
       "book_name": "联姻",
       "author": "安日天",
@@ -6596,11 +6672,11 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=11095721&coverid=20&ver=59c06a395e7a6bee230c7a2f178f0692",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11095721",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4832457",
-      "rank_change": 0,
-      "history_days": 15
+      "rank_change": -2,
+      "history_days": 16
     },
     {
-      "rank": 153,
+      "rank": 155,
       "book_id": "4484224",
       "book_name": "和宿敌前任绑定后被抚慰了",
       "author": "醉狸贪月",
@@ -6641,11 +6717,11 @@
       "thumb_url": "https://bbs-static.jjwxc.net/upload/202611/05/05-f82ffe8.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=4484224",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1750126",
-      "rank_change": 0,
-      "history_days": 28
+      "rank_change": -2,
+      "history_days": 29
     },
     {
-      "rank": 154,
+      "rank": 156,
       "book_id": "10707359",
       "book_name": "病弱团宠，但怪物之主",
       "author": "一只冷冷",
@@ -6686,11 +6762,11 @@
       "thumb_url": "https://i4-static.jjwxc.net/tmp/backend/authorspace/s1/67/66227/6622645/20260601195229_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10707359",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=6622645",
-      "rank_change": 0,
-      "history_days": 18
+      "rank_change": -2,
+      "history_days": 19
     },
     {
-      "rank": 155,
+      "rank": 157,
       "book_id": "10421709",
       "book_name": "人！请跟我孵蛋！",
       "author": "六出轻吕",
@@ -6731,11 +6807,11 @@
       "thumb_url": "https://i9-static.jjwxc.net/authorimagespace.php?path=MjAyNzU0OQ==&imageName=20260107192552.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10421709",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2027549",
-      "rank_change": 0,
-      "history_days": 7
+      "rank_change": -2,
+      "history_days": 8
     },
     {
-      "rank": 156,
+      "rank": 158,
       "book_id": "10001406",
       "book_name": "一颗绿橘",
       "author": "宋春禾",
@@ -6776,11 +6852,11 @@
       "thumb_url": "https://i6-static.jjwxc.net/tmp/backend/authorspace/s1/47/46036/4603527/20260615164013_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10001406",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4603527",
-      "rank_change": 0,
-      "history_days": 8
+      "rank_change": -2,
+      "history_days": 9
     },
     {
-      "rank": 157,
+      "rank": 159,
       "book_id": "6762817",
       "book_name": "微臣只会修路",
       "author": "凤九幽",
@@ -6819,56 +6895,11 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=6762817&coverid=39&ver=62e344298bb23d73235f10304bb8fc7f",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=6762817",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=507707",
-      "rank_change": 0,
-      "history_days": 22
+      "rank_change": -2,
+      "history_days": 23
     },
     {
-      "rank": 158,
-      "book_id": "11083520",
-      "book_name": "女皇模拟器，但皇后是真的",
-      "author": "橘子没有籽",
-      "channel": "百合",
-      "nature": "原创",
-      "genre": "百合",
-      "era": "架空历史",
-      "theme": "爱情",
-      "primary_tag": "百合",
-      "secondary_tags": [
-        "架空历史",
-        "爱情",
-        "打脸",
-        "系统",
-        "爽文",
-        "反套路",
-        "天选之子",
-        "开挂"
-      ],
-      "all_tags": [
-        "原创",
-        "百合",
-        "架空历史",
-        "爱情",
-        "打脸",
-        "系统",
-        "爽文",
-        "反套路",
-        "天选之子",
-        "开挂"
-      ],
-      "score": 37254260,
-      "score_display": "37.3M",
-      "abstract": "【打脸逆袭爽文，CP温柔人妻诱受】 黎瑾寒一朝穿越，成为登基第二天的女皇。 唯一的问题是——原主文不成武不就，脑子还不好使。 [嘀！模拟器已开启，正在模拟中……] [今日下朝后，你去御花园赏花，喝了一杯侍女端来的茶水，毒发身亡。] 黎瑾寒：？！ 她堪堪止住前往御花园的脚步，绕道去了藏书阁。 [今日下朝后，你去藏书阁看书，喝了一杯侍女端来的茶水，毒发身亡。] 黎瑾寒：不是，这茶水我非喝不可吗？ 她干脆走去最近的皇后寝宫，寻思着找个时机，把杯子砸了。 [今日下朝后，你去皇后宫中，喝了一杯侍女端来的茶水，■■……] 居然是马赛克。 排除法，那当然是去找皇后了。 于是，她连续十晚留宿皇后宫中，却夜夜止",
-      "status": "连载中",
-      "word_count": "3006",
-      "update_time": "2026-10-26 12:00:00",
-      "thumb_url": "https://i4-static.jjwxc.net/authorimagespace.php?path=NDY4NDQ1Mg==&imageName=20260930082910.png",
-      "book_url": "https://www.jjwxc.net/onebook.php?novelid=11083520",
-      "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4684452",
-      "rank_change": 0,
-      "history_days": 11
-    },
-    {
-      "rank": 159,
+      "rank": 160,
       "book_id": "9314044",
       "book_name": "填补",
       "author": "故得",
@@ -6907,11 +6938,11 @@
       "thumb_url": "https://i7-static.jjwxc.net/tmp/backend/authorspace/s1/50/49938/4993731/20250101005848_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9314044",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4993731",
-      "rank_change": 0,
-      "history_days": 6
+      "rank_change": -1,
+      "history_days": 7
     },
     {
-      "rank": 160,
+      "rank": 161,
       "book_id": "5506748",
       "book_name": "资本家都是吸血鬼",
       "author": "阿柴老师",
@@ -6950,11 +6981,11 @@
       "thumb_url": "https://i3-static.jjwxc.net/authorimagespace.php?path=MjIzMzc3OQ==&imageName=20261120004959.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=5506748",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2233779",
-      "rank_change": 0,
-      "history_days": 11
+      "rank_change": -1,
+      "history_days": 12
     },
     {
-      "rank": 161,
+      "rank": 162,
       "book_id": "8672609",
       "book_name": "商籍仕子上青云",
       "author": "桃花白茶",
@@ -6995,11 +7026,54 @@
       "thumb_url": "https://i0-static.jjwxc.net/authorimagespace.php?path=Mzc5NzE1Mw==&imageName=20261120183258.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8672609",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3797153",
-      "rank_change": 0,
-      "history_days": 4
+      "rank_change": -1,
+      "history_days": 5
     },
     {
-      "rank": 162,
+      "rank": 163,
+      "book_id": "8821774",
+      "book_name": "吟游",
+      "author": "千载之下",
+      "channel": "言情",
+      "nature": "原创",
+      "genre": "言情",
+      "era": "近代现代",
+      "theme": "爱情",
+      "primary_tag": "言情",
+      "secondary_tags": [
+        "近代现代",
+        "爱情",
+        "都市",
+        "豪门世家",
+        "天作之合",
+        "业界精英",
+        "正剧"
+      ],
+      "all_tags": [
+        "原创",
+        "言情",
+        "近代现代",
+        "爱情",
+        "都市",
+        "豪门世家",
+        "天作之合",
+        "业界精英",
+        "正剧"
+      ],
+      "score": 34348592,
+      "score_display": "34.3M",
+      "abstract": "最爱他的那几年，小庄将两人的软硬件进行了全方位对比，不得不承认，像她这样的姑娘，一没家世，二没脑子，若不是踩了狗屎运，压根连认识人家的机会都没有。 条件不够，态度来凑，那就多爱他一点嘛。 可惜啊，谈恋爱好比耕地，讲究天时地利人和，不是你越使劲儿收获就越丰。 有的姑娘，什么都不用干，光一个背影往那一杵，爱情的土地自动迎来大丰收。 这大概就是白月光的威力吧。 【阅读指南】 ◎豪门公子vs追风女 ◎融合了暗恋、白月光、追妻火葬场等时尚元素 ◎双非C ◎出场时女主22岁，男主26岁",
+      "status": "连载中",
+      "word_count": "0",
+      "update_time": "2026-11-25 20:00:00",
+      "thumb_url": "https://wx3.sinaimg.cn/mw690/006N3Z38gy1i4o58lvmx6j315o1jktvv.jpg",
+      "book_url": "https://www.jjwxc.net/onebook.php?novelid=8821774",
+      "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1996152",
+      "rank_change": "new",
+      "history_days": 1
+    },
+    {
+      "rank": 164,
       "book_id": "11166889",
       "book_name": "凉风渐入晚间林",
       "author": "江湖太妖生",
@@ -7040,11 +7114,11 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=11166889&coverid=116&ver=9b9cee66f9edc22a5cf27a539dd38647",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11166889",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=285486",
-      "rank_change": 0,
-      "history_days": 7
+      "rank_change": -2,
+      "history_days": 8
     },
     {
-      "rank": 163,
+      "rank": 165,
       "book_id": "9324190",
       "book_name": "雪夜宜婚［先婚后爱］",
       "author": "在望w",
@@ -7083,11 +7157,11 @@
       "thumb_url": "https://i9-static.jjwxc.net/tmp/backend/authorspace/s1/58/57558/5755716/20261108002519_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9324190",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=5755716",
-      "rank_change": 0,
-      "history_days": 4
+      "rank_change": -2,
+      "history_days": 5
     },
     {
-      "rank": 164,
+      "rank": 166,
       "book_id": "9666200",
       "book_name": "社畜也会被阴湿男盯上吗？",
       "author": "孤白木",
@@ -7126,11 +7200,11 @@
       "thumb_url": "https://i2-static.jjwxc.net/tmp/backend/authorspace/s1/60/59421/5942029/20261119163129_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9666200",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=5942029",
-      "rank_change": 0,
-      "history_days": 4
+      "rank_change": -2,
+      "history_days": 5
     },
     {
-      "rank": 165,
+      "rank": 167,
       "book_id": "7646260",
       "book_name": "开酒楼养反派妻",
       "author": "一勺蓝",
@@ -7171,11 +7245,11 @@
       "thumb_url": "https://i6-static.jjwxc.net/tmp/backend/authorspace/s1/49/48064/4806372/20260720063729_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=7646260",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4806372",
-      "rank_change": 0,
-      "history_days": 4
+      "rank_change": -2,
+      "history_days": 5
     },
     {
-      "rank": 166,
+      "rank": 168,
       "book_id": "7085371",
       "book_name": "小村姑",
       "author": "红豆酬她",
@@ -7210,11 +7284,11 @@
       "thumb_url": "https://i0-static.jjwxc.net/tmp/backend/authorspace/s1/39/38027/3802670/20261108172943_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=7085371",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3802670",
-      "rank_change": 0,
-      "history_days": 5
+      "rank_change": -2,
+      "history_days": 6
     },
     {
-      "rank": 167,
+      "rank": 169,
       "book_id": "10832706",
       "book_name": "第八个春夏秋",
       "author": "江哩呀",
@@ -7255,11 +7329,11 @@
       "thumb_url": "https://i2-static.jjwxc.net/tmp/backend/authorspace/s1/76/75738/7573743/20261018225049_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10832706",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=7573743",
-      "rank_change": 0,
-      "history_days": 4
+      "rank_change": -2,
+      "history_days": 5
     },
     {
-      "rank": 168,
+      "rank": 170,
       "book_id": "9704136",
       "book_name": "代替姐姐嫁给年代文大佬后",
       "author": "当年明央",
@@ -7300,11 +7374,11 @@
       "thumb_url": "https://i5-static.jjwxc.net/tmp/backend/authorspace/s1/9/8122/812101/20261116011302_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9704136",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=812101",
-      "rank_change": 0,
-      "history_days": 3
+      "rank_change": -2,
+      "history_days": 4
     },
     {
-      "rank": 169,
+      "rank": 171,
       "book_id": "8691853",
       "book_name": "被杀手少年圈养了",
       "author": "逆温",
@@ -7339,56 +7413,11 @@
       "thumb_url": "https://i0-static.jjwxc.net/authorimagespace.php?path=MzMyNDk1NA==&imageName=20261112204304.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8691853",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3324954",
-      "rank_change": 0,
-      "history_days": 5
+      "rank_change": -2,
+      "history_days": 6
     },
     {
-      "rank": 170,
-      "book_id": "10707607",
-      "book_name": "被女主的白月光觊觎了",
-      "author": "夹心GGBOND",
-      "channel": "百合",
-      "nature": "原创",
-      "genre": "百合",
-      "era": "近代现代",
-      "theme": "爱情",
-      "primary_tag": "百合",
-      "secondary_tags": [
-        "近代现代",
-        "爱情",
-        "天作之合",
-        "甜文",
-        "穿书",
-        "校园",
-        "轻松",
-        "白月光"
-      ],
-      "all_tags": [
-        "原创",
-        "百合",
-        "近代现代",
-        "爱情",
-        "天作之合",
-        "甜文",
-        "穿书",
-        "校园",
-        "轻松",
-        "白月光"
-      ],
-      "score": 31615360,
-      "score_display": "31.6M",
-      "abstract": "表面清冷实则占有欲强学神x钓而不自知校霸 祝眠穿进了一本古早百合文里，成了书里同名同姓的炮灰，这个炮灰处处和女主作对，追求女主的白月光祁砚青，最后被女主报复，下场凄惨。 为了活命，祝眠发誓要让女主和白月光百年好合，于是开始疯狂为两人牵桥搭线。 众人起初以为这是祝眠这么做是为引起祁砚青的注意。然而突然某一天，祝眠从祁砚青身边消失了，一消失就是几个月。 她每天按时上课，不是在图书馆泡着，就是跑去自家公司体验生活，就连那头为了模仿女主留的短发也留长了。 有好事的人去八卦，问这位曾经的校霸怎么不缠着学神了。 祝眠想也没想就说：“是学习不好还是赚钱不香？为什么要喜欢一个不喜欢我的人？” 不远处的阴影里，",
-      "status": "连载中",
-      "word_count": "6108",
-      "update_time": "2026-10-26 13:14:15",
-      "thumb_url": "https://img13.360buyimg.com/ddimg/jfs/t1/545482/4/4458/56427/6adcb070F6b9d700d/0015258348177ec1.jpg",
-      "book_url": "https://www.jjwxc.net/onebook.php?novelid=10707607",
-      "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=7331070",
-      "rank_change": 0,
-      "history_days": 3
-    },
-    {
-      "rank": 171,
+      "rank": 172,
       "book_id": "5299520",
       "book_name": "九零黄金万两",
       "author": "白夜未明",
@@ -7429,11 +7458,11 @@
       "thumb_url": "https://i8-static.jjwxc.net/tmp/backend/authorspace/s1/12/11421/1142026/20261001191343_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=5299520",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1142026",
-      "rank_change": 0,
-      "history_days": 4
+      "rank_change": -1,
+      "history_days": 5
     },
     {
-      "rank": 172,
+      "rank": 173,
       "book_id": "11163700",
       "book_name": "高空求生：我来自平行世界",
       "author": "西大秦",
@@ -7470,53 +7499,8 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=11163700&coverid=119&ver=9360e97b09706a7e777cdf87a0297970",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11163700",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1803081",
-      "rank_change": 0,
-      "history_days": 21
-    },
-    {
-      "rank": 173,
-      "book_id": "10253196",
-      "book_name": "男菩萨主播，但榜一是前男友",
-      "author": "却昭",
-      "channel": "纯爱",
-      "nature": "原创",
-      "genre": "纯爱",
-      "era": "近代现代",
-      "theme": "爱情",
-      "primary_tag": "纯爱",
-      "secondary_tags": [
-        "近代现代",
-        "爱情",
-        "都市",
-        "情有独钟",
-        "甜文",
-        "直播",
-        "轻松",
-        "弹幕"
-      ],
-      "all_tags": [
-        "原创",
-        "纯爱",
-        "近代现代",
-        "爱情",
-        "都市",
-        "情有独钟",
-        "甜文",
-        "直播",
-        "轻松",
-        "弹幕"
-      ],
-      "score": 31258402,
-      "score_display": "31.3M",
-      "abstract": "言呈锦，大学四年卷生卷死，卷到最后一无所有，一朝意外还进了病房。 从此想通开始摆烂，毕业后斩断所有联系，包括男友，转行去当了娱乐主播。 他生得好，一双桃花眼整日笑吟吟的，凭借着一张白皮肌肉照，吸粉无粉。 后台评论整日99+： 【光看身材，就知道建模很顶】 【这冷白皮，这腹肌，斯哈斯哈】 【小哥哥，你知道的，我从小就没有老婆】 言呈锦时不时会发些健身视频，里面的他穿背心露肌肉，就此成了赛博活菩萨。 * 最近空降一位大佬，撒钱如流水。开播后不到一小时，就稳稳成了榜一。 大佬出手阔绰，却是个对直播一窍不通的小白。 弹幕笑疯了，一边感叹初恋大哥的含金量，一边磕起了榜一和主播的cp。 大佬又是加粉丝团，",
-      "status": "连载中",
-      "word_count": "7384",
-      "update_time": "2026-10-26 00:00:00",
-      "thumb_url": "https://i7-static.jjwxc.net/tmp/backend/authorspace/s1/66/65088/6508765/20260830203543_300_420.jpg",
-      "book_url": "https://www.jjwxc.net/onebook.php?novelid=10253196",
-      "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=6508765",
-      "rank_change": 0,
-      "history_days": 7
+      "rank_change": -1,
+      "history_days": 22
     },
     {
       "rank": 174,
@@ -7559,7 +7543,7 @@
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8498042",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=5380942",
       "rank_change": 0,
-      "history_days": 6
+      "history_days": 7
     },
     {
       "rank": 175,
@@ -7596,7 +7580,7 @@
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=5029264",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=825266",
       "rank_change": 0,
-      "history_days": 9
+      "history_days": 10
     },
     {
       "rank": 176,
@@ -7641,55 +7625,10 @@
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8607855",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2278417",
       "rank_change": 0,
-      "history_days": 22
+      "history_days": 23
     },
     {
       "rank": 177,
-      "book_id": "10060921",
-      "book_name": "人外：锁血0.5，杀穿末世",
-      "author": "见雪青",
-      "channel": "纯爱",
-      "nature": "原创",
-      "genre": "纯爱",
-      "era": "幻想未来",
-      "theme": "剧情",
-      "primary_tag": "纯爱",
-      "secondary_tags": [
-        "幻想未来",
-        "剧情",
-        "灵异神怪",
-        "异能",
-        "末世",
-        "无限流",
-        "热血",
-        "美强惨"
-      ],
-      "all_tags": [
-        "原创",
-        "纯爱",
-        "幻想未来",
-        "剧情",
-        "灵异神怪",
-        "异能",
-        "末世",
-        "无限流",
-        "热血",
-        "美强惨"
-      ],
-      "score": 30797064,
-      "score_display": "30.8M",
-      "abstract": "｜末世｜无限流｜人外｜病弱｜强强｜剧情流｜ 脑回路清奇疯狗怪物攻x病弱但能打疯批救世主受 �7�2�2�2�2�8（避雷：攻大部分时候电视头人身，受锁血0.5还白化病，作者的xp真的就在病弱，具体描述是病弱漂亮但很强） �7�8日更纯手搓，求收藏QAQ ………………… 作为地球人的白铭意外穿越灾后世界，在名为黑塔最底层的放逐区生活了十七年。 白铭本以为自己这辈子都会在这里苦命求生，直到脑子里突然响起系统提示音： “各位地球玩家，你们准备好了吗？无限惊悚游戏即将上线！” 白铭：地球玩家？我也算吗？ 坏消息：游戏地点还是在他所在的世界。 好消息：作为地球玩家的他获得了新异能：“锁血”和“丝血反杀”",
-      "status": "连载中",
-      "word_count": "3084",
-      "update_time": "2026-10-26 01:00:00",
-      "thumb_url": "https://i7-static.jjwxc.net/tmp/backend/authorspace/s1/71/70411/7041042/20260811184703_300_420.jpeg",
-      "book_url": "https://www.jjwxc.net/onebook.php?novelid=10060921",
-      "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=7041042",
-      "rank_change": 0,
-      "history_days": 3
-    },
-    {
-      "rank": 178,
       "book_id": "10043041",
       "book_name": "老师她说不可以",
       "author": "两只猫猫",
@@ -7726,11 +7665,11 @@
       "thumb_url": "https://i8-static.jjwxc.net/authorimagespace.php?path=MjQ0NTEyNQ==&imageName=20261203195057.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10043041",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2445125",
-      "rank_change": 0,
-      "history_days": 2
+      "rank_change": 1,
+      "history_days": 3
     },
     {
-      "rank": 179,
+      "rank": 178,
       "book_id": "6729809",
       "book_name": "迷失七月",
       "author": "十九行诗",
@@ -7767,11 +7706,11 @@
       "thumb_url": "https://i3-static.jjwxc.net/tmp/backend/authorspace/s1/39/38146/3814598/20261030202957_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=6729809",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3814598",
-      "rank_change": 0,
-      "history_days": 3
+      "rank_change": 1,
+      "history_days": 4
     },
     {
-      "rank": 180,
+      "rank": 179,
       "book_id": "9515961",
       "book_name": "开局收养五岁的自己[九零]",
       "author": "木念之",
@@ -7810,11 +7749,11 @@
       "thumb_url": "https://i6-static.jjwxc.net/authorimagespace.php?path=MjQ0MjgxMw==&imageName=20261109171321.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9515961",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2442813",
-      "rank_change": 0,
-      "history_days": 4
+      "rank_change": 1,
+      "history_days": 5
     },
     {
-      "rank": 181,
+      "rank": 180,
       "book_id": "5361227",
       "book_name": "燃橙",
       "author": "白一墨",
@@ -7853,11 +7792,11 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=5361227&coverid=116&ver=9be490f488eb89ccffda50f4dd4ebf75",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=5361227",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1136259",
-      "rank_change": 0,
-      "history_days": 3
+      "rank_change": 1,
+      "history_days": 4
     },
     {
-      "rank": 182,
+      "rank": 181,
       "book_id": "9295525",
       "book_name": "大小姐她又争又抢",
       "author": "偷颗星",
@@ -7896,11 +7835,11 @@
       "thumb_url": "https://i7-static.jjwxc.net/tmp/backend/authorspace/s1/39/38591/3859002/20260523183345_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9295525",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3859002",
-      "rank_change": 0,
-      "history_days": 7
+      "rank_change": 1,
+      "history_days": 8
     },
     {
-      "rank": 183,
+      "rank": 182,
       "book_id": "10376834",
       "book_name": "星际偶像",
       "author": "恶魔奶茶",
@@ -7939,11 +7878,11 @@
       "thumb_url": "https://i6-static.jjwxc.net/authorimagespace.php?path=NDYzMjQ1&imageName=20251212235515.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10376834",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=463245",
-      "rank_change": 0,
-      "history_days": 2
+      "rank_change": 1,
+      "history_days": 3
     },
     {
-      "rank": 184,
+      "rank": 183,
       "book_id": "10808663",
       "book_name": "和男明星分手之后",
       "author": "千禧鱼鱼",
@@ -7984,11 +7923,11 @@
       "thumb_url": "https://i7-static.jjwxc.net/tmp/backend/authorspace/s1/77/76091/7609055/20260630140708_300_420.png",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10808663",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=7609055",
-      "rank_change": 0,
-      "history_days": 3
+      "rank_change": 1,
+      "history_days": 4
     },
     {
-      "rank": 185,
+      "rank": 184,
       "book_id": "10934409",
       "book_name": "九零暴富日常[穿书]",
       "author": "小小的晓",
@@ -8025,11 +7964,11 @@
       "thumb_url": "https://i1-static.jjwxc.net/tmp/backend/authorspace/s1/20/19427/1942650/20261111205103_300_420.JPG",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10934409",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1942650",
-      "rank_change": 0,
-      "history_days": 3
+      "rank_change": 1,
+      "history_days": 4
     },
     {
-      "rank": 186,
+      "rank": 185,
       "book_id": "10506736",
       "book_name": "给宿敌殉情后重生了",
       "author": "龚鹤",
@@ -8070,11 +8009,11 @@
       "thumb_url": "https://img12.360buyimg.com/ddimg/jfs/t1/394873/5/11718/122383/6991d54bF421f8995/0015303438dd49cf.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10506736",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=7032265",
-      "rank_change": 0,
-      "history_days": 3
+      "rank_change": 1,
+      "history_days": 4
     },
     {
-      "rank": 187,
+      "rank": 186,
       "book_id": "9590231",
       "book_name": "恶毒万人迷挑拨离间日常",
       "author": "闻稚羽",
@@ -8115,11 +8054,11 @@
       "thumb_url": "https://img12.360buyimg.com/ddimg/jfs/t1/544762/15/4859/64754/6ad075dcFa46c9942/0015303438a90e9d.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9590231",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=5675080",
-      "rank_change": 0,
-      "history_days": 3
+      "rank_change": 1,
+      "history_days": 4
     },
     {
-      "rank": 188,
+      "rank": 187,
       "book_id": "10483970",
       "book_name": "请神",
       "author": "黄金乡",
@@ -8158,11 +8097,11 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=10483970&coverid=219&ver=9cfcbbcc84351f42a946ebc15425eedf",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10483970",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=6279933",
-      "rank_change": 0,
-      "history_days": 3
+      "rank_change": 1,
+      "history_days": 4
     },
     {
-      "rank": 189,
+      "rank": 188,
       "book_id": "8800023",
       "book_name": "从神坛跌落以后",
       "author": "箐稞",
@@ -8203,11 +8142,11 @@
       "thumb_url": "https://i2-static.jjwxc.net/tmp/backend/authorspace/s1/42/41958/4195765/20261115142903_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8800023",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4195765",
-      "rank_change": 0,
-      "history_days": 3
+      "rank_change": 1,
+      "history_days": 4
     },
     {
-      "rank": 190,
+      "rank": 189,
       "book_id": "9485830",
       "book_name": "鳏夫",
       "author": "饮无绪",
@@ -8248,11 +8187,11 @@
       "thumb_url": "https://i7-static.jjwxc.net/tmp/backend/authorspace/s1/66/65505/6550403/20261106122447_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9485830",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=6550403",
-      "rank_change": 0,
-      "history_days": 3
+      "rank_change": 1,
+      "history_days": 4
     },
     {
-      "rank": 191,
+      "rank": 190,
       "book_id": "7488635",
       "book_name": "夺哑妻",
       "author": "画青回",
@@ -8293,11 +8232,11 @@
       "thumb_url": "https://i7-static.jjwxc.net/tmp/backend/authorspace/s1/51/50093/5009227/20260522181805_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=7488635",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=5009227",
-      "rank_change": "new",
-      "history_days": 1
+      "rank_change": 1,
+      "history_days": 2
     },
     {
-      "rank": 192,
+      "rank": 191,
       "book_id": "10877967",
       "book_name": "老实人beta被媚o缠上了",
       "author": "那只杨",
@@ -8336,11 +8275,11 @@
       "thumb_url": "https://i7-static.jjwxc.net/tmp/backend/authorspace/s1/20/19579/1957864/20261127204902_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10877967",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1957864",
-      "rank_change": "new",
-      "history_days": 1
+      "rank_change": 1,
+      "history_days": 2
     },
     {
-      "rank": 193,
+      "rank": 192,
       "book_id": "10898327",
       "book_name": "私厨",
       "author": "晴海千花",
@@ -8381,11 +8320,11 @@
       "thumb_url": "https://i9-static.jjwxc.net/tmp/backend/authorspace/s1/74/73677/7367698/20260724200806_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10898327",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=7367698",
-      "rank_change": "new",
-      "history_days": 1
+      "rank_change": 1,
+      "history_days": 2
     },
     {
-      "rank": 194,
+      "rank": 193,
       "book_id": "6025943",
       "book_name": "豪门老女人怀了我的崽后",
       "author": "舟野羽",
@@ -8421,14 +8360,14 @@
       "status": "连载中",
       "word_count": "3848",
       "update_time": "2026-11-15 12:00:30",
-      "thumb_url": "https://i4-static.jjwxc.net/tmp/backend/authorspace/s1/22/21655/2165439/20261203153338_300_420.JPG",
+      "thumb_url": "https://i4-static.jjwxc.net/tmp/backend/authorspace/s1/22/21655/2165439/20261205155546_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=6025943",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2165439",
-      "rank_change": "new",
-      "history_days": 1
+      "rank_change": 1,
+      "history_days": 2
     },
     {
-      "rank": 195,
+      "rank": 194,
       "book_id": "10595454",
       "book_name": "古代侯府穷亲戚的日常",
       "author": "漫步长安",
@@ -8465,11 +8404,11 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=10595454&coverid=119&ver=98e366ee8cd43f1b50d99097c2e00340",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10595454",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1954232",
-      "rank_change": 0,
-      "history_days": 2
+      "rank_change": 1,
+      "history_days": 3
     },
     {
-      "rank": 196,
+      "rank": 195,
       "book_id": "8725389",
       "book_name": "穿二代拆迁暴富日常[九零]",
       "author": "晏小悠",
@@ -8506,11 +8445,11 @@
       "thumb_url": "https://i9-static.jjwxc.net/tmp/backend/authorspace/s1/46/45629/4562828/20261004095031_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8725389",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4562828",
-      "rank_change": "new",
-      "history_days": 1
+      "rank_change": 1,
+      "history_days": 2
     },
     {
-      "rank": 197,
+      "rank": 196,
       "book_id": "4130907",
       "book_name": "洗白反派失败后他死遁了",
       "author": "莫寻秋野",
@@ -8544,18 +8483,18 @@
       ],
       "score": 25990980,
       "score_display": "26.0M",
-      "abstract": "无情道清冷师尊美0x记仇阴狠暴戾重生蛇1 - 剑宗宗主玄山离，无情道老祖，一剑霜寒十四州，清冷漂亮，冷漠寡淡，已活了千年。 突然在这天，他被告知自己所处的世界是一本书，而他是书里的一个配角师尊，并且很快就会养出两位书中的重要角色。 一位系统与他强行绑定，并告诉他：“一个好消息，还有一个坏消息。你听哪个？” 玄山离：“……都说。” 于是系统表示—— 好消息：其一是正道男主，他拯救世界，往后会飞升为天尊，人人敬仰。 坏消息：其二就是那反派魔头，他毁灭世界，屠戮山门，杀了男主，还把他玄山离做成了人棍，放在屋里花篮上日夜欣赏。 有此反派，整体剧情严重崩坏，战力严重失衡，导致剧情全面崩盘。 如果再不管，",
+      "abstract": "无情道冷漠师尊美0x记仇阴狠暴戾重生蛇1 - 剑宗宗主玄山离，无情道老祖，一剑霜寒十四州，清冷漂亮，冷漠寡淡，已活了千年。 突然在这天，他被告知自己所处的世界是一本书，而他是书里的一个配角师尊，并且很快就会养出两位书中的重要角色。 一位系统与他强行绑定，并告诉他：“一个好消息，还有一个坏消息。你听哪个？” 玄山离：“……都说。” 于是系统表示—— 好消息：其一是正道男主，他拯救世界，往后会飞升为天尊，人人敬仰。 坏消息：其二就是那反派魔头，他毁灭世界，屠戮山门，杀了男主，还把他玄山离做成了人棍，放在屋里花篮上日夜欣赏。 有此反派，整体剧情严重崩坏，战力严重失衡，导致剧情全面崩盘。 如果再不管，",
       "status": "连载中",
       "word_count": "2886",
       "update_time": "2026-11-13 21:00:00",
       "thumb_url": "https://i0-static.jjwxc.net/tmp/backend/authorspace/s1/25/24840/2483978/20261108123320_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=4130907",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2483978",
-      "rank_change": 0,
-      "history_days": 3
+      "rank_change": 1,
+      "history_days": 4
     },
     {
-      "rank": 198,
+      "rank": 197,
       "book_id": "10859622",
       "book_name": "青梅要来打电竞",
       "author": "冰糖松鼠",
@@ -8596,11 +8535,11 @@
       "thumb_url": "https://i4-static.jjwxc.net/authorimagespace.php?path=MTY5NzgyNQ==&imageName=20260731011811.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10859622",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1697825",
-      "rank_change": 0,
-      "history_days": 2
+      "rank_change": 1,
+      "history_days": 3
     },
     {
-      "rank": 199,
+      "rank": 198,
       "book_id": "5721190",
       "book_name": "句号",
       "author": "芙玖",
@@ -8637,11 +8576,11 @@
       "thumb_url": "https://i4-static.jjwxc.net/tmp/backend/authorspace/s1/38/37736/3773588/20261025024245_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=5721190",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3773588",
-      "rank_change": 0,
-      "history_days": 2
+      "rank_change": 1,
+      "history_days": 3
     },
     {
-      "rank": 200,
+      "rank": 199,
       "book_id": "8745665",
       "book_name": "大院来了个娇美人",
       "author": "锦清澜",
@@ -8682,6 +8621,45 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=8745665&coverid=42&ver=10b7639970034edd28019abf246c1770",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8745665",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2852797",
+      "rank_change": 1,
+      "history_days": 2
+    },
+    {
+      "rank": 200,
+      "book_id": "10564735",
+      "book_name": "七零村花大队长",
+      "author": "三来喜",
+      "channel": "言情",
+      "nature": "原创",
+      "genre": "言情",
+      "era": "近代现代",
+      "theme": "爱情",
+      "primary_tag": "言情",
+      "secondary_tags": [
+        "近代现代",
+        "爱情",
+        "爽文",
+        "年代文",
+        "成长"
+      ],
+      "all_tags": [
+        "原创",
+        "言情",
+        "近代现代",
+        "爱情",
+        "爽文",
+        "年代文",
+        "成长"
+      ],
+      "score": 25255780,
+      "score_display": "25.3M",
+      "abstract": "隔壁预收：《千禧年，暴富从美妆美甲开始》求收藏~ 本文文案：七十年代的芦沟村，穷得响叮当 大队长病倒，村里一时谁都不愿接这烂摊子 何满月：“这大队长，我当了！” 全村都炸了，娇滴滴的何满月能干啥？带大伙喝西北风？ 谁知何满月上任后，上到八十岁老太，下到三岁玩泥巴的娃，就连村口的狗，都被她安排得明明白白！ 于是，画风突变： 碎嘴婆娘组成妇联，打遍天下无敌手 二流子们组成大队副业推销员，货卖到了全省 村里闹事的知青发光发热，主打一个不落下 就连村口的大黄狗，也被训成了巡逻犬，谁敢偷懒就咬谁！ 谁也没想到，这个穷乡僻壤，后来竟成了全国著名的“全国模范村”、“状元村”、“首富村” 多年后 全国首富含泪",
+      "status": "连载中",
+      "word_count": "7170",
+      "update_time": "2026-11-05 23:58:00",
+      "thumb_url": "https://i4-static.jjwxc.net/tmp/backend/authorspace/s1/44/43435/4343443/20260316171219_300_420.jpg",
+      "book_url": "https://www.jjwxc.net/onebook.php?novelid=10564735",
+      "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4343443",
       "rank_change": "new",
       "history_days": 1
     }
