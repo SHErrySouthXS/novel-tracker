@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-11 17:33:47",
+  "update_time": "2026-12-11 19:08:45",
   "update_date": "2026-12-11",
   "total_count": 200,
   "source": "晋江文学城·积分月榜",
@@ -997,7 +997,7 @@
       "thumb_url": "https://i3-static.jjwxc.net/tmp/backend/authorspace/s1/65/64014/6401386/20261031220501_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11056001",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=6401386",
-      "rank_change": 1,
+      "rank_change": 0,
       "history_days": 28
     },
     {
@@ -1042,7 +1042,7 @@
       "thumb_url": "https://i9-static.jjwxc.net/tmp/backend/authorspace/s1/27/26849/2684830/20261111132700_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11001471",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2684830",
-      "rank_change": -1,
+      "rank_change": 0,
       "history_days": 22
     },
     {
@@ -1828,7 +1828,7 @@
       "thumb_url": "https://i1-static.jjwxc.net/tmp/backend/authorspace/s1/44/43750/4374964/20261126221149_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10222595",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4374964",
-      "rank_change": 1,
+      "rank_change": 0,
       "history_days": 16
     },
     {
@@ -1869,7 +1869,7 @@
       "thumb_url": "https://wx2.sinaimg.cn/mw690/005ROWVdly1ij1vvhmvnmj32jv3lxkjs.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8491011",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2032568",
-      "rank_change": -1,
+      "rank_change": 0,
       "history_days": 16
     },
     {
@@ -1914,7 +1914,7 @@
       "thumb_url": "https://i4-static.jjwxc.net/authorimagespace.php?path=MjUwODI4MA==&imageName=20261117162751.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10738638",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2508280",
-      "rank_change": 2,
+      "rank_change": 0,
       "history_days": 28
     },
     {
@@ -1994,7 +1994,7 @@
       "thumb_url": "https://i7-static.jjwxc.net/tmp/backend/authorspace/s1/19/18496/1849534/20240925212336_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9201710",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1849534",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 30
     },
     {
@@ -2080,7 +2080,7 @@
       "thumb_url": "https://i0-static.jjwxc.net/tmp/backend/authorspace/s1/26/25131/2513025/20260703124939_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10743339",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2513025",
-      "rank_change": 1,
+      "rank_change": 0,
       "history_days": 12
     },
     {
@@ -2121,7 +2121,7 @@
       "thumb_url": "https://bbs-static.jjwxc.net/upload/202609/09/09-5b3f45b.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10878640",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2156296",
-      "rank_change": -1,
+      "rank_change": 0,
       "history_days": 21
     },
     {
@@ -2252,7 +2252,7 @@
       "thumb_url": "https://i7-static.jjwxc.net/authorimagespace.php?path=MTI3Mjg0MA==&imageName=20250501212418.png",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9566891",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1272840",
-      "rank_change": 2,
+      "rank_change": 0,
       "history_days": 15
     },
     {
@@ -2297,7 +2297,7 @@
       "thumb_url": "https://i4-static.jjwxc.net/tmp/backend/authorspace/s1/34/33574/3357359/20261208003921_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=6717179",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3357359",
-      "rank_change": -1,
+      "rank_change": 0,
       "history_days": 26
     },
     {
@@ -2313,24 +2313,36 @@
       "primary_tag": "百合",
       "secondary_tags": [
         "近代现代",
-        "爱情"
+        "爱情",
+        "年下",
+        "情有独钟",
+        "穿书",
+        "ABO",
+        "轻松",
+        "炮灰"
       ],
       "all_tags": [
         "原创",
         "百合",
         "近代现代",
-        "爱情"
+        "爱情",
+        "年下",
+        "情有独钟",
+        "穿书",
+        "ABO",
+        "轻松",
+        "炮灰"
       ],
       "score": 107715408,
       "score_display": "107.7M",
-      "abstract": "",
+      "abstract": "路师宜刚继承一笔巨额遗产，准备忘本地放纵一下，结果穿进了一本双女主ABO伪骨科破文里，成了和女主O的渣A前任同名同姓的炮灰。 女主O沈归棠是书香世家沈家流落在外的千金。 她成绩优异、品行端正、样貌出众，是东大无数学生的梦中情O。 一次迎新会，她作为校友代表上台致辞，被渣A路师宜一眼相中。 渣A对她展开了猛烈的追求，靠着嘘寒问暖、百般呵护打开了她的心扉。 然而，这都是渣A的假面。 渣A患有信息素缺失症，为了面子，她长期注射合成信息素药剂，导致心理扭曲变态。 等沈归棠彻底沦陷，渣A就开始玩弄她、PUA她、羞辱她，最后再一脚踹开她。 这段时光成为了沈归棠灵魂里难以磨灭的痛苦过往。 后来，沈归棠被沈家",
       "status": "连载中",
-      "word_count": "11.5万",
+      "word_count": "2459",
       "update_time": "2026-11-02 09:00:00",
-      "thumb_url": "",
+      "thumb_url": "https://i5-static.jjwxc.net/authorimagespace.php?path=OTk0OTAz&imageName=20261105194148.png",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10762389",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=994903",
-      "rank_change": -1,
+      "rank_change": 0,
       "history_days": 29
     },
     {
@@ -2410,7 +2422,7 @@
       "thumb_url": "https://img12.360buyimg.com/ddimg/jfs/t1/171898/5/46989/154866/672de617Fb6f73f8d/5eeefeeb7de25f8b.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=7268666",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2198240",
-      "rank_change": 1,
+      "rank_change": 0,
       "history_days": 29
     },
     {
@@ -2453,7 +2465,7 @@
       "thumb_url": "https://i3-static.jjwxc.net/tmp/backend/authorspace/s1/36/35778/3577713/20261031004342_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8945809",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3577713",
-      "rank_change": -1,
+      "rank_change": 0,
       "history_days": 26
     },
     {
@@ -2541,7 +2553,7 @@
       "thumb_url": "https://i0-static.jjwxc.net/tmp/backend/authorspace/s1/44/43106/4310563/20261113161245_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=6709272",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4310563",
-      "rank_change": 2,
+      "rank_change": 0,
       "history_days": 19
     },
     {
@@ -2586,7 +2598,7 @@
       "thumb_url": "https://i8-static.jjwxc.net/authorimagespace.php?path=Mzk1MDM5&imageName=20261126182816.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9347120",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=395039",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 6
     },
     {
@@ -2627,7 +2639,7 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=9001909&coverid=175&ver=338a02a1724ebc5041cba5f91e1690f6",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9001909",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1653479",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 19
     },
     {
@@ -2666,7 +2678,7 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=11160232&coverid=224&ver=64dab844737fa7d2f346993b0c99d19e",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11160232",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1750690",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 29
     },
     {
@@ -2707,7 +2719,7 @@
       "thumb_url": "https://i1-static.jjwxc.net/authorimagespace.php?path=MTc1MDY5MA==&imageName=20261122172711.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11202542",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1750690",
-      "rank_change": -1,
+      "rank_change": 0,
       "history_days": 4
     },
     {
@@ -2752,7 +2764,7 @@
       "thumb_url": "https://i4-static.jjwxc.net/authorimagespace.php?path=MTY1NjI4MA==&imageName=20261111221029.JPG",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10415926",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1656280",
-      "rank_change": -1,
+      "rank_change": 0,
       "history_days": 14
     },
     {
@@ -2836,7 +2848,7 @@
       "thumb_url": "https://i3-static.jjwxc.net/authorimagespace.php?path=MTI0OTUxOQ==&imageName=20261203161635.png",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9893158",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1249519",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 15
     },
     {
@@ -2879,7 +2891,7 @@
       "thumb_url": "https://i2-static.jjwxc.net/tmp/backend/authorspace/s1/19/18636/1863524/20261005205153_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=7299885",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1863524",
-      "rank_change": -1,
+      "rank_change": 0,
       "history_days": 21
     },
     {
@@ -2922,7 +2934,7 @@
       "thumb_url": "https://i0-static.jjwxc.net/tmp/backend/authorspace/s1/21/20321/2032087/20261012182927_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10492930",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2032087",
-      "rank_change": -1,
+      "rank_change": 0,
       "history_days": 26
     },
     {
@@ -2967,7 +2979,7 @@
       "thumb_url": "https://i3-static.jjwxc.net/authorimagespace.php?path=MzkwOTQwMQ==&imageName=20261117102353.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8057888",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3909401",
-      "rank_change": 1,
+      "rank_change": 0,
       "history_days": 26
     },
     {
@@ -3010,7 +3022,7 @@
       "thumb_url": "https://i7-static.jjwxc.net/tmp/backend/authorspace/s1/55/54428/5442786/20261114103959_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10716968",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=5442786",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 30
     },
     {
@@ -3051,7 +3063,7 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=3612548&coverid=213&ver=4657a62756107ff307260c54ed7038a5",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=3612548",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1982543",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 16
     },
     {
@@ -3139,7 +3151,7 @@
       "thumb_url": "https://i0-static.jjwxc.net/tmp/backend/authorspace/s1/13/12916/1291522/20230424160748_300_420.JPG",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=5122083",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1291522",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 30
     },
     {
@@ -3182,7 +3194,7 @@
       "thumb_url": "https://i7-static.jjwxc.net/tmp/backend/authorspace/s1/39/38784/3878315/20261024102430_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8555817",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3878315",
-      "rank_change": -1,
+      "rank_change": 0,
       "history_days": 18
     },
     {
@@ -3223,7 +3235,7 @@
       "thumb_url": "https://i3-static.jjwxc.net/authorimagespace.php?path=NzA3NDAx&imageName=20260928210144.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10813149",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=707401",
-      "rank_change": -1,
+      "rank_change": 0,
       "history_days": 25
     },
     {
@@ -3309,7 +3321,7 @@
       "thumb_url": "https://i3-static.jjwxc.net/tmp/backend/authorspace/s1/30/29913/2991245/20261119113602_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10026872",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2991245",
-      "rank_change": -1,
+      "rank_change": 0,
       "history_days": 19
     },
     {
@@ -3354,7 +3366,7 @@
       "thumb_url": "https://i3-static.jjwxc.net/authorimagespace.php?path=MTIxOTI2OQ==&imageName=20261118161418.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10508313",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1219269",
-      "rank_change": -3,
+      "rank_change": 0,
       "history_days": 8
     },
     {
@@ -3399,7 +3411,7 @@
       "thumb_url": "https://img10.360buyimg.com/ddimg/jfs/t1/580920/24/7787/57774/6afd818eFa642e7ab/001521b23d0600c7.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10354443",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=6634397",
-      "rank_change": -1,
+      "rank_change": 0,
       "history_days": 22
     },
     {
@@ -3444,7 +3456,7 @@
       "thumb_url": "https://i6-static.jjwxc.net/authorimagespace.php?path=MzQzMDcwNQ==&imageName=20260903132615.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=6393395",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3430705",
-      "rank_change": -3,
+      "rank_change": 0,
       "history_days": 13
     },
     {
@@ -3530,7 +3542,7 @@
       "thumb_url": "https://i5-static.jjwxc.net/authorimagespace.php?path=NTg5NDUwNw==&imageName=20260316171506.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10011864",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=5894507",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 6
     },
     {
@@ -3575,7 +3587,7 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=3995588&coverid=37&ver=1d7cce4a48808ae99624a9dcbdbb6a8b",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=3995588",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1815514",
-      "rank_change": -4,
+      "rank_change": 0,
       "history_days": 24
     },
     {
@@ -3620,7 +3632,7 @@
       "thumb_url": "https://i0-static.jjwxc.net/authorimagespace.php?path=MjM0NDc4NA==&imageName=20250208170245.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8248582",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2344784",
-      "rank_change": -3,
+      "rank_change": 0,
       "history_days": 22
     },
     {
@@ -3663,7 +3675,7 @@
       "thumb_url": "https://i5-static.jjwxc.net/tmp/backend/authorspace/s1/26/25021/2502091/20261108044708_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=5074494",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2502091",
-      "rank_change": -3,
+      "rank_change": 0,
       "history_days": 23
     },
     {
@@ -3704,7 +3716,7 @@
       "thumb_url": "https://i5-static.jjwxc.net/tmp/backend/authorspace/s1/54/53476/5347524/20260904161812_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8434509",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=5347524",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 26
     },
     {
@@ -3749,7 +3761,7 @@
       "thumb_url": "https://pic1.imgdb.cn/i/034hFKtD9OmROujbidArDJ.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=6587415",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2980571",
-      "rank_change": -4,
+      "rank_change": 0,
       "history_days": 23
     },
     {
@@ -3794,7 +3806,7 @@
       "thumb_url": "https://i5-static.jjwxc.net/authorimagespace.php?path=MTAxNjE0OQ==&imageName=20260830191249.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=4225818",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1016149",
-      "rank_change": -1,
+      "rank_change": 0,
       "history_days": 13
     },
     {
@@ -3835,7 +3847,7 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=11070972&coverid=218&ver=e4b58f136703f4cc901cb26133dbbd00",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11070972",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=692524",
-      "rank_change": -1,
+      "rank_change": 0,
       "history_days": 30
     },
     {
@@ -3872,7 +3884,7 @@
       "thumb_url": "https://i8-static.jjwxc.net/authorimagespace.php?path=MjM4NjU5NA==&imageName=20261119181625.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10755122",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2386594",
-      "rank_change": -4,
+      "rank_change": 0,
       "history_days": 12
     },
     {
@@ -3917,7 +3929,7 @@
       "thumb_url": "https://i6-static.jjwxc.net/tmp/backend/authorspace/s1/28/27118/2711751/20260827230410_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8108439",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2711751",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 6
     },
     {
@@ -3958,7 +3970,7 @@
       "thumb_url": "https://i0-static.jjwxc.net/authorimagespace.php?path=MjAwNzM3NQ==&imageName=20250430131832.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=6635831",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2007375",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 6
     },
     {
@@ -4001,7 +4013,7 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=8202787&coverid=224&ver=c79a113fba4227854a25b64708a8c1b7",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8202787",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=986422",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 6
     },
     {
@@ -4044,7 +4056,7 @@
       "thumb_url": "https://i4-static.jjwxc.net/authorimagespace.php?path=NzQ5NDY4&imageName=20261123155703.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10810332",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=749468",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 13
     },
     {
@@ -4085,7 +4097,7 @@
       "thumb_url": "https://wx3.sinaimg.cn/mw690/742a23c0gy1iifvf556n1j20zk1eg4qr.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8891302",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3117723",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 28
     },
     {
@@ -4128,7 +4140,7 @@
       "thumb_url": "https://i7-static.jjwxc.net/tmp/backend/authorspace/s1/21/20335/2033494/20261121233300_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=7186330",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2033494",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 26
     },
     {
@@ -4173,7 +4185,7 @@
       "thumb_url": "https://i6-static.jjwxc.net/tmp/backend/authorspace/s1/4/3916/391534/20260912031403_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11039754",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=391534",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 28
     },
     {
@@ -4218,7 +4230,7 @@
       "thumb_url": "https://i6-static.jjwxc.net/tmp/backend/authorspace/s1/30/29931/2993001/20261110081351_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=6329579",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2993001",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 19
     },
     {
@@ -4261,7 +4273,7 @@
       "thumb_url": "https://img13.360buyimg.com/ddimg/jfs/t1/568975/27/7616/72970/6af01b08F66908fe4/00153034384dd2d9.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=6475336",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1989628",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 28
     },
     {
@@ -4306,7 +4318,7 @@
       "thumb_url": "https://img11.360buyimg.com/ddimg/jfs/t1/518042/38/12531/115843/6aabc797F40fd99a2/001530343801feb1.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10529104",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4406434",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 19
     },
     {
@@ -4349,7 +4361,7 @@
       "thumb_url": "https://i9-static.jjwxc.net/tmp/backend/authorspace/s1/50/49430/4942914/20261003232936_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9967693",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4942914",
-      "rank_change": 1,
+      "rank_change": 0,
       "history_days": 6
     },
     {
@@ -4394,7 +4406,7 @@
       "thumb_url": "https://img13.360buyimg.com/ddimg/jfs/t1/449954/16/11669/74856/6a59deb6Fc57392c8/0015304438a1f1b2.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10606388",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=6772196",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 17
     },
     {
@@ -4437,7 +4449,7 @@
       "thumb_url": "https://i3-static.jjwxc.net/authorimagespace.php?path=MTQ5MDA0Ng==&imageName=20261028225448.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11119284",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1490046",
-      "rank_change": -4,
+      "rank_change": 0,
       "history_days": 22
     },
     {
@@ -4480,7 +4492,7 @@
       "thumb_url": "https://pic.rmb.bdstatic.com/bjh/portrait/fb12f9bb60e1c69b87e314cd47ee806a3704.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=6654139",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2211849",
-      "rank_change": -3,
+      "rank_change": 0,
       "history_days": 6
     },
     {
@@ -4525,7 +4537,7 @@
       "thumb_url": "https://i9-static.jjwxc.net/tmp/backend/authorspace/s1/23/22062/2206147/20261108141058_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10408427",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2206147",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 14
     },
     {
@@ -4570,7 +4582,7 @@
       "thumb_url": "https://i2-static.jjwxc.net/tmp/backend/authorspace/s1/64/63431/6343059/20261106222816_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9153107",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=6343059",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 19
     },
     {
@@ -4609,7 +4621,7 @@
       "thumb_url": "https://i0-static.jjwxc.net/tmp/backend/authorspace/s1/39/38027/3802670/20261108172943_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=7085371",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3802670",
-      "rank_change": 25,
+      "rank_change": 0,
       "history_days": 11
     },
     {
@@ -4652,7 +4664,7 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=4050307&coverid=20&ver=f935f50addda625e887bb435f5353eac",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=4050307",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=852105",
-      "rank_change": -3,
+      "rank_change": 0,
       "history_days": 19
     },
     {
@@ -4697,7 +4709,7 @@
       "thumb_url": "https://bbs-static.jjwxc.net/upload/202508/14/14-466fa46.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9402797",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=6346549",
-      "rank_change": -1,
+      "rank_change": 0,
       "history_days": 11
     },
     {
@@ -4738,7 +4750,7 @@
       "thumb_url": "https://i7-static.jjwxc.net/tmp/backend/authorspace/s1/45/44458/4445754/20261130173357_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9208195",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4445754",
-      "rank_change": -4,
+      "rank_change": 0,
       "history_days": 22
     },
     {
@@ -4779,7 +4791,7 @@
       "thumb_url": "https://i2-static.jjwxc.net/authorimagespace.php?path=MjY2NzYyOQ==&imageName=20261101213001.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11079623",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2667629",
-      "rank_change": -4,
+      "rank_change": 0,
       "history_days": 29
     },
     {
@@ -4822,7 +4834,7 @@
       "thumb_url": "https://i2-static.jjwxc.net/authorimagespace.php?path=MTY5Nzc5OQ==&imageName=20261210111530.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=5073109",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1697799",
-      "rank_change": -3,
+      "rank_change": 0,
       "history_days": 2
     },
     {
@@ -4867,7 +4879,7 @@
       "thumb_url": "https://i0-static.jjwxc.net/authorimagespace.php?path=MTIxMzk4MA==&imageName=20260914194428.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10342993",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1213980",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 3
     },
     {
@@ -4912,7 +4924,7 @@
       "thumb_url": "https://i2-static.jjwxc.net/authorimagespace.php?path=MTE1MzczMg==&imageName=20251106155037.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9958283",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1153732",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 19
     },
     {
@@ -4957,7 +4969,7 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=10737098&coverid=224&ver=94228534968345dab45b96d6393584b1",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10737098",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2721750",
-      "rank_change": -1,
+      "rank_change": 0,
       "history_days": 8
     },
     {
@@ -5002,7 +5014,7 @@
       "thumb_url": "https://i0-static.jjwxc.net/authorimagespace.php?path=Mzc5NzE1Mw==&imageName=20261120183258.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8672609",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3797153",
-      "rank_change": 5,
+      "rank_change": 0,
       "history_days": 10
     },
     {
@@ -5047,7 +5059,7 @@
       "thumb_url": "https://i7-static.jjwxc.net/tmp/backend/authorspace/s1/41/40083/4008211/20261203121300_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8370120",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4008211",
-      "rank_change": -1,
+      "rank_change": 0,
       "history_days": 6
     },
     {
@@ -5088,7 +5100,7 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=10268698&coverid=221&ver=b1839aec44c38a194d7ddad51274069f",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10268698",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4729393",
-      "rank_change": -5,
+      "rank_change": 0,
       "history_days": 2
     },
     {
@@ -5131,7 +5143,7 @@
       "thumb_url": "https://i4-static.jjwxc.net/tmp/backend/authorspace/s1/69/68927/6892660/20261030205318_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10010285",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=6892660",
-      "rank_change": 3,
+      "rank_change": 0,
       "history_days": 15
     },
     {
@@ -5172,7 +5184,7 @@
       "thumb_url": "https://i1-static.jjwxc.net/authorimagespace.php?path=ODE5MTE0&imageName=20261124180517.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=4713930",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=819114",
-      "rank_change": -5,
+      "rank_change": 0,
       "history_days": 19
     },
     {
@@ -5213,7 +5225,7 @@
       "thumb_url": "https://i0-static.jjwxc.net/tmp/backend/authorspace/s1/66/65422/6542187/20261103231950_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10793518",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=6542187",
-      "rank_change": -4,
+      "rank_change": 0,
       "history_days": 20
     },
     {
@@ -5256,7 +5268,7 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=6762817&coverid=39&ver=62e344298bb23d73235f10304bb8fc7f",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=6762817",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=507707",
-      "rank_change": -4,
+      "rank_change": 0,
       "history_days": 28
     },
     {
@@ -5297,7 +5309,7 @@
       "thumb_url": "https://img12.360buyimg.com/ddimg/jfs/t1/458087/8/4395/111677/6a2f6494Fdb6123d4/0015303438ad2267.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=7548151",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2312353",
-      "rank_change": -4,
+      "rank_change": 0,
       "history_days": 18
     },
     {
@@ -5338,7 +5350,7 @@
       "thumb_url": "https://i8-static.jjwxc.net/authorimagespace.php?path=MjI5NDY0Mw==&imageName=20260112153820.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10293367",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2294643",
-      "rank_change": -4,
+      "rank_change": 0,
       "history_days": 24
     },
     {
@@ -5376,14 +5388,14 @@
       ],
       "score": 46985392,
       "score_display": "47.0M",
-      "abstract": "【下本《在机场错拿帅哥行李箱后》求收藏】 宋时雨的少女时代，桌上试卷堆积成山，寡淡平静的生活中唯一的波澜，是高二那年，对门搬来一位不同凡响的新住客—— 谢嘉澍，众星捧月的天之骄子，南淮一中光荣榜、校园墙的常驻嘉宾。 同他初次接触，是她忘带钥匙，坐在闷热的楼道台阶上，用习题册扇风。 他抱着篮球走上楼梯。 她窘迫尴尬，起身让路，没曾想谢嘉澍进了家门，拿了一袋冰镇过的绿橘给她。 “尝尝？”少年唇角微弯，琥珀色的瞳孔澄澈干净，痞气中夹杂一点温柔，叫人止不住的心悸。 * 这天过后，宋时雨的抽屉里多了一本上锁的日记。 她将他视作目标，努力朝他靠近。 好不容易鼓起勇气表露心意的那天，却得到他搬家转学的消息。",
+      "abstract": "【本文更改为隔日更，具体情况见27章节作话】 【下本《在机场错拿帅哥行李箱后》求收藏】 宋时雨的少女时代，桌上试卷堆积成山，寡淡平静的生活中唯一的波澜，是高二那年，对门搬来一位不同凡响的新住客—— 谢嘉澍，众星捧月的天之骄子，南淮一中光荣榜、校园墙的常驻嘉宾。 同他初次接触，是她忘带钥匙，坐在闷热的楼道台阶上，用习题册扇风。 他抱着篮球走上楼梯。 她窘迫尴尬，起身让路，没曾想谢嘉澍进了家门，拿了一袋冰镇过的绿橘给她。 “尝尝？”少年唇角微弯，琥珀色的瞳孔澄澈干净，痞气中夹杂一点温柔，叫人止不住的心悸。 * 这天过后，宋时雨的抽屉里多了一本上锁的日记。 她将他视作目标，努力朝他靠近。 好不容易鼓",
       "status": "连载中",
       "word_count": "4894",
       "update_time": "2026-11-12 18:00:00",
       "thumb_url": "https://i6-static.jjwxc.net/tmp/backend/authorspace/s1/47/46036/4603527/20260615164013_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10001406",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4603527",
-      "rank_change": -1,
+      "rank_change": 0,
       "history_days": 14
     },
     {
@@ -5426,7 +5438,7 @@
       "thumb_url": "https://i0-static.jjwxc.net/authorimagespace.php?path=MjM4OTY1MA==&imageName=20251202022313.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10320483",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2389650",
-      "rank_change": -3,
+      "rank_change": 0,
       "history_days": 12
     },
     {
@@ -5557,7 +5569,7 @@
       "thumb_url": "https://i8-static.jjwxc.net/authorimagespace.php?path=MjYzNjc1NQ==&imageName=20261007182840.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8600221",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2636755",
-      "rank_change": -3,
+      "rank_change": 0,
       "history_days": 14
     },
     {
@@ -5602,7 +5614,7 @@
       "thumb_url": "https://i9-static.jjwxc.net/tmp/backend/authorspace/s1/21/20472/2047197/20261109111623_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8825818",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2047197",
-      "rank_change": -5,
+      "rank_change": 0,
       "history_days": 16
     },
     {
@@ -5647,7 +5659,7 @@
       "thumb_url": "https://i5-static.jjwxc.net/tmp/backend/authorspace/s1/25/24024/2402320/20240910162714_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8606281",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2402320",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 16
     },
     {
@@ -5692,7 +5704,7 @@
       "thumb_url": "https://i6-static.jjwxc.net/tmp/backend/authorspace/s1/33/32294/3229359/20260803202605_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=7835043",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3229359",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 19
     },
     {
@@ -5782,7 +5794,7 @@
       "thumb_url": "https://i9-static.jjwxc.net/tmp/backend/authorspace/s1/62/61919/6191893/20261102123715_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8794738",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=6191893",
-      "rank_change": -1,
+      "rank_change": 0,
       "history_days": 13
     },
     {
@@ -5827,7 +5839,7 @@
       "thumb_url": "https://i3-static.jjwxc.net/tmp/backend/authorspace/s1/10/9084/908316/20260529153027_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10639143",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=908316",
-      "rank_change": -4,
+      "rank_change": 0,
       "history_days": 25
     },
     {
@@ -5870,7 +5882,7 @@
       "thumb_url": "https://i7-static.jjwxc.net/tmp/backend/authorspace/s1/50/49938/4993731/20250101005848_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9314044",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4993731",
-      "rank_change": -1,
+      "rank_change": 0,
       "history_days": 12
     },
     {
@@ -5911,7 +5923,7 @@
       "thumb_url": "https://i9-static.jjwxc.net/tmp/backend/authorspace/s1/73/72169/7216894/20260928225008_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10820122",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=7216894",
-      "rank_change": 2,
+      "rank_change": 0,
       "history_days": 6
     },
     {
@@ -5953,10 +5965,10 @@
       "status": "连载中",
       "word_count": "0",
       "update_time": "2026-11-27 00:00:00",
-      "thumb_url": "https://i8-static.jjwxc.net/tmp/backend/authorspace/s1/50/49988/4998727/20260127200337_300_420.jpg",
+      "thumb_url": "https://i8-static.jjwxc.net/tmp/backend/authorspace/s1/50/49988/4998727/20261211191218_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9787300",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4998727",
-      "rank_change": 5,
+      "rank_change": 0,
       "history_days": 4
     },
     {
@@ -5999,7 +6011,7 @@
       "thumb_url": "https://i3-static.jjwxc.net/tmp/backend/authorspace/s1/12/11631/1163015/20261117072901_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8858826",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1163015",
-      "rank_change": -1,
+      "rank_change": 0,
       "history_days": 14
     },
     {
@@ -6042,7 +6054,7 @@
       "thumb_url": "https://i3-static.jjwxc.net/authorimagespace.php?path=OTUxNTMz&imageName=20261031224737.png",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9613853",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=951533",
-      "rank_change": -6,
+      "rank_change": 0,
       "history_days": 30
     },
     {
@@ -6087,7 +6099,7 @@
       "thumb_url": "https://i0-static.jjwxc.net/tmp/backend/authorspace/s1/32/31322/3132130/20261126145013_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9825568",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3132130",
-      "rank_change": 4,
+      "rank_change": 0,
       "history_days": 2
     },
     {
@@ -6132,7 +6144,7 @@
       "thumb_url": "https://i1-static.jjwxc.net/tmp/backend/authorspace/s1/13/12762/1276159/20260215170039_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10501607",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1276159",
-      "rank_change": -5,
+      "rank_change": 0,
       "history_days": 8
     },
     {
@@ -6177,7 +6189,7 @@
       "thumb_url": "https://i7-static.jjwxc.net/tmp/backend/authorspace/s1/13/12190/1218901/20261112184532_300_420.png",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=6137943",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1218901",
-      "rank_change": -7,
+      "rank_change": 0,
       "history_days": 22
     },
     {
@@ -6222,7 +6234,7 @@
       "thumb_url": "https://i1-static.jjwxc.net/tmp/backend/authorspace/s1/21/20314/2031329/20261129211325_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9814999",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2031329",
-      "rank_change": -3,
+      "rank_change": 0,
       "history_days": 5
     },
     {
@@ -6265,7 +6277,7 @@
       "thumb_url": "https://i3-static.jjwxc.net/authorimagespace.php?path=MjIzMzc3OQ==&imageName=20261120004959.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=5506748",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2233779",
-      "rank_change": -5,
+      "rank_change": 0,
       "history_days": 17
     },
     {
@@ -6310,7 +6322,7 @@
       "thumb_url": "https://i9-static.jjwxc.net/authorimagespace.php?path=MjAyNzU0OQ==&imageName=20260107192552.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10421709",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2027549",
-      "rank_change": -4,
+      "rank_change": 0,
       "history_days": 13
     },
     {
@@ -6355,7 +6367,7 @@
       "thumb_url": "https://i8-static.jjwxc.net/tmp/backend/authorspace/s1/12/11421/1142026/20261001191343_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=5299520",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1142026",
-      "rank_change": -3,
+      "rank_change": 0,
       "history_days": 10
     },
     {
@@ -6398,7 +6410,7 @@
       "thumb_url": "https://wx3.sinaimg.cn/mw690/006N3Z38gy1i4o58lvmx6j315o1jktvv.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8821774",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1996152",
-      "rank_change": 1,
+      "rank_change": 0,
       "history_days": 6
     },
     {
@@ -6443,7 +6455,7 @@
       "thumb_url": "https://pic.imgdd.cc/i/034sPuHdHN5ydgOsr4dB3D.png",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11089268",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=7755463",
-      "rank_change": 4,
+      "rank_change": 0,
       "history_days": 2
     },
     {
@@ -6484,7 +6496,7 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=11174989&coverid=104&ver=0990c0bf83e6a6cb33bbb92829decfb1",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11174989",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2465550",
-      "rank_change": -4,
+      "rank_change": 0,
       "history_days": 24
     },
     {
@@ -6529,7 +6541,7 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=11095721&coverid=20&ver=59c06a395e7a6bee230c7a2f178f0692",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11095721",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4832457",
-      "rank_change": -4,
+      "rank_change": 0,
       "history_days": 21
     },
     {
@@ -6570,7 +6582,7 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=11206824&coverid=40&ver=93432304813f3226bf832ec9aad5bf10",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11206824",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2465550",
-      "rank_change": -4,
+      "rank_change": 0,
       "history_days": 11
     },
     {
@@ -6613,7 +6625,7 @@
       "thumb_url": "https://i9-static.jjwxc.net/tmp/backend/authorspace/s1/58/57558/5755716/20261108002519_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9324190",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=5755716",
-      "rank_change": -3,
+      "rank_change": 0,
       "history_days": 10
     },
     {
@@ -6658,7 +6670,7 @@
       "thumb_url": "https://i6-static.jjwxc.net/tmp/backend/authorspace/s1/49/48064/4806372/20260720063729_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=7646260",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4806372",
-      "rank_change": -3,
+      "rank_change": 0,
       "history_days": 10
     },
     {
@@ -6699,7 +6711,7 @@
       "thumb_url": "https://image.58sb.cn/file/img/zHrmK2S4.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10909266",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=7700380",
-      "rank_change": -1,
+      "rank_change": 0,
       "history_days": 4
     },
     {
@@ -6742,7 +6754,7 @@
       "thumb_url": "https://i4-static.jjwxc.net/tmp/backend/authorspace/s1/22/21655/2165439/20261205155546_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=6025943",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2165439",
-      "rank_change": -1,
+      "rank_change": 0,
       "history_days": 7
     },
     {
@@ -6787,7 +6799,7 @@
       "thumb_url": "https://i1-static.jjwxc.net/tmp/backend/authorspace/s1/53/52725/5272423/20261017152017_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11123813",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=5272423",
-      "rank_change": 24,
+      "rank_change": 0,
       "history_days": 4
     },
     {
@@ -6832,7 +6844,7 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=6869115&coverid=224&ver=663792d8d5be2c07c571ffa4b8a13280",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=6869115",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=198934",
-      "rank_change": -6,
+      "rank_change": 0,
       "history_days": 5
     },
     {
@@ -6875,7 +6887,7 @@
       "thumb_url": "https://i2-static.jjwxc.net/tmp/backend/authorspace/s1/60/59421/5942029/20261119163129_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9666200",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=5942029",
-      "rank_change": -3,
+      "rank_change": 0,
       "history_days": 10
     },
     {
@@ -6920,7 +6932,7 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=11166889&coverid=116&ver=9b9cee66f9edc22a5cf27a539dd38647",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=11166889",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=285486",
-      "rank_change": -3,
+      "rank_change": 0,
       "history_days": 13
     },
     {
@@ -6965,7 +6977,7 @@
       "thumb_url": "https://i9-static.jjwxc.net/tmp/backend/authorspace/s1/19/18720/1871928/20261117082051_300_420.JPG",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10053741",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1871928",
-      "rank_change": -3,
+      "rank_change": 0,
       "history_days": 4
     },
     {
@@ -7010,7 +7022,7 @@
       "thumb_url": "https://i5-static.jjwxc.net/tmp/backend/authorspace/s1/57/56155/5615424/20261201204334_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9210766",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=5615424",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 6
     },
     {
@@ -7049,7 +7061,7 @@
       "thumb_url": "https://i0-static.jjwxc.net/authorimagespace.php?path=MzMyNDk1NA==&imageName=20261112204304.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8691853",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3324954",
-      "rank_change": -4,
+      "rank_change": 0,
       "history_days": 11
     },
     {
@@ -7094,7 +7106,7 @@
       "thumb_url": "https://i2-static.jjwxc.net/authorimagespace.php?path=MTY3NDU5NQ==&imageName=20260331061731.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=3413397",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1674595",
-      "rank_change": -3,
+      "rank_change": 0,
       "history_days": 5
     },
     {
@@ -7139,7 +7151,7 @@
       "thumb_url": "https://i7-static.jjwxc.net/tmp/backend/authorspace/s1/51/50093/5009227/20260522181805_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=7488635",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=5009227",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 7
     },
     {
@@ -7180,7 +7192,7 @@
       "thumb_url": "https://i8-static.jjwxc.net/authorimagespace.php?path=MjQ0NTEyNQ==&imageName=20261203195057.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10043041",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2445125",
-      "rank_change": -4,
+      "rank_change": 0,
       "history_days": 8
     },
     {
@@ -7223,7 +7235,7 @@
       "thumb_url": "https://i7-static.jjwxc.net/tmp/backend/authorspace/s1/20/19579/1957864/20261127204902_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10877967",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1957864",
-      "rank_change": 3,
+      "rank_change": 0,
       "history_days": 7
     },
     {
@@ -7260,7 +7272,7 @@
       "thumb_url": "https://i6-static.jjwxc.net/authorimagespace.php?path=ODI1MjY2&imageName=20261123162409.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=5029264",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=825266",
-      "rank_change": -4,
+      "rank_change": 0,
       "history_days": 15
     },
     {
@@ -7303,7 +7315,7 @@
       "thumb_url": "https://i6-static.jjwxc.net/authorimagespace.php?path=NDYzMjQ1&imageName=20251212235515.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10376834",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=463245",
-      "rank_change": -3,
+      "rank_change": 0,
       "history_days": 8
     },
     {
@@ -7348,7 +7360,7 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=10993228&coverid=215&ver=cfd4f5e33f446798be8a1d90fd572b1f",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10993228",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2271807",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 6
     },
     {
@@ -7391,7 +7403,7 @@
       "thumb_url": "https://i1-static.jjwxc.net/tmp/backend/authorspace/s1/12/11363/1136259/20261104205725_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=5361227",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1136259",
-      "rank_change": -4,
+      "rank_change": 0,
       "history_days": 9
     },
     {
@@ -7434,7 +7446,7 @@
       "thumb_url": "https://i6-static.jjwxc.net/authorimagespace.php?path=MjQ0MjgxMw==&imageName=20261109171321.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9515961",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2442813",
-      "rank_change": -3,
+      "rank_change": 0,
       "history_days": 10
     },
     {
@@ -7479,7 +7491,7 @@
       "thumb_url": "https://img12.360buyimg.com/ddimg/jfs/t1/394873/5/11718/122383/6991d54bF421f8995/0015303438dd49cf.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10506736",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=7032265",
-      "rank_change": -1,
+      "rank_change": 0,
       "history_days": 9
     },
     {
@@ -7561,7 +7573,7 @@
       "thumb_url": "https://i3-static.jjwxc.net/tmp/backend/authorspace/s1/39/38146/3814598/20261210021624_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=6729809",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3814598",
-      "rank_change": -4,
+      "rank_change": 0,
       "history_days": 9
     },
     {
@@ -7606,7 +7618,7 @@
       "thumb_url": "https://i7-static.jjwxc.net/tmp/backend/authorspace/s1/76/75181/7518058/20260904215533_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10834105",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=7518058",
-      "rank_change": -1,
+      "rank_change": 0,
       "history_days": 5
     },
     {
@@ -7649,7 +7661,7 @@
       "thumb_url": "https://i7-static.jjwxc.net/tmp/backend/authorspace/s1/39/38591/3859002/20260523183345_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9295525",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3859002",
-      "rank_change": -4,
+      "rank_change": 0,
       "history_days": 13
     },
     {
@@ -7688,7 +7700,7 @@
       "thumb_url": "https://i4-static.jjwxc.net/tmp/backend/authorspace/s1/44/43435/4343443/20260316171219_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10564735",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4343443",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 5
     },
     {
@@ -7733,7 +7745,7 @@
       "thumb_url": "https://i8-static.jjwxc.net/tmp/backend/authorspace/s1/44/43963/4396243/20261012073421_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8066168",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4396243",
-      "rank_change": 1,
+      "rank_change": 0,
       "history_days": 4
     },
     {
@@ -7776,7 +7788,7 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=10755541&coverid=217&ver=9b7a75998e92422201b70a5edb9752f7",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10755541",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=959791",
-      "rank_change": 2,
+      "rank_change": 0,
       "history_days": 3
     },
     {
@@ -7821,7 +7833,7 @@
       "thumb_url": "https://i2-static.jjwxc.net/tmp/backend/authorspace/s1/42/41958/4195765/20261115142903_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8800023",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=4195765",
-      "rank_change": -4,
+      "rank_change": 0,
       "history_days": 9
     },
     {
@@ -7864,7 +7876,7 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=10623081&coverid=181&ver=d55d3a6df719a0534a4a9604c94f0d62",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10623081",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2241760",
-      "rank_change": -4,
+      "rank_change": 0,
       "history_days": 2
     },
     {
@@ -7909,7 +7921,7 @@
       "thumb_url": "https://i7-static.jjwxc.net/authorimagespace.php?path=MTE3OTEyNQ==&imageName=20261123125116.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9908163",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1179125",
-      "rank_change": 2,
+      "rank_change": 0,
       "history_days": 2
     },
     {
@@ -7950,7 +7962,7 @@
       "thumb_url": "https://i1-static.jjwxc.net/tmp/backend/authorspace/s1/20/19427/1942650/20261111205103_300_420.JPG",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10934409",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1942650",
-      "rank_change": -5,
+      "rank_change": 0,
       "history_days": 9
     },
     {
@@ -7993,7 +8005,7 @@
       "thumb_url": "https://i6-static.jjwxc.net/authorimagespace.php?path=MzEzOTU0Mg==&imageName=20261204202859.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10604684",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3139542",
-      "rank_change": 1,
+      "rank_change": 0,
       "history_days": 3
     },
     {
@@ -8038,7 +8050,7 @@
       "thumb_url": "https://img11.360buyimg.com/ddimg/jfs/t1/595613/36/310/149194/6b09ceaeFbb6ad555/0015300438db284b.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9992355",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2628015",
-      "rank_change": -3,
+      "rank_change": 0,
       "history_days": 4
     },
     {
@@ -8079,7 +8091,7 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=10595454&coverid=119&ver=98e366ee8cd43f1b50d99097c2e00340",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10595454",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1954232",
-      "rank_change": -3,
+      "rank_change": 0,
       "history_days": 8
     },
     {
@@ -8140,36 +8152,24 @@
       "primary_tag": "纯爱",
       "secondary_tags": [
         "架空历史",
-        "爱情",
-        "情有独钟",
-        "穿越时空",
-        "种田文",
-        "甜文",
-        "轻松",
-        "日常"
+        "爱情"
       ],
       "all_tags": [
         "原创",
         "纯爱",
         "架空历史",
-        "爱情",
-        "情有独钟",
-        "穿越时空",
-        "种田文",
-        "甜文",
-        "轻松",
-        "日常"
+        "爱情"
       ],
       "score": 27052648,
       "score_display": "27.1M",
-      "abstract": "年上幼稚热情/直男受*年下成熟心机/白切黑绿茶攻 林溪岭穿书了，穿成奸佞权臣的童养夫郎。 那奸佞谢刎吸全族血肉读书熬出了头，转头判宗离亲。 得势后又嫌弃童养夫原配低贱，磋磨至死。 林溪岭两眼一闭，只想再死一死。 没死成。破烂巴巴的小孩子，端着一碗黑乎乎的粥着急道，“哥哥你不要死不要死，快吃一口就不饿了。” “我知道你不愿嫁我为妻，等我脱离家族时，也会要回你的卖身契，到时候天高海阔，任凭哥哥施展身手。” 十岁版的大奸佞那小眉眼亮且坚毅，内敛又正直。 这么好的小可怜，怎么可能是大反派！ 你们不养我来养。 秘制酸萝卜搭配独家辣椒红油，爽口酸辣甜脆，家家户户无法复制的风味，引得全镇风靡。 被当做逃荒充",
+      "abstract": "",
       "status": "连载中",
-      "word_count": "3028",
+      "word_count": "16.1万",
       "update_time": "2026-11-06 18:00:00",
-      "thumb_url": "https://image.58sb.cn/file/img/HrIXeQ4u.jpg",
+      "thumb_url": "",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=9277242",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3931454",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 5
     },
     {
@@ -8214,7 +8214,7 @@
       "thumb_url": "https://i0-static.jjwxc.net/tmp/backend/authorspace/s1/25/24840/2483978/20261210200608_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=4130907",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2483978",
-      "rank_change": -1,
+      "rank_change": 0,
       "history_days": 9
     },
     {
@@ -8304,7 +8304,7 @@
       "thumb_url": "https://i4-static.jjwxc.net/authorimagespace.php?path=MTY5NzgyNQ==&imageName=20260731011811.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10859622",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1697825",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 7
     },
     {
@@ -8349,7 +8349,7 @@
       "thumb_url": "https://i9-static.jjwxc.net/novelimage.php?novelid=8745665&coverid=42&ver=10b7639970034edd28019abf246c1770",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=8745665",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2852797",
-      "rank_change": -1,
+      "rank_change": 0,
       "history_days": 5
     },
     {
@@ -8390,7 +8390,7 @@
       "thumb_url": "https://i4-static.jjwxc.net/tmp/backend/authorspace/s1/38/37736/3773588/20261025024245_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=5721190",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=3773588",
-      "rank_change": -1,
+      "rank_change": 0,
       "history_days": 7
     },
     {
@@ -8433,7 +8433,7 @@
       "thumb_url": "https://i5-static.jjwxc.net/tmp/backend/authorspace/s1/28/27383/2738278/20261118225459_300_420.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=10735637",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=2738278",
-      "rank_change": 3,
+      "rank_change": 0,
       "history_days": 3
     },
     {
@@ -8470,7 +8470,7 @@
       "thumb_url": "https://i5-static.jjwxc.net/tmp/backend/authorspace/s1/17/16357/1635688/20240317133745_300_420.jpeg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=5610702",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=1635688",
-      "rank_change": -2,
+      "rank_change": 0,
       "history_days": 3
     },
     {
@@ -8560,7 +8560,7 @@
       "thumb_url": "https://i3-static.jjwxc.net/authorimagespace.php?path=NjEwMjQ1&imageName=20261125093401.jpg",
       "book_url": "https://www.jjwxc.net/onebook.php?novelid=6685506",
       "author_url": "https://www.jjwxc.net/oneauthor.php?authorid=610245",
-      "rank_change": -3,
+      "rank_change": 0,
       "history_days": 3
     },
     {
