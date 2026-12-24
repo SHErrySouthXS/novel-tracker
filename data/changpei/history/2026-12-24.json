@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "update_time": "2026-12-24 07:16:38",
+  "update_time": "2026-12-24 09:28:31",
   "rankings": {
     "bestseller": {
       "count": 100,
@@ -20,8 +20,8 @@
         "奇幻": 1
       },
       "status_stats": {
-        "完结": 30,
-        "连载中": 70
+        "完结": 31,
+        "连载中": 69
       },
       "books": [
         {
@@ -41,7 +41,7 @@
             "HE"
           ],
           "primary_tag": "都市",
-          "popularity": "16,367.84万",
+          "popularity": "16,370.54万",
           "word_count": "28.43万",
           "status": "完结",
           "rank_change": 2,
@@ -70,7 +70,7 @@
             "HE"
           ],
           "primary_tag": "都市",
-          "popularity": "3,861.84万",
+          "popularity": "3,868.04万",
           "word_count": "22.54万",
           "status": "完结",
           "rank_change": -1,
@@ -107,7 +107,7 @@
             "HE"
           ],
           "primary_tag": "综合",
-          "popularity": "6,629.21万",
+          "popularity": "6,631.36万",
           "word_count": "41.70万",
           "status": "连载中",
           "rank_change": 1,
@@ -136,7 +136,7 @@
             "甜宠"
           ],
           "primary_tag": "都市",
-          "popularity": "1,927.75万",
+          "popularity": "1,929.49万",
           "word_count": "18.62万",
           "status": "连载中",
           "rank_change": 6,
@@ -155,7 +155,7 @@
             "虐恋"
           ],
           "primary_tag": "综合",
-          "popularity": "9,805.82万",
+          "popularity": "9,807.30万",
           "word_count": "25.54万",
           "status": "连载中",
           "rank_change": -3,
@@ -192,7 +192,7 @@
             "狗血"
           ],
           "primary_tag": "都市",
-          "popularity": "797.01万",
+          "popularity": "798.63万",
           "word_count": "28.06万",
           "status": "完结",
           "rank_change": -1,
@@ -229,7 +229,7 @@
             "HE"
           ],
           "primary_tag": "架空",
-          "popularity": "941.31万",
+          "popularity": "944.05万",
           "word_count": "24.14万",
           "status": "完结",
           "rank_change": -1,
@@ -256,7 +256,7 @@
             "HE"
           ],
           "primary_tag": "架空",
-          "popularity": "1,023.58万",
+          "popularity": "1,025.64万",
           "word_count": "18.28万",
           "status": "连载中",
           "rank_change": -1,
@@ -279,7 +279,7 @@
             "强强"
           ],
           "primary_tag": "都市",
-          "popularity": "1,304.63万",
+          "popularity": "1,305.56万",
           "word_count": "23.58万",
           "status": "完结",
           "rank_change": 0,
@@ -300,7 +300,7 @@
             "甜宠"
           ],
           "primary_tag": "都市",
-          "popularity": "4,613.78万",
+          "popularity": "4,614.45万",
           "word_count": "40.44万",
           "status": "连载中",
           "rank_change": -2,
@@ -329,7 +329,7 @@
             "剧情"
           ],
           "primary_tag": "综合",
-          "popularity": "6,510.12万",
+          "popularity": "6,510.32万",
           "word_count": "80.40万",
           "status": "连载中",
           "rank_change": 8,
@@ -360,7 +360,7 @@
             "HE"
           ],
           "primary_tag": "青春",
-          "popularity": "417.59万",
+          "popularity": "418.62万",
           "word_count": "23.96万",
           "status": "连载中",
           "rank_change": 12,
@@ -389,7 +389,7 @@
             "HE"
           ],
           "primary_tag": "综合",
-          "popularity": "434.73万",
+          "popularity": "435.44万",
           "word_count": "23.02万",
           "status": "完结",
           "rank_change": 0,
@@ -422,7 +422,7 @@
             "年上"
           ],
           "primary_tag": "都市",
-          "popularity": "2,355.94万",
+          "popularity": "2,356.29万",
           "word_count": "35.05万",
           "status": "完结",
           "rank_change": 6,
@@ -455,7 +455,7 @@
             "追夫"
           ],
           "primary_tag": "都市",
-          "popularity": "1,180.70万",
+          "popularity": "1,181.34万",
           "word_count": "29.20万",
           "status": "连载中",
           "rank_change": -4,
@@ -488,7 +488,7 @@
             "酸甜"
           ],
           "primary_tag": "架空",
-          "popularity": "804.46万",
+          "popularity": "804.80万",
           "word_count": "22.57万",
           "status": "连载中",
           "rank_change": 23,
@@ -519,7 +519,7 @@
             "纯甜"
           ],
           "primary_tag": "都市",
-          "popularity": "217.95万",
+          "popularity": "218.28万",
           "word_count": "17.04万",
           "status": "连载中",
           "rank_change": 1,
@@ -544,7 +544,7 @@
             "换攻"
           ],
           "primary_tag": "都市",
-          "popularity": "163.04万",
+          "popularity": "163.41万",
           "word_count": "18.32万",
           "status": "连载中",
           "rank_change": 12,
@@ -581,7 +581,7 @@
             "仙侠"
           ],
           "primary_tag": "玄幻",
-          "popularity": "1,566.78万",
+          "popularity": "1,567.37万",
           "word_count": "36.64万",
           "status": "连载中",
           "rank_change": -4,
@@ -606,7 +606,7 @@
             "HE"
           ],
           "primary_tag": "都市",
-          "popularity": "330.91万",
+          "popularity": "331.69万",
           "word_count": "28.84万",
           "status": "连载中",
           "rank_change": -6,
@@ -643,7 +643,7 @@
             "HE"
           ],
           "primary_tag": "都市",
-          "popularity": "484.39万",
+          "popularity": "484.95万",
           "word_count": "38.79万",
           "status": "完结",
           "rank_change": -5,
@@ -670,7 +670,7 @@
             "HE"
           ],
           "primary_tag": "现代",
-          "popularity": "208.91万",
+          "popularity": "208.93万",
           "word_count": "21.48万",
           "status": "连载中",
           "rank_change": -5,
@@ -707,7 +707,7 @@
             "破镜重圆"
           ],
           "primary_tag": "都市",
-          "popularity": "377.87万",
+          "popularity": "378.14万",
           "word_count": "22.88万",
           "status": "连载中",
           "rank_change": 0,
@@ -744,7 +744,7 @@
             "感天动地兄弟情"
           ],
           "primary_tag": "都市",
-          "popularity": "349.11万",
+          "popularity": "349.44万",
           "word_count": "14.59万",
           "status": "连载中",
           "rank_change": -2,
@@ -767,7 +767,7 @@
             "年代文"
           ],
           "primary_tag": "都市",
-          "popularity": "608.81万",
+          "popularity": "609.48万",
           "word_count": "20.40万",
           "status": "完结",
           "rank_change": -13,
@@ -804,7 +804,7 @@
             "这本写的老好看了"
           ],
           "primary_tag": "都市",
-          "popularity": "134.95万",
+          "popularity": "135.63万",
           "word_count": "19.70万",
           "status": "连载中",
           "rank_change": 0,
@@ -833,7 +833,7 @@
             "攻一直在假公济私"
           ],
           "primary_tag": "都市",
-          "popularity": "728.35万",
+          "popularity": "728.79万",
           "word_count": "23.20万",
           "status": "完结",
           "rank_change": 2,
@@ -860,7 +860,7 @@
             "先婚后爱"
           ],
           "primary_tag": "综合",
-          "popularity": "798.11万",
+          "popularity": "798.81万",
           "word_count": "20.06万",
           "status": "连载中",
           "rank_change": 5,
@@ -893,7 +893,7 @@
             "HE"
           ],
           "primary_tag": "综合",
-          "popularity": "424.29万",
+          "popularity": "424.54万",
           "word_count": "20.50万",
           "status": "连载中",
           "rank_change": -1,
@@ -924,7 +924,7 @@
             "重度猫压抑"
           ],
           "primary_tag": "玄幻",
-          "popularity": "457.49万",
+          "popularity": "458.22万",
           "word_count": "32.03万",
           "status": "完结",
           "rank_change": -3,
@@ -951,7 +951,7 @@
             "剧情"
           ],
           "primary_tag": "综合",
-          "popularity": "79.30万",
+          "popularity": "79.39万",
           "word_count": "26.40万",
           "status": "完结",
           "rank_change": 48,
@@ -980,7 +980,7 @@
             "年上"
           ],
           "primary_tag": "综合",
-          "popularity": "176.57万",
+          "popularity": "176.97万",
           "word_count": "17.49万",
           "status": "连载中",
           "rank_change": 0,
@@ -1017,7 +1017,7 @@
             "狗血"
           ],
           "primary_tag": "架空",
-          "popularity": "198.19万",
+          "popularity": "198.51万",
           "word_count": "18.20万",
           "status": "连载中",
           "rank_change": 2,
@@ -1042,7 +1042,7 @@
             "甜宠"
           ],
           "primary_tag": "都市",
-          "popularity": "170.11万",
+          "popularity": "170.23万",
           "word_count": "32.23万",
           "status": "连载中",
           "rank_change": -13,
@@ -1069,7 +1069,7 @@
             "HE"
           ],
           "primary_tag": "都市",
-          "popularity": "1,232.67万",
+          "popularity": "1,233.27万",
           "word_count": "21.47万",
           "status": "连载中",
           "rank_change": 5,
@@ -1106,7 +1106,7 @@
             "破镜重圆"
           ],
           "primary_tag": "都市",
-          "popularity": "1,215.52万",
+          "popularity": "1,216.02万",
           "word_count": "22.19万",
           "status": "完结",
           "rank_change": -11,
@@ -1129,7 +1129,7 @@
             "甜宠"
           ],
           "primary_tag": "都市",
-          "popularity": "356.96万",
+          "popularity": "357.74万",
           "word_count": "18.06万",
           "status": "连载中",
           "rank_change": -6,
@@ -1148,7 +1148,7 @@
             "大型犬"
           ],
           "primary_tag": "综合",
-          "popularity": "293.00万",
+          "popularity": "293.39万",
           "word_count": "33.09万",
           "status": "完结",
           "rank_change": 11,
@@ -1181,7 +1181,7 @@
             "HE"
           ],
           "primary_tag": "都市",
-          "popularity": "537.45万",
+          "popularity": "537.47万",
           "word_count": "14.14万",
           "status": "完结",
           "rank_change": -3,
@@ -1218,7 +1218,7 @@
             "爽文"
           ],
           "primary_tag": "综合",
-          "popularity": "94.63万",
+          "popularity": "94.66万",
           "word_count": "12.21万",
           "status": "连载中",
           "rank_change": 8,
@@ -1245,7 +1245,7 @@
             "HE"
           ],
           "primary_tag": "推理",
-          "popularity": "554.95万",
+          "popularity": "555.03万",
           "word_count": "37.15万",
           "status": "完结",
           "rank_change": 18,
@@ -1272,7 +1272,7 @@
             "天作之合"
           ],
           "primary_tag": "都市",
-          "popularity": "1,083.51万",
+          "popularity": "1,083.95万",
           "word_count": "28.71万",
           "status": "完结",
           "rank_change": -8,
@@ -1309,7 +1309,7 @@
             "恨海情天"
           ],
           "primary_tag": "综合",
-          "popularity": "733.59万",
+          "popularity": "733.64万",
           "word_count": "45.14万",
           "status": "连载中",
           "rank_change": 14,
@@ -1338,7 +1338,7 @@
             "掉马"
           ],
           "primary_tag": "都市",
-          "popularity": "931.67万",
+          "popularity": "932.04万",
           "word_count": "24.50万",
           "status": "完结",
           "rank_change": -7,
@@ -1365,7 +1365,7 @@
             "命定之番"
           ],
           "primary_tag": "架空",
-          "popularity": "979.42万",
+          "popularity": "979.53万",
           "word_count": "38.79万",
           "status": "连载中",
           "rank_change": -4,
@@ -1417,7 +1417,7 @@
             "HE"
           ],
           "primary_tag": "综合",
-          "popularity": "528.36万",
+          "popularity": "528.43万",
           "word_count": "27.20万",
           "status": "完结",
           "rank_change": -9,
@@ -1448,7 +1448,7 @@
             "HE"
           ],
           "primary_tag": "都市",
-          "popularity": "142.72万",
+          "popularity": "142.73万",
           "word_count": "14.41万",
           "status": "连载中",
           "rank_change": 2,
@@ -1479,7 +1479,7 @@
             "正剧"
           ],
           "primary_tag": "武侠",
-          "popularity": "8,854.05万",
+          "popularity": "8,854.12万",
           "word_count": "531.84万",
           "status": "连载中",
           "rank_change": null,
@@ -1508,7 +1508,7 @@
             "骗婚"
           ],
           "primary_tag": "都市",
-          "popularity": "194.31万",
+          "popularity": "194.84万",
           "word_count": "15.49万",
           "status": "连载中",
           "rank_change": 18,
@@ -1541,7 +1541,7 @@
             "死遁"
           ],
           "primary_tag": "综合",
-          "popularity": "203.15万",
+          "popularity": "203.40万",
           "word_count": "18.03万",
           "status": "连载中",
           "rank_change": -8,
@@ -1576,7 +1576,7 @@
             "虐恋"
           ],
           "primary_tag": "都市",
-          "popularity": "602.99万",
+          "popularity": "603.09万",
           "word_count": "31.41万",
           "status": "完结",
           "rank_change": 11,
@@ -1607,7 +1607,7 @@
             "救赎"
           ],
           "primary_tag": "综合",
-          "popularity": "486.20万",
+          "popularity": "486.25万",
           "word_count": "24.27万",
           "status": "完结",
           "rank_change": 27,
@@ -1644,7 +1644,7 @@
             "忠犬攻"
           ],
           "primary_tag": "综合",
-          "popularity": "68.57万",
+          "popularity": "68.58万",
           "word_count": "36.08万",
           "status": "连载中",
           "rank_change": 2,
@@ -1673,7 +1673,7 @@
             "孤岛背景"
           ],
           "primary_tag": "综合",
-          "popularity": "59.30万",
+          "popularity": "59.42万",
           "word_count": "11.65万",
           "status": "连载中",
           "rank_change": "new",
@@ -1710,7 +1710,7 @@
             "修仙"
           ],
           "primary_tag": "玄幻",
-          "popularity": "283.01万",
+          "popularity": "283.13万",
           "word_count": "33.80万",
           "status": "连载中",
           "rank_change": -5,
@@ -1733,7 +1733,7 @@
             "年上"
           ],
           "primary_tag": "综合",
-          "popularity": "2,299.95万",
+          "popularity": "2,299.93万",
           "word_count": "26.72万",
           "status": "连载中",
           "rank_change": 7,
@@ -1764,7 +1764,7 @@
             "HE"
           ],
           "primary_tag": "古代",
-          "popularity": "504.72万",
+          "popularity": "504.73万",
           "word_count": "106.18万",
           "status": "连载中",
           "rank_change": null,
@@ -1791,7 +1791,7 @@
             "不长嘴攻"
           ],
           "primary_tag": "都市",
-          "popularity": "382.95万",
+          "popularity": "383.12万",
           "word_count": "27.31万",
           "status": "连载中",
           "rank_change": -5,
@@ -1820,7 +1820,7 @@
             "盆油这款霸总不一样"
           ],
           "primary_tag": "都市",
-          "popularity": "694.75万",
+          "popularity": "695.00万",
           "word_count": "42.33万",
           "status": "完结",
           "rank_change": -15,
@@ -1853,7 +1853,7 @@
             "宅女"
           ],
           "primary_tag": "现代",
-          "popularity": "151.24万",
+          "popularity": "151.28万",
           "word_count": "21.56万",
           "status": "连载中",
           "rank_change": -8,
@@ -1878,7 +1878,7 @@
             "悬疑"
           ],
           "primary_tag": "灵异",
-          "popularity": "374.74万",
+          "popularity": "374.72万",
           "word_count": "39.42万",
           "status": "连载中",
           "rank_change": 5,
@@ -1913,7 +1913,7 @@
             "进去了还以为在开玩笑"
           ],
           "primary_tag": "综合",
-          "popularity": "610.58万",
+          "popularity": "610.61万",
           "word_count": "27.71万",
           "status": "连载中",
           "rank_change": -16,
@@ -1940,7 +1940,7 @@
             "日常"
           ],
           "primary_tag": "都市",
-          "popularity": "226.41万",
+          "popularity": "226.67万",
           "word_count": "17.02万",
           "status": "连载中",
           "rank_change": -22,
@@ -1975,7 +1975,7 @@
             "老婆当宝养"
           ],
           "primary_tag": "架空",
-          "popularity": "94.68万",
+          "popularity": "95.11万",
           "word_count": "19.39万",
           "status": "连载中",
           "rank_change": "new",
@@ -2010,7 +2010,7 @@
             "ABO"
           ],
           "primary_tag": "架空",
-          "popularity": "218.29万",
+          "popularity": "218.32万",
           "word_count": "42.53万",
           "status": "完结",
           "rank_change": 17,
@@ -2047,7 +2047,7 @@
             "互宠"
           ],
           "primary_tag": "都市",
-          "popularity": "191.39万",
+          "popularity": "191.42万",
           "word_count": "19.04万",
           "status": "连载中",
           "rank_change": 27,
@@ -2124,8 +2124,8 @@
             "强强"
           ],
           "primary_tag": "现代",
-          "popularity": "47.51万",
-          "word_count": "17.78万",
+          "popularity": "47.78万",
+          "word_count": "18.14万",
           "status": "连载中",
           "rank_change": -4,
           "history_days": 5
@@ -2161,7 +2161,7 @@
             "帅1美0"
           ],
           "primary_tag": "架空",
-          "popularity": "375.24万",
+          "popularity": "375.32万",
           "word_count": "21.03万",
           "status": "连载中",
           "rank_change": 13,
@@ -2190,7 +2190,7 @@
             "仆人攻少爷受"
           ],
           "primary_tag": "都市",
-          "popularity": "71.27万",
+          "popularity": "72.44万",
           "word_count": "12.73万",
           "status": "连载中",
           "rank_change": null,
@@ -2213,7 +2213,7 @@
             "追妻火葬场"
           ],
           "primary_tag": "架空",
-          "popularity": "400.96万",
+          "popularity": "401.08万",
           "word_count": "19.66万",
           "status": "连载中",
           "rank_change": 18,
@@ -2250,7 +2250,7 @@
             "攻骂咧咧地将妻拯救"
           ],
           "primary_tag": "都市",
-          "popularity": "886.35万",
+          "popularity": "886.43万",
           "word_count": "32.67万",
           "status": "完结",
           "rank_change": -13,
@@ -2283,7 +2283,7 @@
             "酸涩拉扯"
           ],
           "primary_tag": "都市",
-          "popularity": "116.10万",
+          "popularity": "116.16万",
           "word_count": "30.16万",
           "status": "完结",
           "rank_change": 11,
@@ -2310,7 +2310,7 @@
             "古代架空"
           ],
           "primary_tag": "架空",
-          "popularity": "277.49万",
+          "popularity": "277.51万",
           "word_count": "64.95万",
           "status": "连载中",
           "rank_change": 23,
@@ -2335,7 +2335,7 @@
             "死对头"
           ],
           "primary_tag": "灵异",
-          "popularity": "185.07万",
+          "popularity": "185.21万",
           "word_count": "26.72万",
           "status": "连载中",
           "rank_change": 19,
@@ -2366,7 +2366,7 @@
             "强强"
           ],
           "primary_tag": "推理",
-          "popularity": "311.13万",
+          "popularity": "311.17万",
           "word_count": "58.94万",
           "status": "连载中",
           "rank_change": null,
@@ -2395,7 +2395,7 @@
             "天作之合"
           ],
           "primary_tag": "青春",
-          "popularity": "291.06万",
+          "popularity": "291.21万",
           "word_count": "21.75万",
           "status": "连载中",
           "rank_change": -21,
@@ -2428,7 +2428,7 @@
             "拉扯"
           ],
           "primary_tag": "综合",
-          "popularity": "771.66万",
+          "popularity": "771.83万",
           "word_count": "22.32万",
           "status": "完结",
           "rank_change": null,
@@ -2465,7 +2465,7 @@
             "HE"
           ],
           "primary_tag": "综合",
-          "popularity": "188.83万",
+          "popularity": "189.16万",
           "word_count": "15.87万",
           "status": "连载中",
           "rank_change": null,
@@ -2496,7 +2496,7 @@
             "不高兴x没头脑"
           ],
           "primary_tag": "架空",
-          "popularity": "558.50万",
+          "popularity": "558.54万",
           "word_count": "24.05万",
           "status": "完结",
           "rank_change": null,
@@ -2533,7 +2533,7 @@
             "追妻殡仪馆"
           ],
           "primary_tag": "都市",
-          "popularity": "285.26万",
+          "popularity": "285.58万",
           "word_count": "16.34万",
           "status": "连载中",
           "rank_change": null,
@@ -2560,7 +2560,7 @@
             "HE"
           ],
           "primary_tag": "都市",
-          "popularity": "1,304.81万",
+          "popularity": "1,304.90万",
           "word_count": "22.13万",
           "status": "完结",
           "rank_change": -8,
@@ -2587,7 +2587,7 @@
             "HE"
           ],
           "primary_tag": "综合",
-          "popularity": "169.91万",
+          "popularity": "169.90万",
           "word_count": "16.69万",
           "status": "连载中",
           "rank_change": -12,
@@ -2624,7 +2624,7 @@
             "病娇病弱x呆萌小太阳"
           ],
           "primary_tag": "都市",
-          "popularity": "181.76万",
+          "popularity": "181.79万",
           "word_count": "25.29万",
           "status": "连载中",
           "rank_change": null,
@@ -2678,7 +2678,7 @@
             "虐恋"
           ],
           "primary_tag": "民国",
-          "popularity": "259.27万",
+          "popularity": "259.36万",
           "word_count": "12.98万",
           "status": "完结",
           "rank_change": -36,
@@ -2709,7 +2709,7 @@
             "HE"
           ],
           "primary_tag": "青春",
-          "popularity": "299.09万",
+          "popularity": "299.11万",
           "word_count": "19.17万",
           "status": "连载中",
           "rank_change": 6,
@@ -2738,7 +2738,7 @@
             "成长"
           ],
           "primary_tag": "都市",
-          "popularity": "177.18万",
+          "popularity": "177.22万",
           "word_count": "26.92万",
           "status": "连载中",
           "rank_change": -35,
@@ -2761,7 +2761,7 @@
             "强强"
           ],
           "primary_tag": "综合",
-          "popularity": "256.86万",
+          "popularity": "256.93万",
           "word_count": "20.84万",
           "status": "连载中",
           "rank_change": 2,
@@ -2798,7 +2798,7 @@
             "破镜重圆"
           ],
           "primary_tag": "都市",
-          "popularity": "176.24万",
+          "popularity": "176.32万",
           "word_count": "13.80万",
           "status": "连载中",
           "rank_change": -10,
@@ -2823,9 +2823,9 @@
             "HE"
           ],
           "primary_tag": "都市",
-          "popularity": "431.73万",
+          "popularity": "432.09万",
           "word_count": "20.28万",
-          "status": "连载中",
+          "status": "完结",
           "rank_change": -22,
           "history_days": 32
         },
@@ -2848,7 +2848,7 @@
             "年下"
           ],
           "primary_tag": "奇幻",
-          "popularity": "7,104.30万",
+          "popularity": "7,104.31万",
           "word_count": "121.66万",
           "status": "连载中",
           "rank_change": null,
@@ -2883,7 +2883,7 @@
             "一见钟情"
           ],
           "primary_tag": "都市",
-          "popularity": "285.17万",
+          "popularity": "285.27万",
           "word_count": "32.03万",
           "status": "连载中",
           "rank_change": -5,
@@ -2949,7 +2949,7 @@
             "阴暗渣受"
           ],
           "primary_tag": "都市",
-          "popularity": "403.12万",
+          "popularity": "403.13万",
           "word_count": "26.02万",
           "status": "连载中",
           "rank_change": null,
@@ -2982,7 +2982,7 @@
             "HE"
           ],
           "primary_tag": "都市",
-          "popularity": "294.00万",
+          "popularity": "294.14万",
           "word_count": "21.37万",
           "status": "连载中",
           "rank_change": -13,
@@ -3009,7 +3009,7 @@
             "破镜重圆"
           ],
           "primary_tag": "都市",
-          "popularity": "230.91万",
+          "popularity": "230.97万",
           "word_count": "19.21万",
           "status": "连载中",
           "rank_change": -30,
@@ -3038,7 +3038,7 @@
             "HE"
           ],
           "primary_tag": "架空",
-          "popularity": "375.06万",
+          "popularity": "375.40万",
           "word_count": "22.66万",
           "status": "连载中",
           "rank_change": -54,
@@ -3063,8 +3063,8 @@
         "奇幻": 1
       },
       "status_stats": {
-        "完结": 33,
-        "连载中": 67
+        "完结": 34,
+        "连载中": 66
       },
       "books": [
         {
@@ -3084,7 +3084,7 @@
             "HE"
           ],
           "primary_tag": "都市",
-          "popularity": "16,367.84万",
+          "popularity": "16,370.54万",
           "word_count": "28.43万",
           "status": "完结",
           "rank_change": 2,
@@ -3113,7 +3113,7 @@
             "HE"
           ],
           "primary_tag": "都市",
-          "popularity": "3,861.84万",
+          "popularity": "3,868.04万",
           "word_count": "22.54万",
           "status": "完结",
           "rank_change": -1,
@@ -3150,7 +3150,7 @@
             "HE"
           ],
           "primary_tag": "综合",
-          "popularity": "6,629.21万",
+          "popularity": "6,631.36万",
           "word_count": "41.70万",
           "status": "连载中",
           "rank_change": 1,
@@ -3179,7 +3179,7 @@
             "甜宠"
           ],
           "primary_tag": "都市",
-          "popularity": "1,927.75万",
+          "popularity": "1,929.49万",
           "word_count": "18.62万",
           "status": "连载中",
           "rank_change": 6,
@@ -3198,7 +3198,7 @@
             "虐恋"
           ],
           "primary_tag": "综合",
-          "popularity": "9,805.82万",
+          "popularity": "9,807.30万",
           "word_count": "25.54万",
           "status": "连载中",
           "rank_change": -3,
@@ -3235,7 +3235,7 @@
             "狗血"
           ],
           "primary_tag": "都市",
-          "popularity": "797.01万",
+          "popularity": "798.63万",
           "word_count": "28.06万",
           "status": "完结",
           "rank_change": -1,
@@ -3272,7 +3272,7 @@
             "HE"
           ],
           "primary_tag": "架空",
-          "popularity": "941.31万",
+          "popularity": "944.05万",
           "word_count": "24.14万",
           "status": "完结",
           "rank_change": -1,
@@ -3299,7 +3299,7 @@
             "HE"
           ],
           "primary_tag": "架空",
-          "popularity": "1,023.58万",
+          "popularity": "1,025.64万",
           "word_count": "18.28万",
           "status": "连载中",
           "rank_change": -1,
@@ -3322,7 +3322,7 @@
             "强强"
           ],
           "primary_tag": "都市",
-          "popularity": "1,304.63万",
+          "popularity": "1,305.56万",
           "word_count": "23.58万",
           "status": "完结",
           "rank_change": 0,
@@ -3343,7 +3343,7 @@
             "甜宠"
           ],
           "primary_tag": "都市",
-          "popularity": "4,613.78万",
+          "popularity": "4,614.45万",
           "word_count": "40.44万",
           "status": "连载中",
           "rank_change": -2,
@@ -3372,7 +3372,7 @@
             "剧情"
           ],
           "primary_tag": "综合",
-          "popularity": "6,510.12万",
+          "popularity": "6,510.32万",
           "word_count": "80.40万",
           "status": "连载中",
           "rank_change": 7,
@@ -3403,7 +3403,7 @@
             "HE"
           ],
           "primary_tag": "青春",
-          "popularity": "417.59万",
+          "popularity": "418.62万",
           "word_count": "23.96万",
           "status": "连载中",
           "rank_change": 11,
@@ -3432,7 +3432,7 @@
             "HE"
           ],
           "primary_tag": "综合",
-          "popularity": "434.73万",
+          "popularity": "435.44万",
           "word_count": "23.02万",
           "status": "完结",
           "rank_change": 0,
@@ -3465,7 +3465,7 @@
             "年上"
           ],
           "primary_tag": "都市",
-          "popularity": "2,355.94万",
+          "popularity": "2,356.29万",
           "word_count": "35.05万",
           "status": "完结",
           "rank_change": 5,
@@ -3498,7 +3498,7 @@
             "追夫"
           ],
           "primary_tag": "都市",
-          "popularity": "1,180.70万",
+          "popularity": "1,181.34万",
           "word_count": "29.20万",
           "status": "连载中",
           "rank_change": -4,
@@ -3531,7 +3531,7 @@
             "酸甜"
           ],
           "primary_tag": "架空",
-          "popularity": "804.46万",
+          "popularity": "804.80万",
           "word_count": "22.57万",
           "status": "连载中",
           "rank_change": 22,
@@ -3562,7 +3562,7 @@
             "纯甜"
           ],
           "primary_tag": "都市",
-          "popularity": "217.95万",
+          "popularity": "218.28万",
           "word_count": "17.04万",
           "status": "连载中",
           "rank_change": 0,
@@ -3587,7 +3587,7 @@
             "换攻"
           ],
           "primary_tag": "都市",
-          "popularity": "163.04万",
+          "popularity": "163.41万",
           "word_count": "18.32万",
           "status": "连载中",
           "rank_change": 11,
@@ -3624,7 +3624,7 @@
             "仙侠"
           ],
           "primary_tag": "玄幻",
-          "popularity": "1,566.78万",
+          "popularity": "1,567.37万",
           "word_count": "36.64万",
           "status": "连载中",
           "rank_change": -4,
@@ -3649,7 +3649,7 @@
             "HE"
           ],
           "primary_tag": "都市",
-          "popularity": "330.91万",
+          "popularity": "331.69万",
           "word_count": "28.84万",
           "status": "连载中",
           "rank_change": -6,
@@ -3686,7 +3686,7 @@
             "HE"
           ],
           "primary_tag": "都市",
-          "popularity": "484.39万",
+          "popularity": "484.95万",
           "word_count": "38.79万",
           "status": "完结",
           "rank_change": -5,
@@ -3723,7 +3723,7 @@
             "破镜重圆"
           ],
           "primary_tag": "都市",
-          "popularity": "377.87万",
+          "popularity": "378.14万",
           "word_count": "22.88万",
           "status": "连载中",
           "rank_change": 0,
@@ -3760,7 +3760,7 @@
             "感天动地兄弟情"
           ],
           "primary_tag": "都市",
-          "popularity": "349.11万",
+          "popularity": "349.44万",
           "word_count": "14.59万",
           "status": "连载中",
           "rank_change": -2,
@@ -3783,7 +3783,7 @@
             "年代文"
           ],
           "primary_tag": "都市",
-          "popularity": "608.81万",
+          "popularity": "609.48万",
           "word_count": "20.40万",
           "status": "完结",
           "rank_change": -12,
@@ -3820,7 +3820,7 @@
             "这本写的老好看了"
           ],
           "primary_tag": "都市",
-          "popularity": "134.95万",
+          "popularity": "135.63万",
           "word_count": "19.70万",
           "status": "连载中",
           "rank_change": 0,
@@ -3849,7 +3849,7 @@
             "攻一直在假公济私"
           ],
           "primary_tag": "都市",
-          "popularity": "728.35万",
+          "popularity": "728.79万",
           "word_count": "23.20万",
           "status": "完结",
           "rank_change": 2,
@@ -3876,7 +3876,7 @@
             "先婚后爱"
           ],
           "primary_tag": "综合",
-          "popularity": "798.11万",
+          "popularity": "798.81万",
           "word_count": "20.06万",
           "status": "连载中",
           "rank_change": 5,
@@ -3909,7 +3909,7 @@
             "HE"
           ],
           "primary_tag": "综合",
-          "popularity": "424.29万",
+          "popularity": "424.54万",
           "word_count": "20.50万",
           "status": "连载中",
           "rank_change": -1,
@@ -3940,7 +3940,7 @@
             "重度猫压抑"
           ],
           "primary_tag": "玄幻",
-          "popularity": "457.49万",
+          "popularity": "458.22万",
           "word_count": "32.03万",
           "status": "完结",
           "rank_change": -3,
@@ -3967,7 +3967,7 @@
             "剧情"
           ],
           "primary_tag": "综合",
-          "popularity": "79.30万",
+          "popularity": "79.39万",
           "word_count": "26.40万",
           "status": "完结",
           "rank_change": 45,
@@ -3996,7 +3996,7 @@
             "年上"
           ],
           "primary_tag": "综合",
-          "popularity": "176.57万",
+          "popularity": "176.97万",
           "word_count": "17.49万",
           "status": "连载中",
           "rank_change": 0,
@@ -4033,7 +4033,7 @@
             "狗血"
           ],
           "primary_tag": "架空",
-          "popularity": "198.19万",
+          "popularity": "198.51万",
           "word_count": "18.20万",
           "status": "连载中",
           "rank_change": 2,
@@ -4058,7 +4058,7 @@
             "甜宠"
           ],
           "primary_tag": "都市",
-          "popularity": "170.11万",
+          "popularity": "170.23万",
           "word_count": "32.23万",
           "status": "连载中",
           "rank_change": -13,
@@ -4085,7 +4085,7 @@
             "HE"
           ],
           "primary_tag": "都市",
-          "popularity": "1,232.67万",
+          "popularity": "1,233.27万",
           "word_count": "21.47万",
           "status": "连载中",
           "rank_change": 5,
@@ -4122,7 +4122,7 @@
             "破镜重圆"
           ],
           "primary_tag": "都市",
-          "popularity": "1,215.52万",
+          "popularity": "1,216.02万",
           "word_count": "22.19万",
           "status": "完结",
           "rank_change": -11,
@@ -4145,7 +4145,7 @@
             "甜宠"
           ],
           "primary_tag": "都市",
-          "popularity": "356.96万",
+          "popularity": "357.74万",
           "word_count": "18.06万",
           "status": "连载中",
           "rank_change": -6,
@@ -4164,7 +4164,7 @@
             "大型犬"
           ],
           "primary_tag": "综合",
-          "popularity": "293.00万",
+          "popularity": "293.39万",
           "word_count": "33.09万",
           "status": "完结",
           "rank_change": 11,
@@ -4197,7 +4197,7 @@
             "HE"
           ],
           "primary_tag": "都市",
-          "popularity": "537.45万",
+          "popularity": "537.47万",
           "word_count": "14.14万",
           "status": "完结",
           "rank_change": -3,
@@ -4234,7 +4234,7 @@
             "爽文"
           ],
           "primary_tag": "综合",
-          "popularity": "94.63万",
+          "popularity": "94.66万",
           "word_count": "12.21万",
           "status": "连载中",
           "rank_change": 8,
@@ -4261,7 +4261,7 @@
             "HE"
           ],
           "primary_tag": "推理",
-          "popularity": "554.95万",
+          "popularity": "555.03万",
           "word_count": "37.15万",
           "status": "完结",
           "rank_change": 17,
@@ -4288,7 +4288,7 @@
             "天作之合"
           ],
           "primary_tag": "都市",
-          "popularity": "1,083.51万",
+          "popularity": "1,083.95万",
           "word_count": "28.71万",
           "status": "完结",
           "rank_change": -8,
@@ -4325,7 +4325,7 @@
             "恨海情天"
           ],
           "primary_tag": "综合",
-          "popularity": "733.59万",
+          "popularity": "733.64万",
           "word_count": "45.14万",
           "status": "连载中",
           "rank_change": 13,
@@ -4354,7 +4354,7 @@
             "掉马"
           ],
           "primary_tag": "都市",
-          "popularity": "931.67万",
+          "popularity": "932.04万",
           "word_count": "24.50万",
           "status": "完结",
           "rank_change": -7,
@@ -4381,7 +4381,7 @@
             "命定之番"
           ],
           "primary_tag": "架空",
-          "popularity": "979.42万",
+          "popularity": "979.53万",
           "word_count": "38.79万",
           "status": "连载中",
           "rank_change": -4,
@@ -4433,7 +4433,7 @@
             "HE"
           ],
           "primary_tag": "综合",
-          "popularity": "528.36万",
+          "popularity": "528.43万",
           "word_count": "27.20万",
           "status": "完结",
           "rank_change": -9,
@@ -4464,7 +4464,7 @@
             "HE"
           ],
           "primary_tag": "都市",
-          "popularity": "142.72万",
+          "popularity": "142.73万",
           "word_count": "14.41万",
           "status": "连载中",
           "rank_change": 2,
@@ -4495,7 +4495,7 @@
             "正剧"
           ],
           "primary_tag": "武侠",
-          "popularity": "8,854.05万",
+          "popularity": "8,854.12万",
           "word_count": "531.84万",
           "status": "连载中",
           "rank_change": null,
@@ -4524,7 +4524,7 @@
             "骗婚"
           ],
           "primary_tag": "都市",
-          "popularity": "194.31万",
+          "popularity": "194.84万",
           "word_count": "15.49万",
           "status": "连载中",
           "rank_change": 15,
@@ -4557,7 +4557,7 @@
             "死遁"
           ],
           "primary_tag": "综合",
-          "popularity": "203.15万",
+          "popularity": "203.40万",
           "word_count": "18.03万",
           "status": "连载中",
           "rank_change": -8,
@@ -4592,7 +4592,7 @@
             "虐恋"
           ],
           "primary_tag": "都市",
-          "popularity": "602.99万",
+          "popularity": "603.09万",
           "word_count": "31.41万",
           "status": "完结",
           "rank_change": 9,
@@ -4623,7 +4623,7 @@
             "救赎"
           ],
           "primary_tag": "综合",
-          "popularity": "486.20万",
+          "popularity": "486.25万",
           "word_count": "24.27万",
           "status": "完结",
           "rank_change": 24,
@@ -4660,7 +4660,7 @@
             "忠犬攻"
           ],
           "primary_tag": "综合",
-          "popularity": "68.57万",
+          "popularity": "68.58万",
           "word_count": "36.08万",
           "status": "连载中",
           "rank_change": 1,
@@ -4689,7 +4689,7 @@
             "孤岛背景"
           ],
           "primary_tag": "综合",
-          "popularity": "59.30万",
+          "popularity": "59.42万",
           "word_count": "11.65万",
           "status": "连载中",
           "rank_change": "new",
@@ -4726,7 +4726,7 @@
             "修仙"
           ],
           "primary_tag": "玄幻",
-          "popularity": "283.01万",
+          "popularity": "283.13万",
           "word_count": "33.80万",
           "status": "连载中",
           "rank_change": -5,
@@ -4749,7 +4749,7 @@
             "年上"
           ],
           "primary_tag": "综合",
-          "popularity": "2,299.95万",
+          "popularity": "2,299.93万",
           "word_count": "26.72万",
           "status": "连载中",
           "rank_change": 5,
@@ -4776,7 +4776,7 @@
             "不长嘴攻"
           ],
           "primary_tag": "都市",
-          "popularity": "382.95万",
+          "popularity": "383.12万",
           "word_count": "27.31万",
           "status": "连载中",
           "rank_change": -5,
@@ -4805,7 +4805,7 @@
             "盆油这款霸总不一样"
           ],
           "primary_tag": "都市",
-          "popularity": "694.75万",
+          "popularity": "695.00万",
           "word_count": "42.33万",
           "status": "完结",
           "rank_change": -14,
@@ -4830,7 +4830,7 @@
             "悬疑"
           ],
           "primary_tag": "灵异",
-          "popularity": "374.74万",
+          "popularity": "374.72万",
           "word_count": "39.42万",
           "status": "连载中",
           "rank_change": 4,
@@ -4865,7 +4865,7 @@
             "进去了还以为在开玩笑"
           ],
           "primary_tag": "综合",
-          "popularity": "610.58万",
+          "popularity": "610.61万",
           "word_count": "27.71万",
           "status": "连载中",
           "rank_change": -14,
@@ -4892,7 +4892,7 @@
             "日常"
           ],
           "primary_tag": "都市",
-          "popularity": "226.41万",
+          "popularity": "226.67万",
           "word_count": "17.02万",
           "status": "连载中",
           "rank_change": -20,
@@ -4927,7 +4927,7 @@
             "老婆当宝养"
           ],
           "primary_tag": "架空",
-          "popularity": "94.68万",
+          "popularity": "95.11万",
           "word_count": "19.39万",
           "status": "连载中",
           "rank_change": "new",
@@ -4962,7 +4962,7 @@
             "ABO"
           ],
           "primary_tag": "架空",
-          "popularity": "218.29万",
+          "popularity": "218.32万",
           "word_count": "42.53万",
           "status": "完结",
           "rank_change": 16,
@@ -4999,7 +4999,7 @@
             "互宠"
           ],
           "primary_tag": "都市",
-          "popularity": "191.39万",
+          "popularity": "191.42万",
           "word_count": "19.04万",
           "status": "连载中",
           "rank_change": 26,
@@ -5059,7 +5059,7 @@
             "帅1美0"
           ],
           "primary_tag": "架空",
-          "popularity": "375.24万",
+          "popularity": "375.32万",
           "word_count": "21.03万",
           "status": "连载中",
           "rank_change": 14,
@@ -5088,7 +5088,7 @@
             "仆人攻少爷受"
           ],
           "primary_tag": "都市",
-          "popularity": "71.27万",
+          "popularity": "72.44万",
           "word_count": "12.73万",
           "status": "连载中",
           "rank_change": null,
@@ -5111,7 +5111,7 @@
             "追妻火葬场"
           ],
           "primary_tag": "架空",
-          "popularity": "400.96万",
+          "popularity": "401.08万",
           "word_count": "19.66万",
           "status": "连载中",
           "rank_change": 19,
@@ -5148,7 +5148,7 @@
             "攻骂咧咧地将妻拯救"
           ],
           "primary_tag": "都市",
-          "popularity": "886.35万",
+          "popularity": "886.43万",
           "word_count": "32.67万",
           "status": "完结",
           "rank_change": -10,
@@ -5181,7 +5181,7 @@
             "酸涩拉扯"
           ],
           "primary_tag": "都市",
-          "popularity": "116.10万",
+          "popularity": "116.16万",
           "word_count": "30.16万",
           "status": "完结",
           "rank_change": 12,
@@ -5206,7 +5206,7 @@
             "死对头"
           ],
           "primary_tag": "灵异",
-          "popularity": "185.07万",
+          "popularity": "185.21万",
           "word_count": "26.72万",
           "status": "连载中",
           "rank_change": 21,
@@ -5237,7 +5237,7 @@
             "强强"
           ],
           "primary_tag": "推理",
-          "popularity": "311.13万",
+          "popularity": "311.17万",
           "word_count": "58.94万",
           "status": "连载中",
           "rank_change": null,
@@ -5266,7 +5266,7 @@
             "天作之合"
           ],
           "primary_tag": "青春",
-          "popularity": "291.06万",
+          "popularity": "291.21万",
           "word_count": "21.75万",
           "status": "连载中",
           "rank_change": -17,
@@ -5299,7 +5299,7 @@
             "拉扯"
           ],
           "primary_tag": "综合",
-          "popularity": "771.66万",
+          "popularity": "771.83万",
           "word_count": "22.32万",
           "status": "完结",
           "rank_change": null,
@@ -5336,7 +5336,7 @@
             "HE"
           ],
           "primary_tag": "综合",
-          "popularity": "188.83万",
+          "popularity": "189.16万",
           "word_count": "15.87万",
           "status": "连载中",
           "rank_change": null,
@@ -5367,7 +5367,7 @@
             "不高兴x没头脑"
           ],
           "primary_tag": "架空",
-          "popularity": "558.50万",
+          "popularity": "558.54万",
           "word_count": "24.05万",
           "status": "完结",
           "rank_change": 24,
@@ -5404,7 +5404,7 @@
             "追妻殡仪馆"
           ],
           "primary_tag": "都市",
-          "popularity": "285.26万",
+          "popularity": "285.58万",
           "word_count": "16.34万",
           "status": "连载中",
           "rank_change": null,
@@ -5431,7 +5431,7 @@
             "HE"
           ],
           "primary_tag": "都市",
-          "popularity": "1,304.81万",
+          "popularity": "1,304.90万",
           "word_count": "22.13万",
           "status": "完结",
           "rank_change": -6,
@@ -5458,7 +5458,7 @@
             "HE"
           ],
           "primary_tag": "综合",
-          "popularity": "169.91万",
+          "popularity": "169.90万",
           "word_count": "16.69万",
           "status": "连载中",
           "rank_change": -10,
@@ -5495,7 +5495,7 @@
             "病娇病弱x呆萌小太阳"
           ],
           "primary_tag": "都市",
-          "popularity": "181.76万",
+          "popularity": "181.79万",
           "word_count": "25.29万",
           "status": "连载中",
           "rank_change": null,
@@ -5549,7 +5549,7 @@
             "虐恋"
           ],
           "primary_tag": "民国",
-          "popularity": "259.27万",
+          "popularity": "259.36万",
           "word_count": "12.98万",
           "status": "完结",
           "rank_change": -31,
@@ -5580,7 +5580,7 @@
             "HE"
           ],
           "primary_tag": "青春",
-          "popularity": "299.09万",
+          "popularity": "299.11万",
           "word_count": "19.17万",
           "status": "连载中",
           "rank_change": 8,
@@ -5609,7 +5609,7 @@
             "成长"
           ],
           "primary_tag": "都市",
-          "popularity": "177.18万",
+          "popularity": "177.22万",
           "word_count": "26.92万",
           "status": "连载中",
           "rank_change": -31,
@@ -5632,7 +5632,7 @@
             "强强"
           ],
           "primary_tag": "综合",
-          "popularity": "256.86万",
+          "popularity": "256.93万",
           "word_count": "20.84万",
           "status": "连载中",
           "rank_change": 4,
@@ -5669,7 +5669,7 @@
             "破镜重圆"
           ],
           "primary_tag": "都市",
-          "popularity": "176.24万",
+          "popularity": "176.32万",
           "word_count": "13.80万",
           "status": "连载中",
           "rank_change": -8,
@@ -5694,9 +5694,9 @@
             "HE"
           ],
           "primary_tag": "都市",
-          "popularity": "431.73万",
+          "popularity": "432.09万",
           "word_count": "20.28万",
-          "status": "连载中",
+          "status": "完结",
           "rank_change": -20,
           "history_days": 32
         },
@@ -5719,7 +5719,7 @@
             "年下"
           ],
           "primary_tag": "奇幻",
-          "popularity": "7,104.30万",
+          "popularity": "7,104.31万",
           "word_count": "121.66万",
           "status": "连载中",
           "rank_change": 11,
@@ -5754,7 +5754,7 @@
             "一见钟情"
           ],
           "primary_tag": "都市",
-          "popularity": "285.17万",
+          "popularity": "285.27万",
           "word_count": "32.03万",
           "status": "连载中",
           "rank_change": -3,
@@ -5820,7 +5820,7 @@
             "阴暗渣受"
           ],
           "primary_tag": "都市",
-          "popularity": "403.12万",
+          "popularity": "403.13万",
           "word_count": "26.02万",
           "status": "连载中",
           "rank_change": null,
@@ -5853,7 +5853,7 @@
             "HE"
           ],
           "primary_tag": "都市",
-          "popularity": "294.00万",
+          "popularity": "294.14万",
           "word_count": "21.37万",
           "status": "连载中",
           "rank_change": -11,
@@ -5880,7 +5880,7 @@
             "破镜重圆"
           ],
           "primary_tag": "都市",
-          "popularity": "230.91万",
+          "popularity": "230.97万",
           "word_count": "19.21万",
           "status": "连载中",
           "rank_change": -28,
@@ -5909,7 +5909,7 @@
             "HE"
           ],
           "primary_tag": "架空",
-          "popularity": "375.06万",
+          "popularity": "375.40万",
           "word_count": "22.66万",
           "status": "连载中",
           "rank_change": -49,
@@ -5974,7 +5974,7 @@
             "破镜重圆"
           ],
           "primary_tag": "综合",
-          "popularity": "172.85万",
+          "popularity": "172.93万",
           "word_count": "20.12万",
           "status": "连载中",
           "rank_change": -35,
@@ -6003,7 +6003,7 @@
             "职业"
           ],
           "primary_tag": "都市",
-          "popularity": "59.55万",
+          "popularity": "59.59万",
           "word_count": "32.30万",
           "status": "完结",
           "rank_change": null,
@@ -6108,7 +6108,7 @@
             "冷脸粘老婆"
           ],
           "primary_tag": "民国",
-          "popularity": "97.08万",
+          "popularity": "97.24万",
           "word_count": "3.04万",
           "status": "连载中",
           "rank_change": null,
@@ -6135,7 +6135,7 @@
             "年下"
           ],
           "primary_tag": "架空",
-          "popularity": "20.83万",
+          "popularity": "21.15万",
           "word_count": "4.11万",
           "status": "连载中",
           "rank_change": null,
@@ -6187,7 +6187,7 @@
             "甜宠"
           ],
           "primary_tag": "都市",
-          "popularity": "8.68万",
+          "popularity": "8.73万",
           "word_count": "4.38万",
           "status": "连载中",
           "rank_change": 5,
@@ -6218,7 +6218,7 @@
             "双向救赎"
           ],
           "primary_tag": "都市",
-          "popularity": "3.95万",
+          "popularity": "4.04万",
           "word_count": "1.70万",
           "status": "连载中",
           "rank_change": 8,
@@ -6249,7 +6249,7 @@
             "教育"
           ],
           "primary_tag": "都市",
-          "popularity": "47.72万",
+          "popularity": "47.74万",
           "word_count": "9",
           "status": "连载中",
           "rank_change": null,
@@ -6272,7 +6272,7 @@
             "破镜重圆"
           ],
           "primary_tag": "综合",
-          "popularity": "14.74万",
+          "popularity": "14.76万",
           "word_count": "4.83万",
           "status": "连载中",
           "rank_change": null,
@@ -6489,7 +6489,7 @@
             "相爱相杀"
           ],
           "primary_tag": "历史",
-          "popularity": "15.24万",
+          "popularity": "15.42万",
           "word_count": "3.03万",
           "status": "连载中",
           "rank_change": null,
@@ -6520,7 +6520,7 @@
             "修罗场"
           ],
           "primary_tag": "都市",
-          "popularity": "4.68万",
+          "popularity": "4.72万",
           "word_count": "4.92万",
           "status": "连载中",
           "rank_change": 21,
@@ -7043,7 +7043,7 @@
             "其实是爱情喜剧"
           ],
           "primary_tag": "架空",
-          "popularity": "10,560.74万",
+          "popularity": "10,561.75万",
           "word_count": "20.75万",
           "status": "完结",
           "rank_change": 0,
@@ -7068,7 +7068,7 @@
             "HE"
           ],
           "primary_tag": "架空",
-          "popularity": "2,214.51万",
+          "popularity": "2,214.91万",
           "word_count": "35.79万",
           "status": "完结",
           "rank_change": 1,
@@ -7091,7 +7091,7 @@
             "全息网游"
           ],
           "primary_tag": "都市",
-          "popularity": "1,157.48万",
+          "popularity": "1,158.35万",
           "word_count": "24.17万",
           "status": "完结",
           "rank_change": 3,
@@ -7126,7 +7126,7 @@
             "旅行"
           ],
           "primary_tag": "综合",
-          "popularity": "2,093.97万",
+          "popularity": "2,094.76万",
           "word_count": "30.04万",
           "status": "完结",
           "rank_change": -2,
@@ -7163,7 +7163,7 @@
             "破镜重圆"
           ],
           "primary_tag": "都市",
-          "popularity": "2,680.72万",
+          "popularity": "2,681.25万",
           "word_count": "34.61万",
           "status": "完结",
           "rank_change": 0,
@@ -7188,7 +7188,7 @@
             "年上"
           ],
           "primary_tag": "武侠",
-          "popularity": "1,516.70万",
+          "popularity": "1,516.79万",
           "word_count": "34.18万",
           "status": "完结",
           "rank_change": 1,
@@ -7219,7 +7219,7 @@
             "狗血"
           ],
           "primary_tag": "架空",
-          "popularity": "2,302.23万",
+          "popularity": "2,302.51万",
           "word_count": "30.59万",
           "status": "完结",
           "rank_change": 1,
@@ -7252,7 +7252,7 @@
             "扮猪吃虎"
           ],
           "primary_tag": "都市",
-          "popularity": "4,819.79万",
+          "popularity": "4,820.40万",
           "word_count": "29.98万",
           "status": "完结",
           "rank_change": 4,
@@ -7287,7 +7287,7 @@
             "甜宠"
           ],
           "primary_tag": "综合",
-          "popularity": "2,174.70万",
+          "popularity": "2,174.87万",
           "word_count": "32.75万",
           "status": "完结",
           "rank_change": 0,
@@ -7322,7 +7322,7 @@
             "治愈"
           ],
           "primary_tag": "综合",
-          "popularity": "5,092.19万",
+          "popularity": "5,093.10万",
           "word_count": "23.27万",
           "status": "完结",
           "rank_change": -6,
@@ -7349,7 +7349,7 @@
             "HE"
           ],
           "primary_tag": "架空",
-          "popularity": "2,716.92万",
+          "popularity": "2,716.99万",
           "word_count": "25.53万",
           "status": "完结",
           "rank_change": -1,
@@ -7382,7 +7382,7 @@
             "亡命天涯公路文"
           ],
           "primary_tag": "架空",
-          "popularity": "1,049.25万",
+          "popularity": "1,049.28万",
           "word_count": "12.48万",
           "status": "完结",
           "rank_change": "new",
@@ -7407,7 +7407,7 @@
             "其实有点破镜重圆"
           ],
           "primary_tag": "都市",
-          "popularity": "2,587.48万",
+          "popularity": "2,587.51万",
           "word_count": "23.00万",
           "status": "完结",
           "rank_change": 5,
@@ -7444,7 +7444,7 @@
             "成长"
           ],
           "primary_tag": "综合",
-          "popularity": "1,471.47万",
+          "popularity": "1,471.49万",
           "word_count": "42.70万",
           "status": "完结",
           "rank_change": 0,
@@ -7469,7 +7469,7 @@
             "暗恋"
           ],
           "primary_tag": "综合",
-          "popularity": "1,136.82万",
+          "popularity": "1,136.93万",
           "word_count": "24.99万",
           "status": "完结",
           "rank_change": 25,
@@ -7490,7 +7490,7 @@
             "科技生子"
           ],
           "primary_tag": "都市",
-          "popularity": "1,501.41万",
+          "popularity": "1,501.64万",
           "word_count": "12.66万",
           "status": "完结",
           "rank_change": -5,
@@ -7513,7 +7513,7 @@
             "暧昧推拉"
           ],
           "primary_tag": "都市",
-          "popularity": "3,054.40万",
+          "popularity": "3,054.67万",
           "word_count": "38.23万",
           "status": "完结",
           "rank_change": -4,
@@ -7548,7 +7548,7 @@
             "粤圈"
           ],
           "primary_tag": "青春",
-          "popularity": "1,241.41万",
+          "popularity": "1,241.62万",
           "word_count": "35.05万",
           "status": "完结",
           "rank_change": 2,
@@ -7567,7 +7567,7 @@
             "HE"
           ],
           "primary_tag": "青春",
-          "popularity": "508.43万",
+          "popularity": "508.53万",
           "word_count": "23.96万",
           "status": "完结",
           "rank_change": 37,
@@ -7604,7 +7604,7 @@
             "死遁掉马"
           ],
           "primary_tag": "推理",
-          "popularity": "1,718.78万",
+          "popularity": "1,718.89万",
           "word_count": "44.46万",
           "status": "完结",
           "rank_change": 5,
@@ -7681,7 +7681,7 @@
             "HE"
           ],
           "primary_tag": "综合",
-          "popularity": "812.17万",
+          "popularity": "812.39万",
           "word_count": "28.67万",
           "status": "完结",
           "rank_change": -6,
@@ -7712,7 +7712,7 @@
             "美人攻"
           ],
           "primary_tag": "科幻",
-          "popularity": "773.24万",
+          "popularity": "773.32万",
           "word_count": "85.05万",
           "status": "完结",
           "rank_change": -5,
@@ -7776,7 +7776,7 @@
             "受追攻"
           ],
           "primary_tag": "都市",
-          "popularity": "1,089.17万",
+          "popularity": "1,089.24万",
           "word_count": "29.75万",
           "status": "完结",
           "rank_change": 1,
@@ -7828,7 +7828,7 @@
             "暗恋成真"
           ],
           "primary_tag": "都市",
-          "popularity": "79.11万",
+          "popularity": "79.16万",
           "word_count": "13.82万",
           "status": "完结",
           "rank_change": 22,
@@ -7863,7 +7863,7 @@
             "美攻"
           ],
           "primary_tag": "玄幻",
-          "popularity": "1,171.83万",
+          "popularity": "1,171.80万",
           "word_count": "60.01万",
           "status": "完结",
           "rank_change": 30,
@@ -7882,7 +7882,7 @@
             "恨海情天"
           ],
           "primary_tag": "综合",
-          "popularity": "1,061.54万",
+          "popularity": "1,061.61万",
           "word_count": "20.26万",
           "status": "完结",
           "rank_change": 1,
@@ -7915,7 +7915,7 @@
             "HE"
           ],
           "primary_tag": "玄幻",
-          "popularity": "760.95万",
+          "popularity": "761.01万",
           "word_count": "33.29万",
           "status": "完结",
           "rank_change": 12,
@@ -7977,7 +7977,7 @@
             "我老婆就是我的太阳"
           ],
           "primary_tag": "架空",
-          "popularity": "2,081.58万",
+          "popularity": "2,081.69万",
           "word_count": "36.62万",
           "status": "完结",
           "rank_change": -17,
@@ -8095,7 +8095,7 @@
             "HE"
           ],
           "primary_tag": "都市",
-          "popularity": "1,335.63万",
+          "popularity": "1,335.69万",
           "word_count": "35.25万",
           "status": "完结",
           "rank_change": -8,
@@ -8128,7 +8128,7 @@
             "现充死宅恋爱真难"
           ],
           "primary_tag": "都市",
-          "popularity": "987.75万",
+          "popularity": "987.81万",
           "word_count": "26.76万",
           "status": "完结",
           "rank_change": 15,
@@ -8153,7 +8153,7 @@
             "久别重逢"
           ],
           "primary_tag": "综合",
-          "popularity": "1,135.18万",
+          "popularity": "1,135.22万",
           "word_count": "22.44万",
           "status": "完结",
           "rank_change": -11,
@@ -8180,7 +8180,7 @@
             "HE"
           ],
           "primary_tag": "都市",
-          "popularity": "492.81万",
+          "popularity": "492.84万",
           "word_count": "15.79万",
           "status": "完结",
           "rank_change": 9,
@@ -8207,7 +8207,7 @@
             "年上"
           ],
           "primary_tag": "架空",
-          "popularity": "1,844.86万",
+          "popularity": "1,844.84万",
           "word_count": "23.03万",
           "status": "完结",
           "rank_change": -3,
@@ -8277,7 +8277,7 @@
             "狗血"
           ],
           "primary_tag": "综合",
-          "popularity": "1,902.69万",
+          "popularity": "1,902.74万",
           "word_count": "28.19万",
           "status": "完结",
           "rank_change": -21,
@@ -8339,7 +8339,7 @@
             "HE"
           ],
           "primary_tag": "都市",
-          "popularity": "157.36万",
+          "popularity": "157.38万",
           "word_count": "26.05万",
           "status": "完结",
           "rank_change": 7,
@@ -8364,7 +8364,7 @@
             "醇厚浓郁狗血味儿"
           ],
           "primary_tag": "青春",
-          "popularity": "415.08万",
+          "popularity": "415.06万",
           "word_count": "27.40万",
           "status": "完结",
           "rank_change": 0,
@@ -8428,7 +8428,7 @@
             "高强度虐恋"
           ],
           "primary_tag": "综合",
-          "popularity": "1,121.08万",
+          "popularity": "1,121.18万",
           "word_count": "66.69万",
           "status": "完结",
           "rank_change": -8,
@@ -8492,7 +8492,7 @@
             "浓度超高的生理性喜欢"
           ],
           "primary_tag": "青春",
-          "popularity": "386.73万",
+          "popularity": "386.75万",
           "word_count": "34.99万",
           "status": "完结",
           "rank_change": -24,
@@ -8554,7 +8554,7 @@
             "HE"
           ],
           "primary_tag": "都市",
-          "popularity": "245.77万",
+          "popularity": "245.80万",
           "word_count": "25.40万",
           "status": "完结",
           "rank_change": null,
@@ -8581,7 +8581,7 @@
             "鸡同鸭讲"
           ],
           "primary_tag": "综合",
-          "popularity": "1,040.71万",
+          "popularity": "1,040.82万",
           "word_count": "26.19万",
           "status": "完结",
           "rank_change": -19,
@@ -8623,7 +8623,7 @@
             "HE"
           ],
           "primary_tag": "架空",
-          "popularity": "630.50万",
+          "popularity": "630.54万",
           "word_count": "22.52万",
           "status": "完结",
           "rank_change": -34,
@@ -8689,7 +8689,7 @@
             "HE"
           ],
           "primary_tag": "架空",
-          "popularity": "987.69万",
+          "popularity": "987.71万",
           "word_count": "29.56万",
           "status": "完结",
           "rank_change": 6,
@@ -8784,7 +8784,7 @@
             "狗血"
           ],
           "primary_tag": "都市",
-          "popularity": "155.07万",
+          "popularity": "155.12万",
           "word_count": "25.63万",
           "status": "完结",
           "rank_change": null,
@@ -8854,7 +8854,7 @@
             "体型差"
           ],
           "primary_tag": "都市",
-          "popularity": "319.22万",
+          "popularity": "319.37万",
           "word_count": "11.66万",
           "status": "完结",
           "rank_change": null,
@@ -8914,7 +8914,7 @@
             "半娱乐圈"
           ],
           "primary_tag": "都市",
-          "popularity": "2,688.71万",
+          "popularity": "2,688.74万",
           "word_count": "27.82万",
           "status": "完结",
           "rank_change": -32,
@@ -9034,7 +9034,7 @@
             "先婚后爱"
           ],
           "primary_tag": "都市",
-          "popularity": "159.07万",
+          "popularity": "159.08万",
           "word_count": "15.39万",
           "status": "完结",
           "rank_change": 5,
@@ -9111,7 +9111,7 @@
             "剧情"
           ],
           "primary_tag": "综合",
-          "popularity": "117.41万",
+          "popularity": "117.43万",
           "word_count": "44.48万",
           "status": "完结",
           "rank_change": 9,
@@ -9307,7 +9307,7 @@
             "无回忆章节"
           ],
           "primary_tag": "都市",
-          "popularity": "990.16万",
+          "popularity": "990.17万",
           "word_count": "25.28万",
           "status": "完结",
           "rank_change": -3,
@@ -9415,7 +9415,7 @@
             "职业"
           ],
           "primary_tag": "都市",
-          "popularity": "183.68万",
+          "popularity": "183.73万",
           "word_count": "26.09万",
           "status": "完结",
           "rank_change": -27,
@@ -9465,7 +9465,7 @@
             "HE"
           ],
           "primary_tag": "都市",
-          "popularity": "191.89万",
+          "popularity": "191.91万",
           "word_count": "17.88万",
           "status": "完结",
           "rank_change": -12,
@@ -9626,7 +9626,7 @@
             "女王0"
           ],
           "primary_tag": "架空",
-          "popularity": "785.83万",
+          "popularity": "785.86万",
           "word_count": "30.80万",
           "status": "完结",
           "rank_change": 5,
@@ -9826,7 +9826,7 @@
             "日常"
           ],
           "primary_tag": "都市",
-          "popularity": "78.93万",
+          "popularity": "78.91万",
           "word_count": "18.81万",
           "status": "完结",
           "rank_change": "new",
@@ -9853,7 +9853,7 @@
             "HE"
           ],
           "primary_tag": "都市",
-          "popularity": "155.96万",
+          "popularity": "155.98万",
           "word_count": "22.30万",
           "status": "完结",
           "rank_change": -23,
@@ -9956,7 +9956,7 @@
             "职业"
           ],
           "primary_tag": "青春",
-          "popularity": "720.68万",
+          "popularity": "720.72万",
           "word_count": "33.89万",
           "status": "完结",
           "rank_change": -54,
